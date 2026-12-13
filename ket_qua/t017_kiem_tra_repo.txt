@@ -1,0 +1,185 @@
+Bao cao t017 luc 2026-12-14 01:52:13
+Thu muc agent (cwd): C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4
+
+== Thu muc agent: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4
+   Co .git -> la ban clone git
+   Remote:
+     origin	https://github.com/taoduykhanh/mu-vng-bot.git (fetch)
+     origin	https://github.com/taoduykhanh/mu-vng-bot.git (push)
+   Nhanh hien tai: offline-server
+   5 commit gan nhat:
+     2026-12-10 13:52 88b0b9d Fire Dragon: bo doc kenh tu tin Guild (map rong chi co 1 kenh)
+     2026-12-10 13:51 098493c Fire Dragon: toi gan rong khong bi hat di / khong bo ngay; doc dung tin Guild de lay kenh
+     2026-12-10 13:38 0c09c82 Tu mua thuoc: mua TU XA khi dang danh, khong bay ve Lorencia; camera zoom toi 400% nang cao nhin toan canh
+     2026-12-10 07:51 a9a6e1a Con Dau Dich Chuyen: bo o so luong mua, thay bang tick tu dong mua (1 lan = 50 con)
+     2026-12-10 01:17 e7d0ea7 Camera zoom: tick + slider tren UI (0-200%, 100% = xa nhat game cho, tren 100% xa hon) -> Lua boc MainCamera.LateUpdate giu muc zoom (truot muot, doi map van giu, luu khanh_camzoom.txt); bo tick tra camera ve mac dinh
+   File chua commit: 14
+     M lua_inject/bot_driver.py
+      M lua_inject/khanh_logic.lua
+      M lua_inject/khanh_nao.lua
+      M lua_inject/ui.html
+      M runner_log.txt
+      M trang_thai.json
+     ?? _task_t016.py
+     ?? _task_t017.py
+     ?? lua_inject/khanh_do_dequy.lua
+     ?? lua_inject/khanh_nhanqua_debug.lua
+     ?? lua_inject/luoi/
+     ?? lua_inject/offline_server/server_tab3.err.log
+     ?? lua_inject/warp_bin/
+     ?? "lua_inject/\304\220\341\273\213a"
+
+== lua_inject trong thu muc agent: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject
+   Khong co .git -> khong phai ban clone git
+
+== Thu muc cha cua agent: C:\Users\khanhpc\Downloads\mini-agent-v4
+   Khong co .git -> khong phai ban clone git
+
+== Ban clone hop-thu o E:: E:\GitHub\mini-agent-hop-thu
+   Co .git -> la ban clone git
+   Remote:
+     origin	https://github.com/taoduykhanh/mini-agent-hop-thu.git (fetch)
+     origin	https://github.com/taoduykhanh/mini-agent-hop-thu.git (push)
+   Nhanh hien tai: main
+   5 commit gan nhat:
+     2026-10-19 12:35 d14584f Them spec tom tat qua trinh va kho khan bot MU VNG de trao doi
+     2026-10-18 19:36 fa3157e hop thu: agent d72440af
+     2026-10-18 19:36 69bd187 ket qua nhiem vu t014
+     2026-10-18 19:35 2fbf54d nhiem vu t014: trich APK SmartPK
+     2026-10-18 19:15 eb7b2a5 hop thu: agent 28360772
+   File chua commit: 8
+     M calib_nut.py
+      M runner.py
+      M tools.py
+     ?? _task_t015.py
+     ?? bot_driver.py
+     ?? khanh_logic.lua
+     ?? runner_log.txt
+     ?? trang_thai.json
+
+== Thu muc E:\GitHub\mu-vng-bot: E:\GitHub\mu-vng-bot
+   Co .git -> la ban clone git
+   Remote:
+     origin	https://github.com/taoduykhanh/mu-vng-bot.git (fetch)
+     origin	https://github.com/taoduykhanh/mu-vng-bot.git (push)
+   Nhanh hien tai: main
+   5 commit gan nhat:
+     2026-10-24 14:54 52e7013 Dong goi sang PC khac: bo cai dat + tim LDPlayer tu dong, tach du lieu rieng tung may
+     2026-10-22 16:39 111cc67 San boss do: dem boss toan server, bay diem an toan, to doi san chung, Hon, rong quet ngau nhien, thoat camp
+     2026-10-22 05:32 e314f54 San Boss Do: xuat phat truoc gio hoi theo thoi gian chay that (cung map+kenh: khoang cach/1.8 o/s + 15s; khac map/kenh: 150s) thay vi 20s co dinh - khong bay thang toi boss duoc, doi kenh ve diem dau map
+     2026-10-22 05:27 b516ffd San Boss Do: dang chay toi ma server bao boss DA CHET (hoi > 20s, tin < 30s) -> bo chuyen ngay, hen dung gio hoi that, chon muc khac (truoc day chay toi noi moi biet)
+     2026-10-22 05:24 677b0de Boss: nguoi CUNG TO DOI giu boss -> danh chung (own_doi), khong nhuong; chi nhuong nguoi cung guild khac doi. Sua lap nhuong moi giay: icon / server bao boss song khong duoc xoa lich hen khi dang nhuong (_nhuong)
+   File chua commit: 0
+
+== Cac thu muc o E:\GitHub:
+   .claude
+   0vnd
+   AgentHire
+   FraudVideoAgent
+   ImouPoC
+   New Text Document (2).txt
+   New Text Document.txt
+   SPEC_VAT_MATCHING.md
+   _tmp_mig
+   audition-auto
+   audition_offline
+   bk1999-workout
+   booxagent
+   chatapi
+   english-games
+   english-run
+   english-run-3d
+   facebook-automation
+   fambook
+   fb-app-ws.code-workspace
+   fb-capture
+   fb-client
+   fb-extension
+   fb-proxy-pool
+   fb-templates
+   giapha
+   gpm
+   htkt-ui
+   htkt-ui.worktrees
+   htkt_backup_2026-07-05.zip
+   htktadmin
+   htktapi
+   htktapi-wt-bosung
+   htktapi.worktrees
+   htktchat
+   htktchat.worktrees
+   htktsaas
+   htktsale
+   htktsale.worktrees
+   htktso
+   htktso.worktrees
+   htktworkspace.code-workspace
+   imou-cloud
+   kehang3d
+   ketoanapi
+   ketoanclient
+   khongdung.md
+   khotaphoaWS.code-workspace
+   langcothuylinh
+   loraaivn
+   mini-agent-hop-thu
+   mu-vng-bot
+   ocr
+   ocr-main
+   ocr.worktrees
+   openclaw-agent
+   openclaw-zalouser-pw
+   openshorts
+   oslink
+   platformclaude
+   qlbhadminclient
+   qlbhapi
+   qlbhclient
+   qlbhketoanclient
+   qlbhws.code-workspace
+   remote-control-claude
+   run claudecode.ps1
+   run claudecode1.ps1
+   sidebar-order-preparation
+   start-openclaw.js
+   thoi-khoa-bieu-lop1.html
+   toolpccc
+   train_router
+   tutruyencuaanhthu
+   typing-practice
+   typing-practice.html
+   vpbankthongbaosodu
+   vpbankthongbaosodu.worktrees
+   ytuong
+   zalo-service
+
+== Thu muc ten chua 'mu' hoac 'bot' o Downloads/Desktop/Documents:
+   C:\Users\khanhpc\Documents\My Music
+
+== 25 file sua gan nhat trong lua_inject (chi tang tren cung):
+   Tong so file tang tren cung: 304
+   2026-12-14 01:52      14865 byte  sanbossdo_emulator-5556.json
+   2026-12-14 01:52        410 byte  vitri_emulator-5556.json
+   2026-12-14 01:52          7 byte  cmd_id_emulator-5556.txt
+   2026-12-14 01:52       1090 byte  tu_cap_ip_status.json
+   2026-12-14 01:52         89 byte  driver_port_8751.json
+   2026-12-14 01:52    3549148 byte  icon_lich_chung.json
+   2026-12-14 01:52    2883971 byte  boss_log_emulator-5556.csv
+   2026-12-14 01:52        747 byte  tong_dai.json
+   2026-12-14 01:52       1252 byte  _cmd_tmp_emulator-5556.json
+   2026-12-14 01:51        137 byte  nhanvat_emulator-5556.json
+   2026-12-14 01:51    1272659 byte  tong_dai_log.txt
+   2026-12-14 01:38        193 byte  chantin_emulator-5556.json
+   2026-12-14 01:04          6 byte  thadieu_cai_emulator-5556.txt
+   2026-12-14 01:04          6 byte  thadieu_on_emulator-5556.flag
+   2026-12-14 00:49         17 byte  autosk_emulator-5556.txt
+   2026-12-14 00:45          1 byte  nhip_kem_emulator-5556.flag
+   2026-12-14 00:36          1 byte  sanbossdo_on_emulator-5556.flag
+   2026-12-14 00:34        409 byte  hk_chon_emulator-5556.json
+   2026-12-14 00:34       1022 byte  cauhinh_emulator-5556.json
+   2026-12-14 00:01          2 byte  bcds_on_emulator-5556.flag
+   2026-12-13 23:03          2 byte  hk_giu.json
+   2026-12-13 21:33        104 byte  rong_thay_chung.json
+   2026-12-13 21:33     536352 byte  rong_lichsu.jsonl
+   2026-12-13 17:52        135 byte  boss_diem_emulator-5556.json
+   2026-12-13 12:01          7 byte  khungchat_emulator-5556.txt
