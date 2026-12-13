@@ -1,0 +1,398 @@
+Bao cao t019 luc 2026-12-14 03:04:19
+src_lua: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\src_lua (ton tai: True)
+Da quet 1250 file .lua
+
+===== ReqFindOtherPoint: 8 dong khop (in toi da 40) =====
+
+--- gamecontroller\scenecontroller.lua:337
+    329|     local line = 0
+    330|     if mapData.line then
+    331|         line = mapData.line
+    332|     end
+    333|     EventManager.Dispatch(Event.Role_CheckSitState)
+    334|     NetManager.Send(MapMessage.ReqTransferTransmit, { transferId = mapData.mapId, line = line })
+    335| end
+    336| 
+>>  337| function SceneController.ReqFindOtherPoint(type, id, isClean) -- proto#23 params=3 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=338-349
+    338|     if isClean then
+    339|         NetManager.Send(MapMessage.ReqClearFindOtherPointCD, { type = type })
+    340|     end
+    341|     NetManager.Send(MapMessage.ReqFindOtherPoint, { rid = id, type = type })
+    342| end
+    343| 
+    344| function SceneController.ResGetBossMapAndCount(id, msg) -- proto#24 params=2 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=350-352
+    345|     SceneData.MonsterMapDataInit(msg)
+
+--- gamecontroller\scenecontroller.lua:341
+    333|     EventManager.Dispatch(Event.Role_CheckSitState)
+    334|     NetManager.Send(MapMessage.ReqTransferTransmit, { transferId = mapData.mapId, line = line })
+    335| end
+    336| 
+    337| function SceneController.ReqFindOtherPoint(type, id, isClean) -- proto#23 params=3 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=338-349
+    338|     if isClean then
+    339|         NetManager.Send(MapMessage.ReqClearFindOtherPointCD, { type = type })
+    340|     end
+>>  341|     NetManager.Send(MapMessage.ReqFindOtherPoint, { rid = id, type = type })
+    342| end
+    343| 
+    344| function SceneController.ResGetBossMapAndCount(id, msg) -- proto#24 params=2 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=350-352
+    345|     SceneData.MonsterMapDataInit(msg)
+    346| end
+    347| 
+    348| function SceneController.ResGetBossState(id, msg) -- proto#25 params=2 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=354-356
+    349|     EventManager.Dispatch(Event.Map_BossAndElite, msg)
+
+--- gameui\main_mapdetailui.lua:476
+    468| function Main_MapDetailUI.BtnFindFireDragon(self) -- proto#17 params=1 locals=2 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Main_MapDetailUI.lua lines=449-459
+    469|     local type = 1
+    470|     local id = 100112
+    471|     SceneData.findId = id
+    472|     SceneData.findType = type
+    473|     if SceneData.IsCDMapFind(ECdKey.findDragon) then
+    474|         UIManager.Show(UIID.Map_FindUI, { isData = false })
+    475|     else
+>>  476|         SceneController.ReqFindOtherPoint(type, id)
+    477|     end
+    478| end
+    479| 
+    480| function Main_MapDetailUI.BtnSucItemSliderChange(self, control, value) -- proto#18 params=3 locals=40 upvalues=11 vararg=false source=@Assets/Src/Lua/GameUI/Main_MapDetailUI.lua lines=460-508
+    481|     self.curMapScale = self.cfgSpMapScale + value * 0.1
+    482|     self.sp_map.transform:SetLocalScale(self.curMapScale)
+    483|     self.sp_map.transform.position = self.cfgSpMapPos
+    484|     self.childScale = 1 / self.curMapScale
+
+--- gameui\map_findui.lua:115
+    107|         if SceneData.IsCDMapFind(key) then
+    108|             local bagCount = BagInfoData.GetItemTotalCountByItemId(self.itemData.tblItem.id)
+    109|             if bagCount < self.itemData.count then
+    110|                 FloatingTipUtility.QuickMsg(LocalizationUtility.GetUIWord("WarehouseTips_2"))
+    111|                 return
+    112|             end
+    113| 
+    114|             local function PromptOK() -- proto#14 params=0 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Map_FindUI.lua lines=125-127
+>>  115|                 SceneController.ReqFindOtherPoint(SceneData.findType, SceneData.findId, true)
+    116|             end
+    117| 
+    118|             local title = {
+    119|                 title = string.GetColorText(LocalizationUtility.GetContentByKey("tishi"), "#FFFFFFFF"),
+    120|                 textContent = string.GetColorText(string.format(LocalizationUtility.GetContentByKey("Karuiword_572"), self.costTbl[2], self.itemData.tblItem.name), "#FFFFFFFF"),
+    121|                 cancelText = LocalizationUtility.GetContentByKey("quxiao"),
+    122|                 okText = LocalizationUtility.GetContentByKey("Karuiword_573"), cancel = nil,
+    123|                 ok = PromptOK, okArgs = nil
+
+--- gameui\map_findui.lua:131
+    123|                 ok = PromptOK, okArgs = nil
+    124|             }
+    125|             if UIManager.IsVisible(UIID.PromptTipUI) then
+    126|                 EventManager.Dispatch(Event.PromptOnRefresh, title)
+    127|             else
+    128|                 UIManager.Show(UIID.PromptTipUI, title)
+    129|             end
+    130|         else
+>>  131|             SceneController.ReqFindOtherPoint(SceneData.findType, SceneData.findId)
+    132|         end
+    133|     end
+    134| end
+    135| 
+    136| function Map_FindUI.btn_moneyOnClick(self, control) -- proto#15 params=2 locals=0 upvalues=0 vararg=false source=@Assets/Src/Lua/GameUI/Map_FindUI.lua lines=146-147
+    137| 
+    138| end
+    139| 
+
+--- luacore\net\message\map.lua:31
+     23|     ResUpdateRoundFootBall = 100123, ResUpdateRoundFlag = 100124, ReqRoundPlayerKeyInfo = 100125,
+     24|     ResRoundPlayerKeyInfo = 100126, ResUpdateRoundBox = 100127, ReqMove = 100200, ResMove = 100201,
+     25|     ResFailMove = 100202, ReqChangeDir = 100203, ResChangeDir = 100204, ReqLoginMap = 100301,
+     26|     ResLoginMap = 100302, ReqTryEnterMap = 100303, ResTryEnterMap = 100304, ResChangePos = 100305,
+     27|     ReqTransmit = 100306, ResChangeMap = 100307, ReqTransferTransmit = 100308, ReqPetMove = 100309,
+     28|     ResPetMove = 100310, ReqPickUpMapItem = 100311, ResCallFlag = 100312, ReqCallFlag = 100313,
+     29|     ReqPickUpMapItems = 100314, ResPickUpMapItems = 100315, ReqGetBossMapAndCount = 100316,
+     30|     ResGetBossMapAndCount = 100317, ReqChangeInteractionState = 100318, ReqBossStateByType = 100319,
+>>   31|     ResBossStateByType = 100320, ReqGetMultiInstanceExp = 100321, ReqFindOtherPoint = 100322,
+     32|     ResFindOtherPoint = 100323, ReqClearFindOtherPointCD = 100324, ReqDarkLordCallFlag = 100325,
+     33|     ResFootBallMove = 100326, ResInstanceCountDown = 100400, ReqExitInstance = 100401,
+     34|     ReqInstanceReward = 100402, ResInstanceReward = 100403,
+     35|     ResInstanceRewardMessage_LuoLanXiaGuGongCheng = 100404, ReqSubmitInstanceTask = 100405,
+     36|     ReqInviteJoinInstance = 100406, ResInviteJoinInstance = 100407, InstanceSettle = 100408,
+     37|     ResSystemInstanceGodDeity = 100409, ResPersonInstance_PersonBoss = 100410,
+     38|     ResPersonInstance_PersonResource = 100411, ResPersonInstance_BloodCastle = 100412,
+     39|     ReqSkipWait = 100413, ResPersonInstance_DemonSquare = 100414, ResPersonInstance_Tower = 100415,
+
+--- luacore\net\message\map.lua:150
+    142| MessageIDToName[100313] = "MapPackage.ReqCallFlag"
+    143| MessageIDToName[100314] = "MapPackage.ReqPickUpMapItems"
+    144| MessageIDToName[100315] = "MapPackage.ResPickUpMapItem"
+    145| MessageIDToName[100317] = "MapPackage.ResGetBossMapAndCount"
+    146| MessageIDToName[100318] = "MapPackage.ReqChangeInteractionState"
+    147| MessageIDToName[100319] = "MapPackage.ReqBossStateByType"
+    148| MessageIDToName[100320] = "MapPackage.ResBossStateByType"
+    149| MessageIDToName[100321] = "MapPackage.ReqGetMultiInstanceExp"
+>>  150| MessageIDToName[100322] = "MapPackage.ReqFindOtherPoint"
+    151| MessageIDToName[100323] = "MapPackage.ResFindOtherPoint"
+    152| MessageIDToName[100324] = "MapPackage.ReqClearFindOtherPointCD"
+    153| MessageIDToName[100325] = "MapPackage.ReqDarkLordCallFlag"
+    154| MessageIDToName[100326] = "MapPackage.ResFootBallMove"
+    155| MessageIDToName[100400] = "MapPackage.ResInstanceCountDown"
+    156| MessageIDToName[100401] = "MapPackage.ReqExitInstance"
+    157| MessageIDToName[100402] = "MapPackage.ReqInstanceReward"
+    158| MessageIDToName[100403] = "MapPackage.ResInstanceReward"
+
+--- utility\showbtnitemutility.lua:793
+    785| end
+    786| 
+    787| function ShowBtnItemUtility.FindPlayer() -- proto#46 params=0 locals=0 upvalues=2 vararg=false source=@Assets/Src/Lua/Utility/ShowBtnItemUtility.lua lines=499-507
+    788|     SceneData.findId = roleTable.roleId
+    789|     SceneData.findType = 0
+    790|     if SceneData.IsCDMapFind(ECdKey.findPlayer) then
+    791|         UIManager.Show(UIID.Map_FindUI, { isData = false })
+    792|     else
+>>  793|         SceneController.ReqFindOtherPoint(0, roleTable.roleId)
+    794|     end
+    795| end
+    796| 
+    797| function ShowBtnItemUtility.MoreMountInviteRide() -- proto#47 params=0 locals=1 upvalues=2 vararg=false source=@Assets/Src/Lua/Utility/ShowBtnItemUtility.lua lines=510-518
+    798|     local role = RoleManager.GetRoleById(roleTable.roleId)
+    799|     if role.data.rideMount then
+    800|         FloatingTipUtility.QuickMsg(LocalizationUtility.GetContentByKey("ManyMountTips_14"))
+    801|         return
+
+===== ResFindOtherPoint: 4 dong khop (in toi da 25) =====
+
+--- gamecontroller\scenecontroller.lua:41
+     33|     this.messageContainer:Regist(MapMessage.ResGetBossMapAndCount, this.ResGetBossMapAndCount)
+     34|     this.messageContainer:Regist(MapMessage.ResBossIcon, this.ResGetBossState)
+     35|     this.messageContainer:Regist(MapMessage.ResGoldBoxSpecialEffects, this.ResGoldBoxSpecialEffects)
+     36|     this.messageContainer:Regist(MapMessage.ResBossSmallIcon, this.ResBossSmallIcon)
+     37|     this.messageContainer:Regist(MapMessage.ResSingleBossSmallIcon, this.ResSingleBossSmallIcon)
+     38|     this.messageContainer:Regist(MapMessage.ResShowMapLinePlayer, this.ResShowMapLinePlayer)
+     39|     this.messageContainer:Regist(MapMessage.ResBlackRoomInfo, this.ResBlackRoomInfo)
+     40|     this.messageContainer:Regist(MapMessage.ResRepentRoomInfo, this.ResRepentRoomInfo)
+>>   41|     this.messageContainer:Regist(MapMessage.ResFindOtherPoint, this.ResFindOtherPoint)
+     42|     this.messageContainer:Regist(MapMessage.ResGainMapLine, this.ResGainMapLine)
+     43|     this.messageContainer:Regist(MapMessage.ResMapEffectsPoint, this.ResMapEffectsPoint)
+     44|     this.messageContainer:Regist(MapMessage.ResSpecialOjbectPosition, this.ResSpecialOjbectPosition)
+     45| end
+     46| 
+     47| function SceneController.UnRegistMessages() -- proto#5 params=0 locals=1 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=57-59
+     48|     this.messageContainer:UnRegistAll()
+     49| end
+
+--- gamecontroller\scenecontroller.lua:376
+    368| function SceneController.ResBlackRoomInfo(id, msg) -- proto#30 params=2 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=370-372
+    369|     SceneData.ResBlackRoomInfo(msg)
+    370| end
+    371| 
+    372| function SceneController.ResRepentRoomInfo(id, msg) -- proto#31 params=2 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=374-376
+    373|     SceneData.ResRepentRoomInfo(msg)
+    374| end
+    375| 
+>>  376| function SceneController.ResFindOtherPoint(id, msg) -- proto#32 params=2 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameController/SceneController.lua lines=378-387
+    377|     if msg then
+    378|         if UIManager.IsVisible(UIID.Map_FindUI) then
+    379|             EventManager.Dispatch(Event.Map_PlayerOrDragonPosInfo, { isData = true, msg = msg })
+    380|         else
+    381|             UIManager.Show(UIID.Map_FindUI, { isData = true, msg = msg })
+    382|         end
+    383|     end
+    384| end
+
+--- luacore\net\message\map.lua:32
+     24|     ResRoundPlayerKeyInfo = 100126, ResUpdateRoundBox = 100127, ReqMove = 100200, ResMove = 100201,
+     25|     ResFailMove = 100202, ReqChangeDir = 100203, ResChangeDir = 100204, ReqLoginMap = 100301,
+     26|     ResLoginMap = 100302, ReqTryEnterMap = 100303, ResTryEnterMap = 100304, ResChangePos = 100305,
+     27|     ReqTransmit = 100306, ResChangeMap = 100307, ReqTransferTransmit = 100308, ReqPetMove = 100309,
+     28|     ResPetMove = 100310, ReqPickUpMapItem = 100311, ResCallFlag = 100312, ReqCallFlag = 100313,
+     29|     ReqPickUpMapItems = 100314, ResPickUpMapItems = 100315, ReqGetBossMapAndCount = 100316,
+     30|     ResGetBossMapAndCount = 100317, ReqChangeInteractionState = 100318, ReqBossStateByType = 100319,
+     31|     ResBossStateByType = 100320, ReqGetMultiInstanceExp = 100321, ReqFindOtherPoint = 100322,
+>>   32|     ResFindOtherPoint = 100323, ReqClearFindOtherPointCD = 100324, ReqDarkLordCallFlag = 100325,
+     33|     ResFootBallMove = 100326, ResInstanceCountDown = 100400, ReqExitInstance = 100401,
+     34|     ReqInstanceReward = 100402, ResInstanceReward = 100403,
+     35|     ResInstanceRewardMessage_LuoLanXiaGuGongCheng = 100404, ReqSubmitInstanceTask = 100405,
+     36|     ReqInviteJoinInstance = 100406, ResInviteJoinInstance = 100407, InstanceSettle = 100408,
+     37|     ResSystemInstanceGodDeity = 100409, ResPersonInstance_PersonBoss = 100410,
+     38|     ResPersonInstance_PersonResource = 100411, ResPersonInstance_BloodCastle = 100412,
+     39|     ReqSkipWait = 100413, ResPersonInstance_DemonSquare = 100414, ResPersonInstance_Tower = 100415,
+     40|     ReqInstanceCoolDown = 100416, ResInstanceCoolDown = 100417, ResGodDeityInstance = 100418,
+
+--- luacore\net\message\map.lua:151
+    143| MessageIDToName[100314] = "MapPackage.ReqPickUpMapItems"
+    144| MessageIDToName[100315] = "MapPackage.ResPickUpMapItem"
+    145| MessageIDToName[100317] = "MapPackage.ResGetBossMapAndCount"
+    146| MessageIDToName[100318] = "MapPackage.ReqChangeInteractionState"
+    147| MessageIDToName[100319] = "MapPackage.ReqBossStateByType"
+    148| MessageIDToName[100320] = "MapPackage.ResBossStateByType"
+    149| MessageIDToName[100321] = "MapPackage.ReqGetMultiInstanceExp"
+    150| MessageIDToName[100322] = "MapPackage.ReqFindOtherPoint"
+>>  151| MessageIDToName[100323] = "MapPackage.ResFindOtherPoint"
+    152| MessageIDToName[100324] = "MapPackage.ReqClearFindOtherPointCD"
+    153| MessageIDToName[100325] = "MapPackage.ReqDarkLordCallFlag"
+    154| MessageIDToName[100326] = "MapPackage.ResFootBallMove"
+    155| MessageIDToName[100400] = "MapPackage.ResInstanceCountDown"
+    156| MessageIDToName[100401] = "MapPackage.ReqExitInstance"
+    157| MessageIDToName[100402] = "MapPackage.ReqInstanceReward"
+    158| MessageIDToName[100403] = "MapPackage.ResInstanceReward"
+    159| MessageIDToName[100404] = "MapPackage.ResInstanceReward_LuoLanXiaGuGongCheng"
+
+===== findType: 8 dong khop (in toi da 30) =====
+
+--- gamemodel\scenedata.lua:20
+     15| local r0_1 = SceneData
+     16| local r0_2 = {}
+     17| r0_1.MonsterMapData = r0_2
+     18| SceneData.lastMapId = 0
+     19| SceneData.findId = nil
+>>   20| SceneData.findType = nil
+     21| local r0_3 = SceneData
+     22| 
+     23| function r0_2() -- proto#1 params=0 locals=0 upvalues=0 vararg=false source=@Assets/Src/Lua/GameModel/SceneData.lua lines=28-35
+     24| 
+     25| end
+
+--- gameui\main_mapdetailui.lua:472
+    467| 
+    468| function Main_MapDetailUI.BtnFindFireDragon(self) -- proto#17 params=1 locals=2 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Main_MapDetailUI.lua lines=449-459
+    469|     local type = 1
+    470|     local id = 100112
+    471|     SceneData.findId = id
+>>  472|     SceneData.findType = type
+    473|     if SceneData.IsCDMapFind(ECdKey.findDragon) then
+    474|         UIManager.Show(UIID.Map_FindUI, { isData = false })
+    475|     else
+    476|         SceneController.ReqFindOtherPoint(type, id)
+    477|     end
+
+--- gameui\map_findui.lua:105
+    100|         UIManager.Hide(UIID.Map_FindUI)
+    101|     end
+    102| end
+    103| 
+    104| function Map_FindUI.btn_buyOnClick(self, control) -- proto#13 params=2 locals=7 upvalues=2 vararg=false source=@Assets/Src/Lua/GameUI/Map_FindUI.lua lines=114-144
+>>  105|     local key = SceneData.findType == showType.player and ECdKey.findPlayer or ECdKey.findDragon
+    106|     if self.args then
+    107|         if SceneData.IsCDMapFind(key) then
+    108|             local bagCount = BagInfoData.GetItemTotalCountByItemId(self.itemData.tblItem.id)
+    109|             if bagCount < self.itemData.count then
+    110|                 FloatingTipUtility.QuickMsg(LocalizationUtility.GetUIWord("WarehouseTips_2"))
+
+--- gameui\map_findui.lua:155
+    150|         self:OnRefresh(nil, self.args)
+    151|     else
+    152|         local str = PlayerPrefs.GetString(string.format("%s%s", FIND_DATA, tostring(ViewData.meData.id)), defaultStr)
+    153|         local info = json.decode(str)
+    154|         if table.count(info) > 0 then
+>>  155|             if SceneData.findType == showType.player
+    156|                 and info.name ~= fireDragonName
+    157|                 and info.name ~= goldFireDragonName then
+    158|                 self:OnRefresh(nil, { msg = info })
+    159|             elseif SceneData.findType == showType.dragon
+    160|                 and (info.name == fireDragonName or info.name == goldFireDragonName) then
+
+--- gameui\map_findui.lua:159
+    154|         if table.count(info) > 0 then
+    155|             if SceneData.findType == showType.player
+    156|                 and info.name ~= fireDragonName
+    157|                 and info.name ~= goldFireDragonName then
+    158|                 self:OnRefresh(nil, { msg = info })
+>>  159|             elseif SceneData.findType == showType.dragon
+    160|                 and (info.name == fireDragonName or info.name == goldFireDragonName) then
+    161|                 self:OnRefresh(nil, { msg = info })
+    162|             end
+    163|         end
+    164|     end
+
+--- gameui\map_findui.lua:220
+    215|         end
+    216|     end
+    217| end
+    218| 
+    219| function Map_FindUI.RefreshCDTimeShow(self) -- proto#21 params=1 locals=7 upvalues=2 vararg=false source=@Assets/Src/Lua/GameUI/Map_FindUI.lua lines=232-241
+>>  220|     local key = SceneData.findType == showType.player and ECdKey.findPlayer or ECdKey.findDragon
+    221|     local cdTime = RoleManager.me:GetCdEndTime(CdEnum.Find, key)
+    222|     local serverTime = Time.GetServerTime()
+    223|     if serverTime < cdTime then
+    224|         local surplusTime = Mathf.Floor((cdTime - serverTime) * 0.001)
+    225|         local lab_countdown = self.btn_buy:GetChild("lab_func")
+
+--- gameui\map_findui.lua:273
+    268|     return timeStr
+    269| end
+    270| 
+    271| function Map_FindUI.CDTimeRefresh(self, _, msg) -- proto#26 params=3 locals=7 upvalues=3 vararg=false source=@Assets/Src/Lua/GameUI/Map_FindUI.lua lines=281-296
+    272|     if msg then
+>>  273|         local key = SceneData.findType == showType.player and ECdKey.findPlayer or ECdKey.findDragon
+    274|         if key == msg.key and msg.type == CdEnum.Find then
+    275|             local lab_countdown = self.btn_buy:GetChild("lab_func")
+    276|             local serverTime = Time.GetServerTime()
+    277|             if serverTime < msg.endTime then
+    278|                 local surplusTime = Mathf.Floor((msg.endTime - serverTime) * 0.001)
+
+--- utility\showbtnitemutility.lua:789
+    784|     })
+    785| end
+    786| 
+    787| function ShowBtnItemUtility.FindPlayer() -- proto#46 params=0 locals=0 upvalues=2 vararg=false source=@Assets/Src/Lua/Utility/ShowBtnItemUtility.lua lines=499-507
+    788|     SceneData.findId = roleTable.roleId
+>>  789|     SceneData.findType = 0
+    790|     if SceneData.IsCDMapFind(ECdKey.findPlayer) then
+    791|         UIManager.Show(UIID.Map_FindUI, { isData = false })
+    792|     else
+    793|         SceneController.ReqFindOtherPoint(0, roleTable.roleId)
+    794|     end
+
+===== IsCDMapFind: 4 dong khop (in toi da 15) =====
+
+--- gamemodel\scenedata.lua:538
+    534|     end
+    535|     return false
+    536| end
+    537| 
+>>  538| function SceneData.IsCDMapFind(key) -- proto#23 params=1 locals=2 upvalues=1 vararg=false source=@Assets/Src/Lua/GameModel/SceneData.lua lines=385-392
+    539|     local cdTime = RoleManager.me:GetCdEndTime(CdEnum.Find, key)
+    540|     if cdTime <= Time.GetServerTime() then
+    541|         return false
+    542|     end
+
+--- gameui\main_mapdetailui.lua:473
+    469|     local type = 1
+    470|     local id = 100112
+    471|     SceneData.findId = id
+    472|     SceneData.findType = type
+>>  473|     if SceneData.IsCDMapFind(ECdKey.findDragon) then
+    474|         UIManager.Show(UIID.Map_FindUI, { isData = false })
+    475|     else
+    476|         SceneController.ReqFindOtherPoint(type, id)
+    477|     end
+
+--- gameui\map_findui.lua:107
+    103| 
+    104| function Map_FindUI.btn_buyOnClick(self, control) -- proto#13 params=2 locals=7 upvalues=2 vararg=false source=@Assets/Src/Lua/GameUI/Map_FindUI.lua lines=114-144
+    105|     local key = SceneData.findType == showType.player and ECdKey.findPlayer or ECdKey.findDragon
+    106|     if self.args then
+>>  107|         if SceneData.IsCDMapFind(key) then
+    108|             local bagCount = BagInfoData.GetItemTotalCountByItemId(self.itemData.tblItem.id)
+    109|             if bagCount < self.itemData.count then
+    110|                 FloatingTipUtility.QuickMsg(LocalizationUtility.GetUIWord("WarehouseTips_2"))
+    111|                 return
+
+--- utility\showbtnitemutility.lua:790
+    786| 
+    787| function ShowBtnItemUtility.FindPlayer() -- proto#46 params=0 locals=0 upvalues=2 vararg=false source=@Assets/Src/Lua/Utility/ShowBtnItemUtility.lua lines=499-507
+    788|     SceneData.findId = roleTable.roleId
+    789|     SceneData.findType = 0
+>>  790|     if SceneData.IsCDMapFind(ECdKey.findPlayer) then
+    791|         UIManager.Show(UIID.Map_FindUI, { isData = false })
+    792|     else
+    793|         SceneController.ReqFindOtherPoint(0, roleTable.roleId)
+    794|     end
+
+===== ECdKey: 1 dong khop (in toi da 20) =====
+
+--- gameconst\cdenum.lua:42
+     39|     r0_0.findPlayer = r0_2
+     40| end
+     41| r0_0.findDragon = enum()
+>>   42| ECdKey = r0_0
+     43| r0_0 = {}
+     44| do
+     45|     local r0_3 = enum
