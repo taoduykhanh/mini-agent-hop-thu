@@ -1,0 +1,55 @@
+Bao cao t018 dong bo GitHub luc 2026-12-14 02:02:36
+Thu muc: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4
+Nhanh hien tai: offline-server
+config.json duoc gitignore: True
+
+Trang thai truoc khi dong bo:
+  M lua_inject/bot_driver.py
+   M lua_inject/khanh_logic.lua
+   M lua_inject/khanh_nao.lua
+   M lua_inject/ui.html
+   M runner_log.txt
+   M trang_thai.json
+  ?? _task_t016.py
+  ?? _task_t017.py
+  ?? _task_t018.py
+  ?? lua_inject/khanh_do_dequy.lua
+  ?? lua_inject/khanh_nhanqua_debug.lua
+  ?? lua_inject/luoi/
+  ?? lua_inject/offline_server/server_tab3.err.log
+  ?? lua_inject/warp_bin/
+  ?? "lua_inject/\304\220\341\273\213a"
+
+git fetch origin (rc=0): (khong co output)
+So commit lech (local...remote): 3	0
+
+File se commit (chi file da theo doi):
+  lua_inject/bot_driver.py
+  lua_inject/khanh_logic.lua
+  lua_inject/khanh_nao.lua
+  lua_inject/ui.html
+  runner_log.txt
+  trang_thai.json
+git commit (rc=0): [offline-server a21e28c] Dong bo tu PC 2026-12-14: cap nhat bot_driver, khanh_logic, khanh_nao, ui (sua 11/12) + trang thai runner
+
+git push origin offline-server (rc=0):
+  To https://github.com/taoduykhanh/mu-vng-bot.git
+     a9a6e1a..a21e28c  offline-server -> offline-server
+
+5 commit gan nhat sau dong bo:
+  2026-12-14 02:02 a21e28c Dong bo tu PC 2026-12-14: cap nhat bot_driver, khanh_logic, khanh_nao, ui (sua 11/12) + trang thai runner
+  2026-12-10 13:52 88b0b9d Fire Dragon: bo doc kenh tu tin Guild (map rong chi co 1 kenh)
+  2026-12-10 13:51 098493c Fire Dragon: toi gan rong khong bi hat di / khong bo ngay; doc dung tin Guild de lay kenh
+  2026-12-10 13:38 0c09c82 Tu mua thuoc: mua TU XA khi dang danh, khong bay ve Lorencia; camera zoom toi 400% nang cao nhin toan canh
+  2026-12-10 07:51 a9a6e1a Con Dau Dich Chuyen: bo o so luong mua, thay bang tick tu dong mua (1 lan = 50 con)
+
+Con lai chua commit sau dong bo (file moi chua theo doi, KHONG tu them):
+  ?? _task_t016.py
+  ?? _task_t017.py
+  ?? _task_t018.py
+  ?? lua_inject/khanh_do_dequy.lua
+  ?? lua_inject/khanh_nhanqua_debug.lua
+  ?? lua_inject/luoi/
+  ?? lua_inject/offline_server/server_tab3.err.log
+  ?? lua_inject/warp_bin/
+  ?? "lua_inject/\304\220\341\273\213a"
