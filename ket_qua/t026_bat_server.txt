@@ -1,0 +1,17 @@
+Bao cao t026 luc 2026-12-14 16:18:19
+Cong 8021 truoc: False
+
+--- Cach 1: Popen CREATE_NO_WINDOW ---
+pid=15112
+
+Cong 8021 dang nghe: True | cach len: CREATE_NO_WINDOW
+Cho 45 giay xem client noi vao...
+Log server (20 dong cuoi):
+Trang quan tri: http://127.0.0.1:9021/
+Server offline MU dang nghe cong 8021 (kich ban: 20261114_031804.jsonl, nhan vat 1801906680988635153). Thong so: cau_hinh.json
+16:18:44 == client noi vao tu ('127.0.0.1', 64694)
+16:18:44 == client noi vao tu ('127.0.0.1', 64726)
+16:18:44 == client ngat truoc khi chon nhan vat: khong luu
+16:18:44 == client noi vao tu ('127.0.0.1', 64727)
+16:18:44 == client ngat truoc khi chon nhan vat: khong luu
+16:18:44 == client ngat truoc khi chon nhan vat: khong luu
