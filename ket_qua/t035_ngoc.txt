@@ -1,0 +1,463 @@
+Bao cao t035 luc 2026-12-15 01:13:42
+Vat pham khop ten: 115
+  2080430 Ngọc Công Chinh Phục
+  2080431 Siêu-Ngọc Công-Conquest (STR)
+  2080432 Siêu-Aleis-Ngọc Công Chinh Phục (STR)
+  2080433 Siêu-Aleis-Ngọc Công Chinh Phục (STR)
+  2080442 Siêu-Aleis-Ngọc Công Vương Giả (STR)
+  2080443 Siêu-Aleis-Ngọc Công Vương Giả (STR)
+  2080444 Siêu-Aleis-Ngọc Công Vương Giả (STR)
+  2080470 Ngọc Công Sonata
+  2080471 Siêu-Ngọc Công-Sonata (STR)
+  2080472 Siêu-Aleis-Ngọc Công Sonata (STR)
+  2080473 Siêu-Aleis-Ngọc Công Sonata (STR)
+  2080490 Ngọc Công Linh Hồn Thức Tỉnh
+  2080491 Siêu-Ngọc Công Linh Hồn Thức Tỉnh (STR)
+  2080492 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (STR)
+  2080493 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (STR)
+  2080500 Crimson Angel-Ngọc Công
+  2080501 Siêu-Crimson Angel-Ngọc Công (STR)
+  2080502 Siêu-Aleis-Crimson Angel-Ngọc Công (STR)
+  2080503 Siêu-Aleis-Crimson Angel-Ngọc Công (STR)
+  2080520 Holy Angel-Ngọc Công
+  2080531 Siêu-Ngọc Công-Combat (STR)
+  2081431 Siêu-Ngọc Công-Conquest (CHA)
+  2081432 Siêu-Aleis-Ngọc Công Chinh Phục (CHA)
+  2081433 Siêu-Aleis-Ngọc Công Chinh Phục (CHA)
+  2081442 Siêu-Aleis-Ngọc Công Vương Giả (CHA)
+  2081443 Siêu-Aleis-Ngọc Công Vương Giả (CHA)
+  2081444 Siêu-Aleis-Ngọc Công Vương Giả (CHA)
+  2081471 Siêu-Ngọc Công-Sonata (CHA)
+  2081472 Siêu-Aleis-Ngọc Công Sonata (CHA)
+  2081473 Siêu-Aleis-Ngọc Công Sonata (CHA)
+  2081491 Siêu-Ngọc Công Linh Hồn Thức Tỉnh (CHA)
+  2081492 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (CHA)
+  2081493 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (CHA)
+  2081501 Siêu-Crimson Angel-Ngọc Công (CHA)
+  2081502 Siêu-Aleis-Crimson Angel-Ngọc Công (CHA)
+  2081503 Siêu-Aleis-Crimson Angel-Ngọc Công (CHA)
+  2081531 Siêu-Ngọc Công-Combat (CHA)
+  2430011 Siêu-Ngọc Thủ-Combat (STR)
+  2430020 Ngọc Thủ Chinh Phục
+  2430021 Siêu-Ngọc Thủ-Conquest (STR)
+  2430022 Siêu-Aleis-Ngọc Thủ Chinh Phục (STR)
+  2430023 Siêu-Aleis-Ngọc Thủ Chinh Phục (STR)
+  2430024 Siêu-Aleis-Ngọc Thủ Chinh Phục (STR)
+  2430060 Ngọc Thủ Sonata
+  2430061 Siêu-Ngọc Thủ-Sonata (STR)
+  2430062 Siêu-Aleis-Ngọc Thủ Sonata (STR)
+  2430063 Siêu-Aleis-Ngọc Thủ Sonata (STR)
+  2430070 Ngọc Thủ Chí Tôn
+  2430071 Siêu-Ngọc Thủ Chí Tôn (STR)
+  2430072 Siêu-Aleis-Ngọc Thủ Chí Tôn (STR)
+  2430073 Siêu-Aleis-Ngọc Thủ Chí Tôn (STR)
+  2430080 Ngọc Thủ Linh Hồn Thức Tỉnh
+  2430081 Siêu-Ngọc Thủ Linh Hồn Thức Tỉnh (STR)
+  2430082 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (STR)
+  2430083 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (STR)
+  2430090 Crimson Angel-Ngọc Thủ
+  2430091 Siêu-Crimson Angel-Ngọc Thủ (STR)
+  2430092 Siêu-Aleis-Crimson Angel-Ngọc Thủ (STR)
+  2430093 Siêu-Aleis-Crimson Angel-Ngọc Thủ (STR)
+  2430120 Sói Tuyết Odin-Ngọc Công
+  2430121 Siêu-Sói Tuyết Odin-Ngọc Công (STR)
+  2430122 Siêu-Aleis-Sói Tuyết Odin-Ngọc Công (STR)
+  2430130 Sói Tuyết Odin-Ngọc Thủ
+  2430131 Siêu-Sói Tuyết Odin-Ngọc Thủ (STR)
+  2430132 Siêu-Aleis-Sói Tuyết Odin-Ngọc Thủ (STR)
+  2430141 Siêu-Trái Tim Bạc-Ngọc Công (STR)
+  2430142 Siêu-Aleis-Trái Tim Bạc-Ngọc Công (STR)
+  2430151 Siêu-Trái Tim Bạc-Ngọc Thủ (STR)
+  2430152 Siêu-Aleis-Trái Tim Bạc-Ngọc Thủ (STR)
+  2430180 Celestial Glory-Ngọc Công
+  2430181 Siêu-Celestial Glory-Ngọc Công (STR)
+  2430182 Siêu-Aleis-Celestial Glory Ngọc Công (STR)
+  2430190 Celestial Glory-Ngọc Thủ
+  2430191 Siêu-Celestial Glory-Ngọc Thủ (STR)
+  2430192 Siêu-Aleis-Celestial Glory Ngọc Thủ (STR)
+  2430200 Ngọc Công Tận Thế Lửa Đỏ
+  2430201 Siêu-Tận Thế Lửa Đỏ-Ngọc Công (STR)
+  2430202 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Công (STR)
+  2430210 Ngọc Thủ Tận Thế Lửa Đỏ
+  2430211 Siêu-Tận Thế Lửa Đỏ-Ngọc Thủ (STR)
+  2430212 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Thủ (STR)
+  2431011 Siêu-Ngọc Thủ-Combat (CHA)
+  2431021 Siêu-Ngọc Thủ-Conquest (CHA)
+  2431022 Siêu-Aleis-Ngọc Thủ Chinh Phục (CHA)
+  2431023 Siêu-Aleis-Ngọc Thủ Chinh Phục (CHA)
+  2431024 Siêu-Aleis-Ngọc Thủ Chinh Phục (CHA)
+  2431061 Siêu-Ngọc Thủ-Sonata (CHA)
+  2431062 Siêu-Aleis-Ngọc Thủ Sonata (CHA)
+  2431063 Siêu-Aleis-Ngọc Thủ Sonata (CHA)
+  2431071 Siêu-Ngọc Thủ Chí Tôn (CHA)
+  2431072 Siêu-Aleis-Ngọc Thủ Chí Tôn (CHA)
+  2431073 Siêu-Aleis-Ngọc Thủ Chí Tôn (CHA)
+  2431081 Siêu-Ngọc Thủ Linh Hồn Thức Tỉnh (CHA)
+  2431082 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (CHA)
+  2431083 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (CHA)
+  2431091 Siêu-Crimson Angel-Ngọc Thủ (CHA)
+  2431092 Siêu-Aleis-Crimson Angel-Ngọc Thủ (CHA)
+  2431093 Siêu-Aleis-Crimson Angel-Ngọc Thủ (CHA)
+  2431121 Siêu-Sói Tuyết Odin-Ngọc Công (CHA)
+  2431122 Siêu-Aleis-Sói Tuyết Odin-Ngọc Công (CHA)
+  2431131 Siêu-Sói Tuyết Odin-Ngọc Thủ (CHA)
+  2431132 Siêu-Aleis-Sói Tuyết Odin-Ngọc Thủ (CHA)
+  2431141 Siêu-Trái Tim Bạc-Ngọc Công (CHA)
+  2431142 Siêu-Aleis-Trái Tim Bạc-Ngọc Công (CHA)
+  2431151 Siêu-Trái Tim Bạc-Ngọc Thủ (CHA)
+  2431152 Siêu-Aleis-Trái Tim Bạc-Ngọc Thủ (CHA)
+  2431181 Siêu-Celestial Glory-Ngọc Công (CHA)
+  2431182 Siêu-Aleis-Celestial Glory Ngọc Công (CHA)
+  2431191 Siêu-Celestial Glory-Ngọc Thủ (CHA)
+  2431192 Siêu-Aleis-Celestial Glory Ngọc Thủ (CHA)
+  2431201 Siêu-Tận Thế Lửa Đỏ-Ngọc Công (CHA)
+  2431202 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Công (CHA)
+  2431211 Siêu-Tận Thế Lửa Đỏ-Ngọc Thủ (CHA)
+  2431212 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Thủ (CHA)
+  6000130 Ngọc Thủ Hộ
+
+===== cfg_item_item =====
+  2080430 Ngọc Công Chinh Phục subType=42 type=None career=15 equipPos=None
+  2080431 Siêu-Ngọc Công-Conquest (STR) subType=42 type=None career=15 equipPos=None
+  2080432 Siêu-Aleis-Ngọc Công Chinh Phục (STR) subType=42 type=None career=15 equipPos=None
+  2080433 Siêu-Aleis-Ngọc Công Chinh Phục (STR) subType=42 type=None career=15 equipPos=None
+  2080442 Siêu-Aleis-Ngọc Công Vương Giả (STR) subType=42 type=None career=35 equipPos=None
+  2080443 Siêu-Aleis-Ngọc Công Vương Giả (STR) subType=42 type=None career=35 equipPos=None
+  2080444 Siêu-Aleis-Ngọc Công Vương Giả (STR) subType=42 type=None career=35 equipPos=None
+  2080470 Ngọc Công Sonata subType=42 type=None career=45 equipPos=None
+  2080471 Siêu-Ngọc Công-Sonata (STR) subType=42 type=None career=45 equipPos=None
+  2080472 Siêu-Aleis-Ngọc Công Sonata (STR) subType=42 type=None career=45 equipPos=None
+  2080473 Siêu-Aleis-Ngọc Công Sonata (STR) subType=42 type=None career=45 equipPos=None
+  2080490 Ngọc Công Linh Hồn Thức Tỉnh subType=42 type=None career=45 equipPos=None
+  2080491 Siêu-Ngọc Công Linh Hồn Thức Tỉnh (STR) subType=42 type=None career=45 equipPos=None
+  2080492 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (STR) subType=42 type=None career=45 equipPos=None
+  2080493 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (STR) subType=42 type=None career=45 equipPos=None
+  2080500 Crimson Angel-Ngọc Công subType=42 type=None career=45 equipPos=None
+  2080501 Siêu-Crimson Angel-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2080502 Siêu-Aleis-Crimson Angel-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2080503 Siêu-Aleis-Crimson Angel-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2080520 Holy Angel-Ngọc Công subType=42 type=None career=45 equipPos=None
+  2080531 Siêu-Ngọc Công-Combat (STR) subType=42 type=None career=15 equipPos=None
+  2081431 Siêu-Ngọc Công-Conquest (CHA) subType=42 type=None career=15 equipPos=None
+  2081432 Siêu-Aleis-Ngọc Công Chinh Phục (CHA) subType=42 type=None career=15 equipPos=None
+  2081433 Siêu-Aleis-Ngọc Công Chinh Phục (CHA) subType=42 type=None career=15 equipPos=None
+  2081442 Siêu-Aleis-Ngọc Công Vương Giả (CHA) subType=42 type=None career=35 equipPos=None
+  2081443 Siêu-Aleis-Ngọc Công Vương Giả (CHA) subType=42 type=None career=35 equipPos=None
+  2081444 Siêu-Aleis-Ngọc Công Vương Giả (CHA) subType=42 type=None career=35 equipPos=None
+  2081471 Siêu-Ngọc Công-Sonata (CHA) subType=42 type=None career=45 equipPos=None
+  2081472 Siêu-Aleis-Ngọc Công Sonata (CHA) subType=42 type=None career=45 equipPos=None
+  2081473 Siêu-Aleis-Ngọc Công Sonata (CHA) subType=42 type=None career=45 equipPos=None
+  2081491 Siêu-Ngọc Công Linh Hồn Thức Tỉnh (CHA) subType=42 type=None career=45 equipPos=None
+  2081492 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (CHA) subType=42 type=None career=45 equipPos=None
+  2081493 Siêu-Aleis-Ngọc Công Linh Hồn Thức Tỉnh (CHA) subType=42 type=None career=45 equipPos=None
+  2081501 Siêu-Crimson Angel-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2081502 Siêu-Aleis-Crimson Angel-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2081503 Siêu-Aleis-Crimson Angel-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2081531 Siêu-Ngọc Công-Combat (CHA) subType=42 type=None career=15 equipPos=None
+  2430011 Siêu-Ngọc Thủ-Combat (STR) subType=43 type=None career=15 equipPos=None
+  2430020 Ngọc Thủ Chinh Phục subType=43 type=None career=15 equipPos=None
+  2430021 Siêu-Ngọc Thủ-Conquest (STR) subType=43 type=None career=15 equipPos=None
+  2430022 Siêu-Aleis-Ngọc Thủ Chinh Phục (STR) subType=43 type=None career=15 equipPos=None
+  2430023 Siêu-Aleis-Ngọc Thủ Chinh Phục (STR) subType=43 type=None career=15 equipPos=None
+  2430024 Siêu-Aleis-Ngọc Thủ Chinh Phục (STR) subType=43 type=None career=15 equipPos=None
+  2430060 Ngọc Thủ Sonata subType=43 type=None career=45 equipPos=None
+  2430061 Siêu-Ngọc Thủ-Sonata (STR) subType=43 type=None career=45 equipPos=None
+  2430062 Siêu-Aleis-Ngọc Thủ Sonata (STR) subType=43 type=None career=45 equipPos=None
+  2430063 Siêu-Aleis-Ngọc Thủ Sonata (STR) subType=43 type=None career=45 equipPos=None
+  2430070 Ngọc Thủ Chí Tôn subType=43 type=None career=45 equipPos=None
+  2430071 Siêu-Ngọc Thủ Chí Tôn (STR) subType=43 type=None career=45 equipPos=None
+  2430072 Siêu-Aleis-Ngọc Thủ Chí Tôn (STR) subType=43 type=None career=45 equipPos=None
+  2430073 Siêu-Aleis-Ngọc Thủ Chí Tôn (STR) subType=43 type=None career=45 equipPos=None
+  2430080 Ngọc Thủ Linh Hồn Thức Tỉnh subType=43 type=None career=45 equipPos=None
+  2430081 Siêu-Ngọc Thủ Linh Hồn Thức Tỉnh (STR) subType=43 type=None career=45 equipPos=None
+  2430082 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (STR) subType=43 type=None career=45 equipPos=None
+  2430083 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (STR) subType=43 type=None career=45 equipPos=None
+  2430090 Crimson Angel-Ngọc Thủ subType=43 type=None career=45 equipPos=None
+  2430091 Siêu-Crimson Angel-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430092 Siêu-Aleis-Crimson Angel-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430093 Siêu-Aleis-Crimson Angel-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430120 Sói Tuyết Odin-Ngọc Công subType=42 type=None career=45 equipPos=None
+  2430121 Siêu-Sói Tuyết Odin-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430122 Siêu-Aleis-Sói Tuyết Odin-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430130 Sói Tuyết Odin-Ngọc Thủ subType=43 type=None career=45 equipPos=None
+  2430131 Siêu-Sói Tuyết Odin-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430132 Siêu-Aleis-Sói Tuyết Odin-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430141 Siêu-Trái Tim Bạc-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430142 Siêu-Aleis-Trái Tim Bạc-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430151 Siêu-Trái Tim Bạc-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430152 Siêu-Aleis-Trái Tim Bạc-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430180 Celestial Glory-Ngọc Công subType=42 type=None career=45 equipPos=None
+  2430181 Siêu-Celestial Glory-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430182 Siêu-Aleis-Celestial Glory Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430190 Celestial Glory-Ngọc Thủ subType=43 type=None career=45 equipPos=None
+  2430191 Siêu-Celestial Glory-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430192 Siêu-Aleis-Celestial Glory Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430200 Ngọc Công Tận Thế Lửa Đỏ subType=42 type=None career=45 equipPos=None
+  2430201 Siêu-Tận Thế Lửa Đỏ-Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430202 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Công (STR) subType=42 type=None career=45 equipPos=None
+  2430210 Ngọc Thủ Tận Thế Lửa Đỏ subType=43 type=None career=45 equipPos=None
+  2430211 Siêu-Tận Thế Lửa Đỏ-Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2430212 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Thủ (STR) subType=43 type=None career=45 equipPos=None
+  2431011 Siêu-Ngọc Thủ-Combat (CHA) subType=43 type=None career=15 equipPos=None
+  2431021 Siêu-Ngọc Thủ-Conquest (CHA) subType=43 type=None career=15 equipPos=None
+  2431022 Siêu-Aleis-Ngọc Thủ Chinh Phục (CHA) subType=43 type=None career=15 equipPos=None
+  2431023 Siêu-Aleis-Ngọc Thủ Chinh Phục (CHA) subType=43 type=None career=15 equipPos=None
+  2431024 Siêu-Aleis-Ngọc Thủ Chinh Phục (CHA) subType=43 type=None career=15 equipPos=None
+  2431061 Siêu-Ngọc Thủ-Sonata (CHA) subType=43 type=None career=45 equipPos=None
+  2431062 Siêu-Aleis-Ngọc Thủ Sonata (CHA) subType=43 type=None career=45 equipPos=None
+  2431063 Siêu-Aleis-Ngọc Thủ Sonata (CHA) subType=43 type=None career=45 equipPos=None
+  2431071 Siêu-Ngọc Thủ Chí Tôn (CHA) subType=43 type=None career=45 equipPos=None
+  2431072 Siêu-Aleis-Ngọc Thủ Chí Tôn (CHA) subType=43 type=None career=45 equipPos=None
+  2431073 Siêu-Aleis-Ngọc Thủ Chí Tôn (CHA) subType=43 type=None career=45 equipPos=None
+  2431081 Siêu-Ngọc Thủ Linh Hồn Thức Tỉnh (CHA) subType=43 type=None career=45 equipPos=None
+  2431082 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (CHA) subType=43 type=None career=45 equipPos=None
+  2431083 Siêu-Aleis-Ngọc Thủ Linh Hồn Thức Tỉnh (CHA) subType=43 type=None career=45 equipPos=None
+  2431091 Siêu-Crimson Angel-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431092 Siêu-Aleis-Crimson Angel-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431093 Siêu-Aleis-Crimson Angel-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431121 Siêu-Sói Tuyết Odin-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431122 Siêu-Aleis-Sói Tuyết Odin-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431131 Siêu-Sói Tuyết Odin-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431132 Siêu-Aleis-Sói Tuyết Odin-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431141 Siêu-Trái Tim Bạc-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431142 Siêu-Aleis-Trái Tim Bạc-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431151 Siêu-Trái Tim Bạc-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431152 Siêu-Aleis-Trái Tim Bạc-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431181 Siêu-Celestial Glory-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431182 Siêu-Aleis-Celestial Glory Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431191 Siêu-Celestial Glory-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431192 Siêu-Aleis-Celestial Glory Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431201 Siêu-Tận Thế Lửa Đỏ-Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431202 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Công (CHA) subType=42 type=None career=45 equipPos=None
+  2431211 Siêu-Tận Thế Lửa Đỏ-Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  2431212 Siêu-Aleis-Tận Thế Lửa Đỏ Ngọc Thủ (CHA) subType=43 type=None career=45 equipPos=None
+  6000130 Ngọc Thủ Hộ subType=602 type=6 career=None equipPos=None
+
+===== cfg_Item_buy: hang ban =====
+
+===== Do dang mac (mac) trong file luu =====
+luu_1811794812905099000.json ten=MUVNG nghe=44:
+    7300013 Tinh Linh Hướng Dương
+    2220050 Sừng Sói Tinh-Phá Hủy
+    2260010 Bông Tai Lửa
+    14060010 Ngọc Huỳnh Quang Lv6 (Gió)
+    13060010 Ngọc Huỳnh Quang Lv6 (Băng)
+    12060010 Ngọc Huỳnh Quang Lv6 (Nước)
+    2180060 Nhẫn Fire
+    31003302 Choàng Archangel +2
+    2190010 Dây Fire
+    31003202 Áo Archangel +2
+    31003301 Choàng Archangel
+    31003502 Bao Tay Archangel +2
+    31003602 Giày Archangel +2
+    31003404 Quần Archangel +4
+    2200340 Cánh Mộng Yểm
+    2132492 Siêu-Quần Ma Hồn Tận Thế Lửa Đỏ Kevin (INT)
+    2162492 Siêu-Giày Ma Hồn Tận Thế Lửa Đỏ Kevin (INT)
+    2060372 Siêu-Passy-Tận Thế Lửa Đỏ-Trượng Đơn
+    2142492 Siêu-Nón Ma Hồn Tận Thế Lửa Đỏ Kevin (INT)
+    2152492 Siêu-Bao Tay Ma Hồn Tận Thế Lửa Đỏ Kevin (INT)
+    10400008 Bùa Bảo Vệ-Sử Thi (III)
+    46003501 Tay Ma Kỵ Khione
+    46003401 Quần Ma Kỵ Khione
+    46003301 Áo Choàng Ma Kỵ Khione
+    46003601 Giày Ma Kỵ Khione
+    46003701 Kiếm Ma Khione Everfrost
+    10400007 Bùa Bảo Vệ-Sử Thi (II)
+    19000020 Thẻ Đặc Quyền Cao (30 ngày)
+    19000010 Thẻ Đặc Quyền (30 ngày)
+    37003201 Áo Devil Ride Freyr
+    46004501 Trượng Ma Hồn Khione Everfrost
+    2200582 Cánh Archangel +3
+    22005505 Bình Nhuộm Cánh Archangel (Đỏ)
+    2172492 Siêu-Giáp Ma Hồn Tận Thế Lửa Đỏ Kevin (INT)
+    2060372 Siêu-Passy-Tận Thế Lửa Đỏ-Trượng Đơn
+    2210051 Ác Ma Cường Hóa (HP vô hạn)
+    19134020 Thẻ Phúc Lợi MU Coin (Quý)
+    2290130 Huy Hiệu Ánh Sao (5 Sao)
+luu_1811795256177386000.json ten=SOUL nghe=42:
+    19133010 Thẻ Phúc Lợi MU Coin (Cao)
+    7300013 Tinh Linh Hướng Dương
+    2220050 Sừng Sói Tinh-Phá Hủy
+    2260010 Bông Tai Lửa
+    2180060 Nhẫn Fire
+    19000020 Thẻ Đặc Quyền Cao (30 ngày)
+    19000010 Thẻ Đặc Quyền (30 ngày)
+    2190010 Dây Fire
+    2200563 Cánh Archangel +4
+    31002202 Áo Archangel +2
+    31004101 Nhẫn Archangel (Phải)
+    31004001 Nhẫn Archangel (Trái)
+    22005504 Bình Nhuộm Cánh Archangel (Tím)
+    46001104 Trượng Ngắn Khione Everfrost +4
+    46002104 Khiên Khione Everfrost +4
+    46002204 Áo Pháp Sư Khione +4
+    46002404 Quần Pháp Sư Khione +4
+    46002604 Giày Pháp Sư Khione +4
+    46002504 Tay Pháp Sư Khione +4
+    2200753 Cánh Băng Vĩnh Kết Khione +4
+    46002303 Nón Pháp Sư Khione +3
+    19134020 Thẻ Phúc Lợi MU Coin (Quý)
+    2260010 Bông Tai Lửa
+    22201724 Thiên Thực +4
+    2180060 Nhẫn Fire
+    31002502 Bao Tay Archangel +2
+    31002403 Quần Archangel +3
+    31002602 Giày Archangel +2
+    31002302 Nón Archangel +2
+    31005401 Huy Chương Archangel
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    22007403 Bình Nhuộm Cánh Băng Khione (Trắng)
+    161001104 Pháp Trượng Khế Ước Thần Eros +4
+    161002504 Bao Tay Dark Wizard Eros +4
+    161002404 Quần Dark Wizard Eros +4
+    161002304 Nón Dark Wizard Eros +4
+    161002104 Khiên Khế Ước Thần Eros +4
+    161002204 Áo Dark Wizard Eros +4
+    161002604 Giày Dark Wizard Eros +4
+    2210051 Ác Ma Cường Hóa (HP vô hạn)
+    2060372 Siêu-Passy-Tận Thế Lửa Đỏ-Trượng Đơn
+    2810402 Siêu-Passy-Tận Thế Lửa Đỏ-Khiên Phép
+    2204023 Cánh Lông Vũ Sét Auxo +4
+    2200820 Ánh Sáng Mây Mù
+    222901244 Chân Bubble Bobble +4
+    222901254 Giáp Vai Bubble Bobble +4
+    222901213 Giáp Cánh Bubble Bobble +3
+    222901224 Yên Bubble Bobble +4
+    222901234 Giáp Bubble Bobble +4
+    222900203 Bubble Bobble +3
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    11150010 Ngọc Huỳnh Quang Lv15 (Lửa)
+    13140010 Ngọc Huỳnh Quang Lv14 (Băng)
+    13140010 Ngọc Huỳnh Quang Lv14 (Băng)
+    13140010 Ngọc Huỳnh Quang Lv14 (Băng)
+    13140010 Ngọc Huỳnh Quang Lv14 (Băng)
+    2290127 Huy Hiệu Ánh Sao (2 Sao)
+    2132472 Siêu-Passy-Tận Thế Lửa Đỏ-Nón Ma Ảo
+    22201782 Bình Nhuộm Màu Sắc Thiên Thực-Tím
+    23060610 Phiến Đá Cổ Xưa-Vũ Khí Chính +10
+    2172472 Siêu-Passy-Tận Thế Lửa Đỏ-Giày Ma Ảo
+    2162472 Siêu-Passy-Tận Thế Lửa Đỏ-Bao Tay Ma Ảo
+    2152472 Siêu-Passy-Tận Thế Lửa Đỏ-Quần Ma Ảo
+    2142472 Siêu-Passy-Tận Thế Lửa Đỏ-Giáp Ma Ảo
+    22008004 Bình Nhuộm Cánh Auxo-Vàng  
+luu_1811795507614385000.json ten=GL nghe=17:
+    2200278 Cánh Disaster
+    19133010 Thẻ Phúc Lợi MU Coin (Cao)
+    31006901 Áo Archangel
+    7300013 Tinh Linh Hướng Dương
+    2370041 Siêu-Giáo Dài May Mắn
+    2142231 Siêu-Giáp Romust
+    19000010 Thẻ Đặc Quyền (30 ngày)
+    2290115 Huy Hiệu Vàng (5 Sao)
+    2210051 Ác Ma Cường Hóa (HP vô hạn)
+    2172241 Siêu-Giày Grosy
+    2152241 Siêu-Quần Grosy
+    2162241 Siêu-Bao Tay Grosy
+    2132241 Siêu-Nón Grosy
+    2260010 Bông Tai Lửa
+luu_1811795620982660000.json ten=MinhHiệ nghe=23:
+    19133010 Thẻ Phúc Lợi MU Coin (Cao)
+    2090072 Siêu-Cung Chaos
+    7300013 Tinh Linh Hướng Dương
+    19000010 Thẻ Đặc Quyền (30 ngày)
+    2170151 Siêu-Giày Nữ Thần
+    2260010 Bông Tai Lửa
+    2130151 Siêu-Nón Nữ Thần
+    2210051 Ác Ma Cường Hóa (HP vô hạn)
+    31002801 Nón Archangel
+    2240061 Siêu-Ống Tên Silverwing
+    31002701 Áo Archangel
+    31002901 Quần Archangel
+    19000020 Thẻ Đặc Quyền Cao (30 ngày)
+    19134020 Thẻ Phúc Lợi MU Coin (Quý)
+    2140151 Siêu-Áo Nữ Thần
+    2150151 Siêu-Quần Nữ Thần
+    2290116 Huy Hiệu Bạch Kim (1 Sao)
+    2160151 Siêu-Bao Tay Nữ Thần
+    2200118 Cánh Sinh Mệnh
+luu_1811797240506732000.json ten=M2210 nghe=36:
+    19133010 Thẻ Phúc Lợi MU Coin (Cao)
+    7300013 Tinh Linh Hướng Dương
+    31005701 Áo Archangel
+    31005901 Quần Archangel
+    2210051 Ác Ma Cường Hóa (HP vô hạn)
+    31006101 Giày Archangel
+    19000010 Thẻ Đặc Quyền (30 ngày)
+    31006001 Tay Archangel
+    19000020 Thẻ Đặc Quyền Cao (30 ngày)
+    31005801 Nón Archangel
+    2220050 Sừng Sói Tinh-Phá Hủy
+    2260010 Bông Tai Lửa
+    222038631 Giáp Cổ Griffin Cánh Vàng
+    222038621 Giáp Cánh Griffin Cánh Vàng
+    222038611 Giáp Đầu Griffin Cánh Vàng
+    222038651 Giáp Chân Griffin Cánh Vàng
+    222038641 Giáp Ngực Griffin Cánh Vàng
+    222037601 Griffin Cánh Vàng
+    2172011 Siêu-Giày Redwings
+    2162011 Siêu-Bao Tay Redwings
+    2142011 Siêu-Áo Redwings
+    2290120 Huy Hiệu Bạch Kim (5 Sao)
+    2152011 Siêu-Quần Redwings
+    2132011 Siêu-Nón Redwings
+    2200514 Cánh Dimension
+    46005001 Nón Summoner Khione
+    46004701 Trượng Phép Khione Everfrost
+    46004801 Sách Khione Everfrost
+    46004901 Áo Summoner Khione
+    46005201 Bao Tay Summoner Khione
+    46005101 Quần Summoner Khione
+    46005301 Giày Summoner Khione
+    2060222 Siêu-Lucy-Trượng Demon
+    2450173 Siêu-Lucy-Sách Phép Ma Linh
+    60005201 Bao Tay Summoner Demeter
+    60005101 Quần Summoner Demeter
+    60005301 Giày Summoner Demeter
+    60004701 Trượng Phép Canh Tác Demeter
+    60004801 Sách Canh Tác Demeter
+    60004901 Áo Summoner Demeter
+    60005001 Nón Summoner Demeter
+    2200963 Cánh Hoàng Kim Freyja +4
+    22201764 Thiên Thực +4
+luu_tru.json ten=None nghe=None:
+    2230001 Áo Choàng Magic Gladiator
+    2260010 Bông Tai Lửa
+    2160241 Siêu-Bao Tay Thunderbolt (STR)
+    2130241 Siêu-Mặt Nạ Thunder (STR)
+    2150241 Siêu-Quần Thunderbolt (STR)
+    2180060 Nhẫn Fire
+    2010112 Siêu-Hans-Kiếm Lightning
+    2010111 Siêu-Kiếm Lightning
+    2140182 Siêu-Kevin-Áo Atlans (STR)
+    2170242 Siêu-Kevin-Giày Thunderbolt (STR)
+    7300013 Tinh Linh Hướng Dương
+    31003201 Áo Archangel
+    31003601 Giày Archangel
+    2200098 Cánh Magic
+    31003301 Choàng Archangel
+    31003401 Quần Archangel
+    2220050 Sừng Sói Tinh-Phá Hủy
+    31003501 Tay Archangel
+    19000020 Thẻ Đặc Quyền Cao (30 ngày)
+    42005501 Bông Tai Cynthia
+    43005401 Nhẫn Nox
+    42005401 Nhẫn Cynthia
+    42005401 Nhẫn Cynthia
+    43005401 Nhẫn Nox
+    2210041 Thiên Sứ Cường Hóa (HP vô hạn)
+    2290118 Huy Hiệu Bạch Kim (3 Sao)
