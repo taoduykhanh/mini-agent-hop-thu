@@ -1,0 +1,137 @@
+Bao cao t029 luc 2026-12-14 16:54:45
+
+===== server.py (12 cho khop) =====
+  396     DL["nap_moi_ngay"] = [r for r in (t if isinstance(t, list) else list(t.values()))]
+  397     t = doc_cfg("cfg_recharge_dailyrecharge", theo_id=False)
+  398     DL["nap_tich_luy"] = [r for r in (t if isinstance(t, list) else list(t.values()))]
+  399     t = doc_cfg("cfg_recharge_directrepay", theo_id=False)
+  400     DL["hoan_tra"] = sorted((t if isinstance(t, list) else list(t.values())), key=lambda r: r.get("order") or 0)
+  401 
+  402 
+  403 def nap_the_dac_quyen():
+  404     """DL["the_o"] = {itemId: (o, equipTime ms)} - vat pham dung (useParam 8) dat vao o dac biet 4000-4011
+  ...
+ 1293                 cs = nd["basicInfo"].setdefault("counts", {}).setdefault("counts", [])
+ 1294                 dm = {str(k) for k in self.vt.get("dem_mua", {})} | {str(c.get("key")) for c in cs}
+ 1295                 dm = {k for k in dm if k in DL["dem_mua"]}
+ 1296                 cs[:] = [c for c in cs if str(c.get("key")) not in dm] + [self.dem_mua_goi(k) for k in sorted(dm)]
+ 1297                 # qua da nhan (cfg_gift_gift.countKey: Phuc Loi > Nap Moi Ngay 40113xx, Nap Tich Luy, Hoan Tra...):
+ 1298                 # client khong hoi lai (Recharge_WelfareUI doc RefreshData) -> goi bat khong co thi nut Nhan van hien
+ 1299                 qk = {str(q.get("countKey")) for q in DL["qua"].values() if q.get("countKey")}
+ 1300                 qk = {k for k in self.vt.get("dem", {}) if k in qk and k not in dm and self.dem(k) > 0}
+ 1301                 cs[:] = [c for c in cs if str(c.get("key")) not in qk] + [
+  ...
+ 2487         return moi
+ 2488 
+ 2489     def nap_trieu_phieu(self, tra):
+ 2490         """Goi ao "1.000.000 Phieu" (id 4009999, hook client them vao Phuc Loi > Phieu): phat thang 1.000.000 Phieu
+ 2491         (1000260, chong toi 99999999) vao tui, cong tong nap (Hoan Tra) nhu goi Phieu that. Khong gioi han luot."""
+ 2492         bc = {"items": {}, "coins": {}, "removeItem": []}
+ 2493         da = self.them(1000260, 1000000, bc, bind=1)
+ 2494         self.gui_tui(bc)
+ 2495         self.gui_thu_cho("Phiếu nạp (túi đầy)")
+  ...
+ 2504     def h_ReqCheckRecharge(self, req):
+ 2505         """Nap tien (offline): client tab3 (khanh_offline.lua) thay DataToCSharpMgr.Pay -> gui ReqCheckRecharge{id goi}.
+ 2506         Phat noi dung goi cfg_recharge_recharge vao tui (diamond = vd 999 Phieu / Gem, reward = thuong, rewardKey = thuong
+ 2507         lan dau), cong bo dem countKey; tra ResCheckRecharge result=false -> client KHONG mo thanh toan SDK VNG.
+ 2508         So Phieu nhan duoc cong vao tong nap (Hoan Tra)."""
+ 2509         goi = next((g for g in DL.get("goi_nap", []) if str(g["id"]) == str(req.get("id"))), None)
+ 2510         tra = {"result": False, "type": 0, "id": int(req.get("id") or 0), "rmb": int(req.get("rmb") or 0),
+ 2511                "name": str(req.get("name") or "")}
+ 2512         if str(req.get("id")) == str(GOI_TRIEU_PHIEU):         # goi ao Phuc Loi > Phieu (khanh_offline.lua)
+  ...
+ 2527         for k in (goi.get("countKey"), rk):
+ 2528             if k:
+ 2529                 self.tang_dem(k)
+ 2530                 dem.append(str(k))
+ 2531         nap = theo_ma[1000260] + theo_ma[1000261]                      # Phieu nap duoc = tong nap (Hoan Tra)
+ 2532         self.vt["nap_them"] = int(self.vt.get("nap_them") or 0) + nap
+ 2533         self.gui_tui(bc)
+ 2534         self.gui(TEN["ResCheckRecharge"], tra, doi=False)
+ 2535         for k in dem:
+  ...
+ 2719         nhan = Counter()
+ 2720         for ma, so in hoan.items():
+ 2721             self.them(ma, so, bc)
+ 2722             nhan[DL["ten_vp"].get(str(ma), str(ma))] += so
+ 2723         # vat pham theo nghe (hoan tra type 2 / 5) trong tui, do dang mac, kho -> ban cua nghe moi (giu +N, cuong hoa)
+ 2724         nv_vp = DL.get("nghe_vp", {})
+ 2725         dung = lambda ma: not nv_vp.get(int(ma)) or any(x % 10 == lop and x <= moi for x in nv_vp[int(ma)])
+ 2726         doi_vp = []
+ 2727         cho = [("tui", i) for i in self.vt["tui"]["items"]] + [("mac", e) for e in self.vt["mac"]] \
+  ...
+ 3976         if m.get("t") == 1602:
+ 3977             return phieu
+ 3978         if m.get("t") == 1601:
+ 3979             return ngay if phieu >= int(m.get("p") or 0) else 0
+ 3980         if m.get("t") == 1603:                          # tong nap tich luy (Hoan Tra)
+ 3981             return self.tong_nap()
+ 3982         return 0
+ 3983 
+ 3984     def tong_nap(self):
+  ...
+ 3986         Tieu phieu mua goi KHONG cong (tranh tinh 2 lan; goi mua bang phieu deu gioi han luot)."""
+ 3987         return int(CH.get("da_nap_phieu") or 0) + int(self.vt.get("nap_them") or 0)
+ 3988 
+ 3989     def h_ReqDirectRepayInfo(self, req=None):
+ 3990         """Phuc Loi - Hoan Tra (cfg_recharge_directrepay, 95 moc / 15 nhom, rechargePoint = tong phieu nap): goi that gui
+ 3991         cac moc cua NHOM DANG MO (nhom thap nhat con moc chua nhan) {id, canGet = du phieu, alreadyGet = da nhan} + current;
+ 3992         client hien nhom truoc la da nhan. Nhan het nhom -> nhom sau, toi moc cuoi (5.369.280)."""
+ 3993         tong, ds = self.tong_nap(), DL.get("hoan_tra", [])
+ 3994         da = lambda r: self.dem((DL["qua"].get(str(r["giftId"])) or {}).get("countKey") or 0) > 0
+  ...
+ 4140             self.gui(TEN["ResCount"], dict(self.dong_dem(key), key=int(key), updateTime=str(gio_ms())), doi=False)
+ 4141         self.nv_su_kien("trang_thai")
+ 4142         ghi_luu(self.vt)
+ 4143         self.log("Nhan qua %s -> %s" % (req.get("id"), ", ".join("%s x%d" % kv for kv in nhan.items())))
+ 4144         if {str(r["giftId"]) for r in DL.get("hoan_tra", [])} & {str(g) for g in req.get("id") or []}:
+ 4145             self.h_ReqDirectRepayInfo()                    # Hoan Tra: cap nhat moc / sang nhom sau
+ 4146 
+ 4147     def bao_loi(self, chu):
+ 4148         self.gui(TEN["ResPrompt"], {"msg": chu, "type": 2}, doi=False)
+  ...
+
+===== Log server: dong nhac hoan tra / nhan (2000 dong cuoi) =====
+
+--- 40 dong log cuoi ---
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 0 mon
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 1 mon
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 2 mon
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 0 mon
+16:53:02 Giet Orc Warrior (101200101) +23408 exp, roi 0 mon
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 1 mon
+16:53:02 Giet Orc Warrior (101200101) +23408 exp, roi 1 mon
+16:53:02 Giet Orc Warrior (101200101) +23408 exp, roi 1 mon
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 1 mon
+16:53:02 Giet Orc Warrior (101200101) +23408 exp, roi 2 mon
+16:53:02 Giet Orc Warrior (101200101) +23408 exp, roi 0 mon
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 1 mon
+16:53:02 Giet Orc Archer (101200102) +23408 exp, roi 1 mon
+16:53:02 Giet Orc Warrior (101200101) +23408 exp, roi 0 mon
+16:53:03 Ra pho ban (tu thoat) -> map 1003 (210,30)
+16:53:04 ReqLoginMap -> 8 goi, toa do (210,30), quai gui sau 1.5s
+16:53:05 Gui tam nhin: 0 quai quanh (210,30)
+16:53:08 Tra nhiem vu 100343 Đẳng cấp đạt Lv45 -> {'Bình MP-Nhỏ': 50, 'Zen': 200000, 'EXP': 200000}
+16:53:08 Nhiem vu moi co the nhan: 100331 Đến Lost Tower
+16:53:09 Tra nhiem vu 20012 Blood Castle -> {'Bình HP-Nhỏ': 50, 'Bình MP-Nhỏ': 99, 'EXP': 100000, 'Nước EXP-Nhanh': 1}
+16:53:12 Doi map -> 100501 kenh 1 (211,77) [10050101 Lost Tower 1]
+16:53:13 Nhiem vu 100331 Đến Lost Tower: XONG muc tieu, cho tra
+16:53:13 ReqLoginMap -> 8 goi, toa do (211,77), quai gui sau 1.5s
+16:53:15 Gui tam nhin: 6 quai quanh (211,77)
+16:53:17 Tra nhiem vu 100331 Đến Lost Tower -> {'Bình HP-Nhỏ': 50, 'Zen': 300000}
+16:53:17 Nhiem vu moi co the nhan: 100346 Siêu-Bộ Cánh Đỏ
+16:53:27 Cong diem {'energy': 3, 'agility': 2} -> con 0 diem; doi: mau +0, sat thuong +0..+0, phong thu +0
+16:53:40 Nhan qua [400002] -> Ngọc Bless x1, Con Dấu Dịch Chuyển Ngẫu Nhiên x50
+16:53:42 Nhan qua [600001] -> Ngọc Soul x1, MU Coin Khóa x100
+16:53:43 Nhan qua [600002] -> Ngọc Soul x1, MU Coin Khóa x100
+16:53:43 Nhan qua [600003] -> Ngọc Soul x1, MU Coin Khóa x200
+16:53:47 Giet Toxic Specter (Hoàng Kim) (100510) +414960 exp, roi 3 mon
+16:53:54 Mua goi 1000100 (4998元档充值) bang 69999 Phieu -> Gem x49980, Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh x1, Mảnh Kỹ Năng x200, Ngọc Life x20
+16:54:00 Nhan qua [1700006] -> Sừng Sói Tinh-Phá Hủy x1, MU Coin x40000, Pháo Hoa x2
+16:54:01 Nhan qua [1700005] -> Rương Kỹ Năng Tùy Chọn Lv5 x1, MU Coin x20000, Pháo Hoa x2
+16:54:06 Mo 4 Pháo Hoa -> Ngọc Soul x2, Ngọc Chaos x1, Ngọc Bless x1
+16:54:07 Giet Toxic Specter (Hoàng Kim) (100510) +414960 exp, roi 4 mon
+16:54:19 !! mo ruong chon 52100030: lua chon ['521003110#1'] khong hop le
+16:54:22 Ban [('Bao Tay Truyền Thuyết', 1), ('Quần Atlans', 1), ('Siêu-Áo Synutra (CHA)', 1), ('Nón Truyền Thuyết', 1), ('Quần Thánh Hồn', 1), ('Nón Dragonlord', 1), ('Siêu-Holy-Quyền Đao (STR)', 1), ('Siêu-Áo Hurricane', 1), ('Siêu-Áo Wind', 1), ('S
+16:54:32 Sap xep tui
