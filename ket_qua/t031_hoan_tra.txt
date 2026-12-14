@@ -1,0 +1,213 @@
+Bao cao t031 luc 2026-12-14 18:47:56
+Da goi nap_hop_qua()
+Da goi nap_qua_nap()
+hoan_tra: 95 moc | qua: 3085 | hop_qua: 13985 hop | nghe_vp: 0 mon
+
+===== Moc Hoan Tra =====
+moc id=1001 order=1 rechargePoint=7990 giftId=1700001 rewardBox=603101
+moc id=1002 order=2 rechargePoint=23970 giftId=1700002 rewardBox=603102
+moc id=1003 order=3 rechargePoint=47940 giftId=1700003 rewardBox=603103
+moc id=1004 order=4 rechargePoint=79900 giftId=1700004 rewardBox=603104
+moc id=1005 order=5 rechargePoint=95880 giftId=1700005 rewardBox=603109
+moc id=1006 order=6 rechargePoint=111860 giftId=1700006 rewardBox=603110
+moc id=1007 order=7 rechargePoint=127840 giftId=1700007 rewardBox=603111
+moc id=1008 order=8 rechargePoint=151810 giftId=1700008 rewardBox=603112
+moc id=1009 order=9 rechargePoint=191760 giftId=1700009 rewardBox=603113
+moc id=1010 order=10 rechargePoint=239700 giftId=1700010 rewardBox=603114
+moc id=1011 order=11 rechargePoint=271660 giftId=1700011 rewardBox=603120
+moc id=1012 order=12 rechargePoint=319600 giftId=1700012 rewardBox=603121
+moc id=1013 order=13 rechargePoint=367540 giftId=1700013 rewardBox=603122
+moc id=1014 order=14 rechargePoint=431460 giftId=1700014 rewardBox=603123
+moc id=1015 order=15 rechargePoint=495380 giftId=1700015 rewardBox=603124
+moc id=1016 order=16 rechargePoint=559300 giftId=1700016 rewardBox=603125
+moc id=1017 order=17 rechargePoint=591260 giftId=1700017 rewardBox=603126
+moc id=1018 order=18 rechargePoint=639200 giftId=1700018 rewardBox=603127
+moc id=1019 order=19 rechargePoint=687140 giftId=1700019 rewardBox=603128
+moc id=1020 order=20 rechargePoint=735080 giftId=1700020 rewardBox=603129
+moc id=1021 order=21 rechargePoint=799000 giftId=1700021 rewardBox=603130
+moc id=1022 order=22 rechargePoint=846940 giftId=1700022 rewardBox=603131
+moc id=1023 order=23 rechargePoint=894880 giftId=1700023 rewardBox=603132
+moc id=1024 order=24 rechargePoint=942820 giftId=1700024 rewardBox=603133
+moc id=1025 order=25 rechargePoint=990760 giftId=1700025 rewardBox=603134
+moc id=1026 order=26 rechargePoint=1038700 giftId=1700026 rewardBox=603135
+moc id=1027 order=27 rechargePoint=1086640 giftId=1700027 rewardBox=603136
+moc id=1028 order=28 rechargePoint=1134580 giftId=1700028 rewardBox=603137
+moc id=1029 order=29 rechargePoint=1182520 giftId=1700029 rewardBox=603138
+moc id=1030 order=30 rechargePoint=1230460 giftId=1700030 rewardBox=603139
+moc id=1031 order=31 rechargePoint=1278400 giftId=1700031 rewardBox=603140
+moc id=1032 order=32 rechargePoint=1342320 giftId=1700032 rewardBox=603141
+moc id=1033 order=33 rechargePoint=1406240 giftId=1700033 rewardBox=603142
+moc id=1034 order=34 rechargePoint=1470160 giftId=1700034 rewardBox=603143
+moc id=1035 order=35 rechargePoint=1534080 giftId=1700035 rewardBox=603144
+moc id=1036 order=36 rechargePoint=1598000 giftId=1700036 rewardBox=603145
+moc id=1037 order=37 rechargePoint=1661920 giftId=1700037 rewardBox=603146
+moc id=1038 order=38 rechargePoint=1725840 giftId=1700038 rewardBox=603147
+moc id=1039 order=39 rechargePoint=1789760 giftId=1700039 rewardBox=603148
+moc id=1040 order=40 rechargePoint=1853680 giftId=1700040 rewardBox=603149
+moc id=1041 order=41 rechargePoint=1917600 giftId=1700041 rewardBox=603150
+moc id=1042 order=42 rechargePoint=1981520 giftId=1700042 rewardBox=603151
+moc id=1043 order=43 rechargePoint=2045440 giftId=1700043 rewardBox=603152
+moc id=1044 order=44 rechargePoint=2109360 giftId=1700044 rewardBox=603153
+moc id=1045 order=45 rechargePoint=2173280 giftId=1700045 rewardBox=603154
+moc id=1046 order=46 rechargePoint=2237200 giftId=1700046 rewardBox=603155
+moc id=1048 order=47 rechargePoint=2301120 giftId=1700048 rewardBox=603157
+moc id=1049 order=48 rechargePoint=2365040 giftId=1700049 rewardBox=603158
+moc id=1050 order=49 rechargePoint=2428960 giftId=1700050 rewardBox=603159
+moc id=1051 order=50 rechargePoint=2492880 giftId=1700051 rewardBox=603160
+moc id=1047 order=51 rechargePoint=2556800 giftId=1700047 rewardBox=603156
+moc id=1052 order=52 rechargePoint=2620720 giftId=1700052 rewardBox=603161
+moc id=1053 order=53 rechargePoint=2684640 giftId=1700053 rewardBox=603162
+moc id=1054 order=54 rechargePoint=2748560 giftId=1700054 rewardBox=603163
+moc id=1055 order=55 rechargePoint=2812480 giftId=1700055 rewardBox=603164
+moc id=1056 order=56 rechargePoint=2876400 giftId=1700056 rewardBox=603165
+moc id=1057 order=57 rechargePoint=2940320 giftId=1700057 rewardBox=603166
+moc id=1058 order=58 rechargePoint=3004240 giftId=1700058 rewardBox=603167
+moc id=1059 order=59 rechargePoint=3068160 giftId=1700059 rewardBox=603168
+moc id=1060 order=60 rechargePoint=3132080 giftId=1700060 rewardBox=603169
+moc id=1061 order=61 rechargePoint=3196000 giftId=1700061 rewardBox=603170
+moc id=1062 order=62 rechargePoint=3259920 giftId=1700062 rewardBox=603171
+moc id=1063 order=63 rechargePoint=3323840 giftId=1700063 rewardBox=603172
+moc id=1064 order=64 rechargePoint=3387760 giftId=1700064 rewardBox=603173
+moc id=1065 order=65 rechargePoint=3451680 giftId=1700065 rewardBox=603174
+moc id=1066 order=66 rechargePoint=3515600 giftId=1700066 rewardBox=603175
+moc id=1067 order=67 rechargePoint=3579520 giftId=1700067 rewardBox=603176
+moc id=1068 order=68 rechargePoint=3643440 giftId=1700068 rewardBox=603177
+moc id=1069 order=69 rechargePoint=3707360 giftId=1700069 rewardBox=603178
+moc id=1070 order=70 rechargePoint=3771280 giftId=1700070 rewardBox=603179
+moc id=1071 order=71 rechargePoint=3835200 giftId=1700071 rewardBox=603180
+moc id=1072 order=72 rechargePoint=3899120 giftId=1700072 rewardBox=603181
+moc id=1073 order=73 rechargePoint=3963040 giftId=1700073 rewardBox=603182
+moc id=1074 order=74 rechargePoint=4026960 giftId=1700074 rewardBox=603183
+moc id=1075 order=75 rechargePoint=4090880 giftId=1700075 rewardBox=603184
+moc id=1076 order=76 rechargePoint=4154800 giftId=1700076 rewardBox=603185
+moc id=1077 order=77 rechargePoint=4218720 giftId=1700077 rewardBox=603186
+moc id=1078 order=78 rechargePoint=4282640 giftId=1700078 rewardBox=603187
+moc id=1079 order=79 rechargePoint=4346560 giftId=1700079 rewardBox=603188
+moc id=1080 order=80 rechargePoint=4410480 giftId=1700080 rewardBox=603189
+moc id=1081 order=81 rechargePoint=4474400 giftId=1700081 rewardBox=603190
+moc id=1082 order=82 rechargePoint=4538320 giftId=1700082 rewardBox=603191
+moc id=1083 order=83 rechargePoint=4602240 giftId=1700083 rewardBox=603192
+moc id=1084 order=84 rechargePoint=4666160 giftId=1700084 rewardBox=603193
+moc id=1085 order=85 rechargePoint=4730080 giftId=1700085 rewardBox=603194
+moc id=1086 order=86 rechargePoint=4794000 giftId=1700086 rewardBox=603195
+moc id=1087 order=87 rechargePoint=4857920 giftId=1700087 rewardBox=603196
+moc id=1088 order=88 rechargePoint=4921840 giftId=1700088 rewardBox=603197
+moc id=1089 order=89 rechargePoint=4985760 giftId=1700089 rewardBox=603198
+moc id=1090 order=90 rechargePoint=5049680 giftId=1700090 rewardBox=603199
+moc id=1091 order=91 rechargePoint=5113600 giftId=1700091 rewardBox=603200
+moc id=1092 order=92 rechargePoint=5177520 giftId=1700092 rewardBox=603201
+moc id=1093 order=93 rechargePoint=5241440 giftId=1700093 rewardBox=603202
+moc id=1094 order=94 rechargePoint=5305360 giftId=1700094 rewardBox=603203
+moc id=1095 order=95 rechargePoint=5369280 giftId=1700095 rewardBox=603204
+
+===== Hop qua cua cac moc Hoan Tra co trang bi theo nghe =====
+
+===== Qua tab3 da nhan: 1700001-1700006, 300001-300003 =====
+gift 1700001 rewardBox=603101 countKey=1700001 buyCondition=1801#1603001
+--- hop 603101 (gift 1700001): 10 dong ---
+  layer=1 item=52000008 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[] condition=[[[201, [11]]]] weight=1 count=1
+  layer=1 item=52000009 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[] condition=[[[201, [12]]]] weight=1 count=1
+  layer=1 item=52000010 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[] condition=[[[201, [13]]]] weight=1 count=1
+  layer=1 item=52100011 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[] condition=[[[201, [14]]]] weight=1 count=1
+  layer=1 item=52100012 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[] condition=[[[201, [15]]]] weight=1 count=1
+  layer=1 item=52100013 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[] condition=[[[201, [16]]]] weight=1 count=1
+  layer=1 item=52000450 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[] condition=[[[201, [17]]]] weight=1 count=1
+  layer=1 item=52000511 Rương Kỹ Năng Lv4 Tự Chọn nghe=[] condition=[[[201, [18]]]] weight=1 count=1
+  layer=2 item=1000020 MU Coin nghe=[] condition=None weight=1 count=20000
+  layer=3 item=53090002 Pháo Hoa nghe=[] condition=None weight=1 count=2
+gift 1700002 rewardBox=603102 countKey=1700002 buyCondition=1801#1603002
+--- hop 603102 (gift 1700002): 3 dong ---
+  layer=1 item=2210051 Ác Ma Cường Hóa (HP vô hạn) nghe=[] condition=None weight=1 count=1
+  layer=2 item=1000020 MU Coin nghe=[] condition=None weight=1 count=40000
+  layer=3 item=53090002 Pháo Hoa nghe=[] condition=None weight=1 count=2
+gift 1700003 rewardBox=603103 countKey=1700003 buyCondition=1801#1603003
+--- hop 603103 (gift 1700003): 10 dong ---
+  layer=1 item=52000011 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [11]]]] weight=1 count=1
+  layer=1 item=52000012 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [12]]]] weight=1 count=1
+  layer=1 item=52000013 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [13]]]] weight=1 count=1
+  layer=1 item=52100014 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [14]]]] weight=1 count=1
+  layer=1 item=52100015 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [15]]]] weight=1 count=1
+  layer=1 item=52400001 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [16]]]] weight=1 count=1
+  layer=1 item=52100420 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [17]]]] weight=1 count=1
+  layer=1 item=52100500 Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh nghe=[] condition=[[[201, [18]]]] weight=1 count=1
+  layer=2 item=1000020 MU Coin nghe=[] condition=None weight=1 count=60000
+  layer=3 item=53090002 Pháo Hoa nghe=[] condition=None weight=1 count=2
+gift 1700004 rewardBox=603104 countKey=1700004 buyCondition=1801#1603004
+--- hop 603104 (gift 1700004): 10 dong ---
+  layer=1 item=2200098 Cánh Magic nghe=[] condition=[[[201, [12]]]] weight=1 count=1
+  layer=1 item=2200108 Cánh Hỗn Độn nghe=[] condition=[[[201, [11]]]] weight=1 count=1
+  layer=1 item=2200118 Cánh Sinh Mệnh nghe=[] condition=[[[201, [13]]]] weight=1 count=1
+  layer=1 item=52000045 Rương Chọn Cánh Đời 2.5 nghe=[] condition=[[[201, [14]]]] weight=1 count=1
+  layer=1 item=2200428 Choàng Tử Vong nghe=[] condition=[[[201, [15]]]] weight=1 count=1
+  layer=1 item=2200098 Cánh Magic nghe=[] condition=[[[201, [16]]]] weight=1 count=1
+  layer=1 item=2200428 Choàng Tử Vong nghe=[] condition=[[[201, [17]]]] weight=1 count=1
+  layer=1 item=2200108 Cánh Hỗn Độn nghe=[] condition=[[[201, [18]]]] weight=1 count=1
+  layer=2 item=1000020 MU Coin nghe=[] condition=None weight=1 count=100000
+  layer=3 item=53090002 Pháo Hoa nghe=[] condition=None weight=1 count=2
+gift 1700005 rewardBox=603109 countKey=1700005 buyCondition=1801#1603005
+--- hop 603109 (gift 1700005): 10 dong ---
+  layer=1 item=52000025 Rương Kỹ Năng Tùy Chọn Lv5 nghe=[] condition=[[[201, [11]]]] weight=1 count=1
+  layer=1 item=52000026 Rương Kỹ Năng Tùy Chọn Lv5 nghe=[] condition=[[[201, [12]]]] weight=1 count=1
+  layer=1 item=52000027 Rương Kỹ Năng Tùy Chọn Lv5 nghe=[] condition=[[[201, [13]]]] weight=1 count=1
+  layer=1 item=52100028 Rương Kỹ Năng Tùy Chọn Lv5 nghe=[] condition=[[[201, [14]]]] weight=1 count=1
+  layer=1 item=52100029 Rương Kỹ Năng Tùy Chọn Lv5 nghe=[] condition=[[[201, [15]]]] weight=1 count=1
+  layer=1 item=52100030 Rương Kỹ Năng Tùy Chọn Lv5 nghe=[] condition=[[[201, [16]]]] weight=1 count=1
+  layer=1 item=52000452 Rương Kỹ Năng Lv5 Tự Chọn nghe=[] condition=[[[201, [17]]]] weight=1 count=1
+  layer=1 item=52000512 Rương Kỹ Năng Lv5 Tự Chọn nghe=[] condition=[[[201, [18]]]] weight=1 count=1
+  layer=2 item=1000020 MU Coin nghe=[] condition=None weight=1 count=20000
+  layer=3 item=53090002 Pháo Hoa nghe=[] condition=None weight=1 count=2
+gift 1700006 rewardBox=603110 countKey=1700006 buyCondition=1801#1603006
+--- hop 603110 (gift 1700006): 3 dong ---
+  layer=1 item=2220050 Sừng Sói Tinh-Phá Hủy nghe=[] condition=None weight=1 count=1
+  layer=2 item=1000020 MU Coin nghe=[] condition=None weight=1 count=40000
+  layer=3 item=53090002 Pháo Hoa nghe=[] condition=None weight=1 count=2
+gift 300001 rewardBox=601001 countKey=4010109 buyCondition=2401#4010401#0/2401#4010404#0/2401#4010406#0
+--- hop 601001 (gift 300001): 13 dong ---
+  layer=1 item=2050052 Siêu-Rìu Maya nghe=[] condition=[[[201, [11]]]] weight=1 count=1
+  layer=1 item=2070062 Siêu-Trượng Maya nghe=[] condition=[[[201, [12]]]] weight=1 count=1
+  layer=1 item=2090072 Siêu-Cung Chaos nghe=[] condition=[[[201, [13]]]] weight=1 count=1
+  layer=1 item=2070062 Siêu-Trượng Maya nghe=[] condition=[[[201, [14]]]] weight=1 count=1
+  layer=1 item=2110071 Siêu-Quyền Trượng Thần Sét (STR) nghe=[] condition=[[[201, [15]]]] weight=1 count=1
+  layer=1 item=2060321 Siêu-Trượng Con Quạ nghe=[] condition=[[[201, [16]]]] weight=1 count=1
+  layer=1 item=2370041 Siêu-Giáo Dài May Mắn nghe=[] condition=[[[201, [17]]]] weight=1 count=1
+  layer=1 item=2120001 Siêu-Maya-Quyền Đao (STR) nghe=[] condition=[[[201, [18]]]] weight=1 count=1
+  layer=2 item=19133010 Thẻ Phúc Lợi MU Coin (Cao) nghe=[] condition=None weight=1 count=1
+  layer=3 item=52000092 Rương Đá nghe=[] condition=None weight=1 count=1
+  layer=4 item=19000011 Thẻ Đặc Quyền (3 Ngày) nghe=[] condition=None weight=1 count=1
+  layer=5 item=1000020 MU Coin nghe=[] condition=None weight=1 count=1000
+  layer=6 item=1000030 Gem nghe=[] condition=None weight=1 count=60
+gift 300002 rewardBox=601002 countKey=4010110 buyCondition=2401#4010402#0/2401#4010404#0/2401#4010405#0/2401#4010406#0
+--- hop 601002 (gift 300002): 8 dong ---
+  layer=1 item=7300013 Tinh Linh Hướng Dương nghe=[] condition=None weight=1 count=1
+  layer=2 item=8000047 Vé Devil Square nghe=[] condition=None weight=1 count=1
+  layer=3 item=8000057 Áo Tàng Hình nghe=[] condition=None weight=1 count=1
+  layer=4 item=6000081 Ngọc Chaos nghe=[] condition=None weight=1 count=2
+  layer=5 item=1000020 MU Coin nghe=[] condition=None weight=1 count=2000
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2401, [4010404, 0]], [2402, [4010401, 1]]], [[2401, [4010401, 0]], [2401, [4010405, 0]]], [[2401, [4010406, 0]]]] weight=1 count=440
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2401, [4010401, 0]], [2402, [4010405, 1]], [2402, [4010404, 1]], [2402, [4010406, 1]]]] weight=1 count=450
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2402, [4010401, 1]], [2402, [4010404, 1]], [2402, [4010406, 1]]]] weight=1 count=500
+gift 300003 rewardBox=601003 countKey=4010111 buyCondition=2401#4010403#0/2401#4010405#0/2401#4010406#0
+--- hop 601003 (gift 300003): 17 dong ---
+  layer=1 item=2200018 Cánh Thiên Sứ nghe=[] condition=[[[201, [12]]]] weight=1 count=1
+  layer=1 item=2200028 Cánh Ác Quỷ nghe=[] condition=[[[201, [11]]]] weight=1 count=1
+  layer=1 item=2200038 Cánh Tinh Linh nghe=[] condition=[[[201, [13]]]] weight=1 count=1
+  layer=1 item=52100046 Rương Chọn Cánh Đời 1 nghe=[] condition=[[[201, [14]]]] weight=1 count=1
+  layer=1 item=2200278 Cánh Disaster nghe=[] condition=[[[201, [15]]]] weight=1 count=1
+  layer=1 item=2200278 Cánh Disaster nghe=[] condition=[[[201, [16]]]] weight=1 count=1
+  layer=1 item=2200278 Cánh Disaster nghe=[] condition=[[[201, [17]]]] weight=1 count=1
+  layer=1 item=2200018 Cánh Thiên Sứ nghe=[] condition=[[[201, [18]]]] weight=1 count=1
+  layer=2 item=6000101 Ngọc Soul nghe=[] condition=None weight=1 count=3
+  layer=3 item=6000111 Ngọc Life nghe=[] condition=None weight=1 count=1
+  layer=4 item=6001372 Đá Tăng Cấp Nhẫn nghe=[] condition=None weight=1 count=10
+  layer=5 item=6001371 Đá Tăng Cấp Dây Chuyền nghe=[] condition=None weight=1 count=10
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2401, [4010406, 0]], [2402, [4010401, 1]], [2402, [4010404, 1]]]] weight=1 count=480
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2401, [4010401, 0]], [2401, [4010405, 0]]]] weight=1 count=490
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2401, [4010401, 0]], [2401, [4010402, 0]]], [[2401, [4010404, 0]], [2402, [4010401, 1]]]] weight=1 count=500
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2401, [4010401, 0]], [2402, [4010402, 1]], [2402, [4010405, 1]], [2402, [4010404, 1]], [2402, [4010406, 1]]]] weight=1 count=930
+  layer=6 item=1000030 Gem nghe=[] condition=[[[2402, [4010401, 1]], [2402, [4010404, 1]], [2402, [4010406, 1]]]] weight=1 count=980
+
+===== Ruong chon 52100030 / 52100013 + lua chon 521003110 / 521001310 =====
+item 52100030 Rương Kỹ Năng Tùy Chọn Lv5 nghe=[]
+item 52100013 Rương Chọn Kỹ Năng Chuyển 1 Lv4 nghe=[]
+item 521003110 ? nghe=[]
+item 521001310 ? nghe=[]
