@@ -1,0 +1,237 @@
+Bao cao t030 luc 2026-12-14 18:22:10
+
+===== Log 'Nhan qua' / 'Mua goi' / 'Mo ruong' =====
+16:26:57 ReqLogin tai khoan=soul -> dung mat khau
+16:27:57 !! ReqLogin tai khoan=ELF: Tài khoản mới: mật khẩu phải từ 3 ký tự (nhan mat khau 1 ky tu, toan so)
+16:27:59 !! ReqLogin tai khoan=ELF: Tài khoản mới: mật khẩu phải từ 3 ký tự (nhan mat khau 1 ky tu, toan so)
+16:28:03 !! ReqLogin tai khoan=ELF: Tài khoản mới: mật khẩu phải từ 3 ký tự (nhan mat khau 1 ky tu, toan so)
+16:28:30 ReqLoginMap -> 8 goi, toa do (51,224), quai gui sau 1.5s
+16:30:32 !! ReqLogin tai khoan=soul: Sai mật khẩu (nhan mat khau 0 ky tu)
+16:30:35 ReqLogin tai khoan=soul -> dung mat khau
+16:30:49 ReqLoginMap -> 8 goi, toa do (51,224), quai gui sau 1.5s
+16:31:09 Nhan qua [300001] -> Siêu-Trượng Con Quạ x1, Thẻ Phúc Lợi MU Coin (Cao) x1, Rương Đá x1, Thẻ Đặc Quyền (3 Ngày) x1, MU Coin x1000, Gem x60
+16:31:11 Nhan qua [300002] -> Tinh Linh Hướng Dương x1, Vé Devil Square x1, Áo Tàng Hình x1, Ngọc Chaos x2, MU Coin x2000
+16:31:12 Nhan qua [300003] -> Cánh Disaster x1, Ngọc Soul x3, Ngọc Life x1, Đá Tăng Cấp Nhẫn x10, Đá Tăng Cấp Dây Chuyền x10
+16:34:14 ReqLoginMap -> 8 goi, toa do (211,40), quai gui sau 1.5s
+16:41:56 ReqLoginMap -> 8 goi, toa do (109,247), quai gui sau 1.5s
+16:42:34 Mua goi 100006 (648元档充值) bang 9999 Phieu -> Gem x6480, Thiên Sứ Cường Hóa (HP vô hạn) x1, Đá Túi x6, MU Coin x20000
+16:42:36 Mua goi 100008 (2998元档充值) bang 44999 Phieu -> Gem x29980, Áo Archangel x1, Mảnh Kỹ Năng x150, MU Coin x50000
+16:42:37 Mua goi 100009 (2998元档充值) bang 44999 Phieu -> Gem x29980, Quần Archangel x1, Mảnh Kỹ Năng x150, Ngọc Life x10
+16:42:49 ReqLoginMap -> 8 goi, toa do (31,222), quai gui sau 1.5s
+16:43:17 Nhan qua [400001] -> MU Coin Khóa x30, Con Dấu Dịch Chuyển Ngẫu Nhiên x20
+16:43:58 ReqLoginMap -> 8 goi, toa do (87,192), quai gui sau 1.5s
+16:44:28 Nhan qua [1700001] -> Rương Chọn Kỹ Năng Chuyển 1 Lv4 x1, MU Coin x20000, Pháo Hoa x2
+16:44:29 Nhan qua [1700002] -> Ác Ma Cường Hóa (HP vô hạn) x1, MU Coin x40000, Pháo Hoa x2
+16:44:29 Nhan qua [1700003] -> Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh x1, MU Coin x60000, Pháo Hoa x2
+16:44:30 Nhan qua [1700004] -> Cánh Magic x1, MU Coin x100000, Pháo Hoa x2
+16:44:58 !! mo ruong chon 52100013: lua chon ['521001310#1'] khong hop le
+16:46:10 ReqLoginMap -> 8 goi, toa do (175,115), quai gui sau 1.5s
+16:46:23 ReqLoginMap -> 8 goi, toa do (211,40), quai gui sau 1.5s
+16:46:36 ReqLoginMap -> 8 goi, toa do (14,11), quai gui sau 1.5s
+16:47:58 Mua goi 100010 (4998元档充值) bang 69999 Phieu -> Gem x49980, Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh x1, Mảnh Kỹ Năng x200, Ngọc Life x20
+16:48:04 Nhan qua [1100001] -> Gem Khóa x20, MU Coin x2000
+16:53:04 ReqLoginMap -> 8 goi, toa do (210,30), quai gui sau 1.5s
+16:53:13 ReqLoginMap -> 8 goi, toa do (211,77), quai gui sau 1.5s
+16:53:40 Nhan qua [400002] -> Ngọc Bless x1, Con Dấu Dịch Chuyển Ngẫu Nhiên x50
+16:53:42 Nhan qua [600001] -> Ngọc Soul x1, MU Coin Khóa x100
+16:53:43 Nhan qua [600002] -> Ngọc Soul x1, MU Coin Khóa x100
+16:53:43 Nhan qua [600003] -> Ngọc Soul x1, MU Coin Khóa x200
+16:53:54 Mua goi 1000100 (4998元档充值) bang 69999 Phieu -> Gem x49980, Rương Tự Chọn Bộ Thiên Sứ Thống Lĩnh x1, Mảnh Kỹ Năng x200, Ngọc Life x20
+16:54:00 Nhan qua [1700006] -> Sừng Sói Tinh-Phá Hủy x1, MU Coin x40000, Pháo Hoa x2
+16:54:01 Nhan qua [1700005] -> Rương Kỹ Năng Tùy Chọn Lv5 x1, MU Coin x20000, Pháo Hoa x2
+16:54:19 !! mo ruong chon 52100030: lua chon ['521003110#1'] khong hop le
+16:55:03 !! mo ruong chon 52100030: lua chon ['521003110#1'] khong hop le
+16:55:21 !! mo ruong chon 52100030: lua chon ['521003110#1'] khong hop le
+17:06:15 Mua goi 3200019 (狮鹫降临_金羽狮鹫) bang 8250 Phieu -> Griffin Cánh Vàng x1, Giáp Đầu Griffin Cánh Vàng x1, Giáp Cánh Griffin Cánh Vàng x1, Giáp Cổ Griffin Cánh Vàng x1, Giáp Ngực Griffin Cánh Vàng x1, Giáp Chân Griffin Cánh Vàng x1
+
+===== Moc Hoan Tra (cfg_recharge_directrepay) =====
+
+===== Hop qua Hoan Tra: dong co nghe_vp (trang bi theo nghe) =====
+
+===== Nghe nhan vat trong file luu =====
+luu_1811794812905099000.json: nghe=44 level=1000 ten=MUVNG
+    tui: 8003110 Lõi Nguyên Tố nghe=[]
+    tui: 9000001 Tinh Hoa Thánh Vật nghe=[]
+    tui: 17010020 Tinh Túy Tái Sinh nghe=[]
+    tui: 6000811 Vé Bày Bán-Cao nghe=[]
+    tui: 3000421 Thẻ Buff Đá Quý (30%) nghe=[]
+    tui: 3000430 Thẻ Phúc Lợi Quinton nghe=[]
+    tui: 3000405 Nước Tăng EXP (1 ngày) nghe=[]
+    tui: 2201002 Pha Lê Lấp Lánh Đời 3 nghe=[]
+    tui: 2201002 Pha Lê Lấp Lánh Đời 3 nghe=[]
+    tui: 2201002 Pha Lê Lấp Lánh Đời 3 nghe=[]
+    tui: 2201003 Đá Tiến Cấp Cánh Đời 3 nghe=[]
+    tui: 2201005 Đá Eternal nghe=[]
+    tui: 3000190 Hồi Sinh Tại Chỗ nghe=[]
+    tui: 6000171 Quyển Quốc Vương-Vỡ nghe=[]
+    tui: 6000181 Lông Locke-Vỡ nghe=[]
+    tui: 6000181 Lông Locke-Vỡ nghe=[]
+    tui: 6000378 Đá Cường Hóa Cánh nghe=[]
+    tui: 6000379 Đá Cường Hóa Cánh nghe=[]
+    tui: 6000030 Sách Huyết Linh nghe=[]
+    tui: 4000700 Bạo Viêm nghe=[]
+    tui: 6000320 Lửa Andes nghe=[]
+    tui: 6000320 Lửa Andes nghe=[]
+    tui: 6000321 Tia Lửa Thần Ưng-Vỡ nghe=[]
+    tui: 6000354 Cốt Lõi Huỳnh Thạch nghe=[]
+    tui: 6100100 Lông Vũ Garuda Rách Nát nghe=[]
+    tui: 6100100 Lông Vũ Garuda Rách Nát nghe=[]
+    tui: 6100200 Lông Vũ Hắc Ám-Vỡ nghe=[]
+    tui: 6100200 Lông Vũ Hắc Ám-Vỡ nghe=[]
+    tui: 6100300 Lông Vũ Tinh Linh-Vỡ nghe=[]
+    tui: 2080952 Siêu-Passy-Khiên Tận Thế Lửa Đỏ nghe=[]
+luu_1811795256177386000.json: nghe=42 level=1000 ten=SOUL
+    tui: 6000810 Vé Bày Bán nghe=[]
+    tui: 3000405 Nước Tăng EXP (1 ngày) nghe=[]
+    tui: 2201002 Pha Lê Lấp Lánh Đời 3 nghe=[]
+    tui: 2201002 Pha Lê Lấp Lánh Đời 3 nghe=[]
+    tui: 2201002 Pha Lê Lấp Lánh Đời 3 nghe=[]
+    tui: 3000190 Hồi Sinh Tại Chỗ nghe=[]
+    tui: 6000171 Quyển Quốc Vương-Vỡ nghe=[]
+    tui: 6000181 Lông Locke-Vỡ nghe=[]
+    tui: 6000181 Lông Locke-Vỡ nghe=[]
+    tui: 6000378 Đá Cường Hóa Cánh nghe=[]
+    tui: 6000030 Sách Huyết Linh nghe=[]
+    tui: 6000040 Xương Huyết Linh nghe=[]
+    tui: 6001030 Sách Huyết Linh nghe=[]
+    tui: 6001040 Xương Huyết Linh nghe=[]
+    tui: 31002201 Áo Archangel nghe=[]
+    tui: 31002301 Nón Archangel nghe=[]
+    tui: 6000321 Tia Lửa Thần Ưng-Vỡ nghe=[]
+    tui: 6000354 Cốt Lõi Huỳnh Thạch nghe=[]
+    tui: 8000057 Áo Tàng Hình nghe=[]
+    tui: 2220030 Thú Sắc Mây nghe=[]
+    tui: 222900203 Bubble Bobble +3 nghe=[]
+    tui: 2160631 Siêu-Dark Angel-Bao Tay Ma Ảo nghe=[]
+    tui: 222901213 Giáp Cánh Bubble Bobble +3 nghe=[]
+    tui: 23061603 Phiến Đá Cổ Xưa-Vũ Khí Phụ +3 nghe=[]
+    tui: 8121006 Earl Phẫn Nộ Lv6 nghe=[]
+    tui: 8122006 Earl Bảo Hộ Lv6 nghe=[]
+    tui: 8123006 Earl Cao Quý Lv6 nghe=[]
+    tui: 8124006 Earl Thần Thánh Lv6 nghe=[]
+    tui: 6000091 Ngọc Bless nghe=[]
+    tui: 3000070 Bình MP-Lớn nghe=[]
+luu_1811795507614385000.json: nghe=17 level=79 ten=GL
+    tui: 3000030 Bình HP-Trung nghe=[]
+    tui: 6010010 Mảnh Kỹ Năng nghe=[]
+    tui: 20000022 Con Dấu Dịch Chuyển Ngẫu Nhiên nghe=[]
+    tui: 6000101 Ngọc Soul nghe=[]
+    tui: 6000111 Ngọc Life nghe=[]
+    tui: 3000190 Hồi Sinh Tại Chỗ nghe=[]
+    tui: 6000091 Ngọc Bless nghe=[]
+    tui: 6000020 Chìa Devil nghe=[]
+    tui: 3000510 Nước EXP (30k) nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 8000057 Áo Tàng Hình nghe=[]
+    tui: 6010011 Mảnh Kỹ Năng nghe=[]
+    tui: 6000081 Ngọc Chaos nghe=[]
+    tui: 6010071 Đá Kỹ Năng Lv5 nghe=[]
+    tui: 6000100 Ngọc Soul nghe=[]
+    tui: 6000090 Ngọc Bless nghe=[]
+    tui: 6000181 Lông Locke-Vỡ nghe=[]
+    tui: 6001010 Mắt Devil nghe=[]
+    tui: 6001020 Chìa Devil nghe=[]
+luu_1811795620982660000.json: nghe=23 level=116 ten=MinhHiệ
+    tui: 6000020 Chìa Devil nghe=[]
+    tui: 6001010 Mắt Devil nghe=[]
+    tui: 6001020 Chìa Devil nghe=[]
+    tui: 6010010 Mảnh Kỹ Năng nghe=[]
+    tui: 20000022 Con Dấu Dịch Chuyển Ngẫu Nhiên nghe=[]
+    tui: 6000081 Ngọc Chaos nghe=[]
+    tui: 6000090 Ngọc Bless nghe=[]
+    tui: 6000091 Ngọc Bless nghe=[]
+    tui: 6000100 Ngọc Soul nghe=[]
+    tui: 6000101 Ngọc Soul nghe=[]
+    tui: 6000111 Ngọc Life nghe=[]
+    tui: 4001030 Đá Tăng Sinh Lực Lv2 nghe=[]
+    tui: 6000350 Bụi nghe=[]
+    tui: 3000190 Hồi Sinh Tại Chỗ nghe=[]
+    tui: 6001030 Sách Huyết Linh nghe=[]
+    tui: 4001150 Gió Lốc Lv2 nghe=[]
+    tui: 2200038 Cánh Tinh Linh nghe=[]
+    tui: 6000100 Ngọc Soul nghe=[]
+    tui: 6000080 Ngọc Chaos nghe=[]
+    tui: 2090061 Siêu-Cung Silverwing nghe=[]
+    tui: 3000070 Bình MP-Lớn nghe=[]
+    tui: 2160081 Siêu-Bao Tay Wind nghe=[]
+    tui: 2240051 Siêu-Ống Tên Hổ (Hoàng Kim) nghe=[]
+    tui: 2160151 Siêu-Bao Tay Nữ Thần nghe=[]
+    tui: 2130151 Siêu-Nón Nữ Thần nghe=[]
+    tui: 2130370 Nón Albatross nghe=[]
+    tui: 2130081 Siêu-Nón Wind nghe=[]
+    tui: 2140370 Áo Albatross nghe=[]
+    tui: 2140081 Siêu-Áo Wind nghe=[]
+    tui: 3000040 Bình HP-Lớn nghe=[]
+luu_1811797240506732000.json: nghe=16 level=93 ten=M2210
+    tui: 6000111 Ngọc Life nghe=[]
+    tui: 3000190 Hồi Sinh Tại Chỗ nghe=[]
+    tui: 2200098 Cánh Magic nghe=[]
+    tui: 8000057 Áo Tàng Hình nghe=[]
+    tui: 2220030 Thú Sắc Mây nghe=[]
+    tui: 3000511 Nước EXP (13.65 vạn) nghe=[]
+    tui: 6000030 Sách Huyết Linh nghe=[]
+    tui: 6001010 Mắt Devil nghe=[]
+    tui: 6001020 Chìa Devil nghe=[]
+    tui: 6001373 Đá Tăng Cấp Hoa Tai nghe=[]
+    tui: 2172011 Siêu-Giày Redwings nghe=[]
+    tui: 2132011 Siêu-Nón Redwings nghe=[]
+    tui: 2132011 Siêu-Nón Redwings nghe=[]
+    tui: 3000030 Bình HP-Trung nghe=[]
+    tui: 3000030 Bình HP-Trung nghe=[]
+    tui: 3000030 Bình HP-Trung nghe=[]
+    tui: 2132011 Siêu-Nón Redwings nghe=[]
+    tui: 2132011 Siêu-Nón Redwings nghe=[]
+    tui: 2142011 Siêu-Áo Redwings nghe=[]
+    tui: 51000002 Rương Vàng nghe=[]
+    tui: 6000040 Xương Huyết Linh nghe=[]
+    tui: 59490009 Rương Vàng nghe=[]
+    tui: 3000511 Nước EXP (13.65 vạn) nghe=[]
+    tui: 2060191 Siêu-Trượng Typhoon nghe=[]
+    tui: 6000020 Chìa Devil nghe=[]
+    tui: 2142011 Siêu-Áo Redwings nghe=[]
+    tui: 3000511 Nước EXP (13.65 vạn) nghe=[]
+    tui: 2162011 Siêu-Bao Tay Redwings nghe=[]
+    tui: 3000060 Bình MP-Trung nghe=[]
+    tui: 3000511 Nước EXP (13.65 vạn) nghe=[]
+luu_tru.json: nghe=None level=154 ten=None
+    tui: 2201010 Đá Starfall nghe=[]
+    tui: 2201010 Đá Starfall nghe=[]
+    tui: 2201010 Đá Starfall nghe=[]
+    tui: 2201017 Đá Lightcore nghe=[]
+    tui: 2201017 Đá Lightcore nghe=[]
+    tui: 2201017 Đá Lightcore nghe=[]
+    tui: 2201017 Đá Lightcore nghe=[]
+    tui: 2201017 Đá Lightcore nghe=[]
+    tui: 2201021 Đá Tiến Cấp Cánh Đời 6 nghe=[]
+    tui: 2201022 Đá Stars nghe=[]
+    tui: 2201022 Đá Stars nghe=[]
+    tui: 2201022 Đá Stars nghe=[]
+    tui: 2201022 Đá Stars nghe=[]
+    tui: 2201022 Đá Stars nghe=[]
+    tui: 2201023 Đá Newmoon nghe=[]
+    tui: 2201023 Đá Newmoon nghe=[]
+    tui: 2201023 Đá Newmoon nghe=[]
+    tui: 2201023 Đá Newmoon nghe=[]
+    tui: 2201023 Đá Newmoon nghe=[]
+    tui: 2201027 Đá Tiến Cấp Cánh Đời 7 nghe=[]
+    tui: 3000190 Hồi Sinh Tại Chỗ nghe=[]
+    tui: 6000379 Đá Cường Hóa Cánh nghe=[]
+    tui: 6000030 Sách Huyết Linh nghe=[]
+    tui: 6000040 Xương Huyết Linh nghe=[]
+    tui: 6000040 Xương Huyết Linh nghe=[]
+    tui: 31003301 Choàng Archangel nghe=[]
+    tui: 31003401 Quần Archangel nghe=[]
+    tui: 31003601 Giày Archangel nghe=[]
+    tui: 8000057 Áo Tàng Hình nghe=[]
+    tui: 2170202 Siêu-Passy-Giày Fire Kirin nghe=[]
