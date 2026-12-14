@@ -1,0 +1,143 @@
+Bao cao t021 luc 2026-12-14 15:13:24
+Thu muc agent: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4
+
+===== File va bundle / offline hook =====
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\va_bundle.py | 4265 bytes | sua 2026-10-19 21:21
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\khanh_offline.lua | KHONG DOC DUOC ([WinError 2] The system cannot find the file specified: 'C:\\Users\\khanhpc\\Downloads\\mini-agent-v4\\mini-agent-v4\\lua_inject\\khanh_offline.lua')
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\khanh_auto.lua | 2008 bytes | sua 2026-10-19 16:54
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\khanh_logic.lua | 561733 bytes | sua 2026-12-14 06:09
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\server.py | 297662 bytes | sua 2026-11-26 00:27
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\README.md | 146738 bytes | sua 2026-11-22 18:57
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\khanh_offline.lua | 49204 bytes | sua 2026-11-25 23:22
+
+===== Backup bundle / APK (quet lua_inject, sau toi da 2 cap) =====
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v395.patched | 27530723 bytes | sua 2026-10-19 15:34
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v402 | 26537610 bytes | sua 2026-10-19 21:21
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v402.patched | 26606958 bytes | sua 2026-10-19 21:22
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v403 | 26537049 bytes | sua 2026-10-21 20:29
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v403.patched | 26605397 bytes | sua 2026-10-21 20:29
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v407 | 26542828 bytes | sua 2026-10-30 19:17
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v407.patched | 26611418 bytes | sua 2026-10-30 19:17
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v415 | 27116897 bytes | sua 2026-11-20 14:35
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v415.patched | 27187589 bytes | sua 2026-11-20 14:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v416 | 27116828 bytes | sua 2026-11-21 11:32
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v416.patched | 27187730 bytes | sua 2026-11-21 11:32
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v426 | 27119661 bytes | sua 2026-12-01 10:01
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v426.patched | 27191407 bytes | sua 2026-12-01 10:01
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v431 | 27139689 bytes | sua 2026-12-02 11:00
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v431.patched | 27211978 bytes | sua 2026-12-02 11:00
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434 | 27139660 bytes | sua 2026-12-11 18:48
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434.patched | 27212062 bytes | sua 2026-12-11 18:48
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\proxydroid.apk | 16463059 bytes | sua 2026-10-23 21:14
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\va_bundle.py | 4265 bytes | sua 2026-10-19 21:21
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\smartpk_0.apk | 1051577 bytes | sua 2026-10-18 19:36
+
+===== Tu khoa cap nhat / phien ban trong khanh_offline.lua =====
+--- C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\khanh_offline.lua
+   1| -- khanh_offline.lua -> cai len may test offline (tab3) voi ten files/khanh_auto.lua (ban va bundle chi nap file nay).
+  43| -- 10. Tat cap nhat cua VNG: game chi kiem / tai ban moi (bundle Lua, tai nguyen) luc bam vao server
+  45| --    -> khoi dong lai game; mo game thi khong kiem - logcat chi LoadVersion doc ban tren may). Ban moi thay bundle da va
+  46| --    -> mat hook nay, va may offline lech phien ban voi bang du lieu server PC -> bo qua LauncherUI.Open, goi thang
+  47| --    DoConnectClick(false) (ket noi luon). Muon cap nhat chu dong: tao files/khanh_cho_cap_nhat.flag roi mo lai game.
+ 283| -- ---------- tat cap nhat VNG (muc 10) ----------
+ 284| local function moc_cap_nhat()
+ 286| local f = io.open(pdp .. "/khanh_cho_cap_nhat.flag", "r")
+ 289| ghi("co khanh_cho_cap_nhat.flag -> de game kiem cap nhat VNG")
+ 296| ghi("bo qua kiem tra cap nhat VNG (LauncherUI.Open loai " .. tostring(loai) .. ") -> ket noi luon")
+ 299| ghi("da tat cap nhat VNG")
+ 606| -- (giu dieu kien nghe 201). Ghep that van do server chan (ghep_npc: "Can dat cap X"). Cham do (Update) giu goc.
+ 672| -- Do cham (chan doan lag mo Tui / Ghep): UIManager.Show + ItemCombineData.GetCombineList / Update > 30 ms -> ghi log
+ 691| for _, ten in ipairs({ "GetCombineList", "Update" }) do
+ 798| EventManager.Dispatch(Event.Fuc_SingleRefresh, { 4010601 })
+ 862| thu("cap nhat", moc_cap_nhat)
+
+===== README offline_server: doan ve cap nhat / cai dat client =====
+   3| Server riêng chạy trên PC cho client MU Lục Địa (VNG) trên LDPlayer.
+ 220| `UpdateStoneData`). Dòng Đá Ánh Sáng (`cfg_item_stone_combination`): tổng cấp đá cùng loại đang khảm đạt mốc
+ 312| - `ReqPutIntoStorage{id, bagGridIndex, index}` → `ResBagChange{removeItem}` + `ResStorageUpdate{item, operate 1}`;
+ 314| - `ReqMoveItem{itemId, bagGridIndex, type 1 túi / 2 kho}` → `ResItemInfoUpdate` (ô đích có đồ thì đổi chỗ).
+ 392| `ReqUpdateGoal{type 201, id NPC}`. NPC do client tự đặt theo `cfg_npc_npc` – server chỉ nhận "đã tới nói chuyện".
+ 450| Dựng 1 lần (~3 giây) vào `du_lieu_cache.json`, tự làm lại khi bundle game đổi phiên bản.
+ 454| - Điểm sinh quái thường: từ các lần bắt gói trong `bat/` (`ResUpdateView`). Map chưa bắt gói thì lấy các điểm
+ 472| dòng "ms huong ma json" vào `files/ghi_goi.txt` (Lua thuần – bản đầu gọi `Protobuf.Encode` thì tab LDPlayer sập).
+ 492| REDIRECT chỉ cho uid của game. Khởi động lại LDPlayer thì mất luật (và mất `adb reverse`) → game vào server thật.
+ 494| `server.py` ở cổng 8021 tự chạy một luồng **giữ offline**: cứ 5 giây xem mọi máy adb có cờ. Mỗi lần `su` LDPlayer
+ 843| ### Nạp tiền không qua VNG (tab3)
+ 846| server. Trên máy test (tab3) cài bản vá bundle của launcher (`lua.u3d.v407.patched`: chỉ thêm 1 đoạn nạp
+ 850| → client không mở SDK. Log móc: `files/khanh_offline_log.txt`. Gỡ: chép lại `Bundles/lua.u3d.v407.goc` và xóa
+ 852| **Game tự cập nhật bundle** (20/11/2026: v407 → `lua.u3d.v415`, md5 gốc df847f34…) thì bản vá mất, `khanh_auto.lua`
+ 853| không được nạp nữa (log móc trống, mất cả chặn thanh toán). Vá lại: `adb pull` bundle mới → `python va_bundle.py
+ 855| game, mở lại. v415 vá: md5 5763ee53…. Sau đó server offline (`doc_cfg` lấy bundle số lớn nhất không `.patched`) đọc bảng
+ 934| ### Nút Tự động: tầm xa nhất + chạy tới boss (tab3, `khanh_offline.lua`)
+1003| - Trả `ResBagChange` + `ResUseItem` + `ResFruitInfo` (client `MeData.UpdateFruitAddAttribute`) + `ResRoleAttributeChange`
+1068| `valid`, cưỡi 1 con thì con khác xuống, `ResEquipChange{position, items}` (client `MountData.UpdateRideStatus`); mặc thú mới
+1102| `ResUpdateRoundPlayer` của mình (bản lúc vào map, tên mới) → client `SetName` → đóng bảng. Danh sách nhân vật /
+1236| trừ 300 EXP Cúp. Tab3: menu hiện bảng xếp hạng Guild, bảng Nhận Tài Nguyên đúng sản lượng, "Đến shop" mở Shop Hải Vực.
+1278| vẫn đếm đủ). Tab3: đăng ký ở NPC → phòng chờ (ngoại hình mặc định, đếm ngược) → đấu trường "Còn 30" → hạ 29 bot → bảng
+1280| - **Kundun trên tab3 (21/11 12:10):** Danh sách hoạt động → Kundun Xâm Lăng → Liên Server tab Kundun → Vào hoạt động →
+1290| Coin + 6 Rương Kỹ Năng. Tab3: hiệu ứng lửa Fire Dragon ở Lorencia; bảng Thử Thách Jade (2 miễn phí / 5 vé, thứ 7) →
+1302| `assets/Bundles/scene/bytes/<data>.u3d` của `split_install_time_asset_pack.apk`): int32 rộng, cao (256×256) rồi mỗi ô
+1304| APK trên máy ảo → `o_ban_do/<data>.bin` (349 map, dữ liệu game – không lên git). Server dùng (`TG.co_o`, `Phien.an_toan`):
+
+===== Log offline_server moi nhat =====
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\server_tab3.log | 502810 bytes | sua 2026-12-01 13:15
+    13:11:10 ReqLoginMap -> 8 goi, toa do (127,59), quai gui sau 1.5s
+    13:11:12 Gui tam nhin: 0 quai quanh (127,59)
+    13:12:09 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+    13:12:36 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 20 lan
+    13:12:41 Mua hang 31 x1: [('Bình MP-Lớn', '99')], tra [(1000010, 34650)]
+    13:13:19 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+    13:13:34 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 40 lan
+    13:13:55 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+    13:14:30 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 60 lan
+    13:14:51 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+    13:15:02 Cho: loc {'sort': 4} trang 1 -> 60 mon
+    13:15:04 Cho: loc {'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#13#14#15#16#17#20#42#43#45#46#37', 'itemEquipClass': 18, 'itemType': '2', 'sort': 1, 'itemEquipSuit': 1} trang 1 -> 12 mon
+    13:15:05 Cho: loc {'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#42#43#45#46#37', 'itemEquipClass': 18, 'itemType': '2', 'itemCellType': 1, 'sort': 1, 'itemEquipSuit': 1} trang 1 -> 12 mon
+    13:15:24 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 80 lan
+    13:15:41 == client ngat. Luu: map 10134 (66,16) cap 1000 exp 238637368017894528 hp 555115, tui 118 mon
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\server_tab3.err.log | 0 bytes | sua 2026-11-26 00:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\server_tab3.err.log | 0 bytes | sua 2026-11-26 00:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\srv_game.log | 1221 bytes | sua 2026-11-14 21:03
+    21:01:13 Tao map 1001: 68 quai
+    21:01:13 ReqLoginMap -> 8 goi, toa do (140,124), quai gui sau 1.5s
+    21:01:15 Gui tam nhin: 0 quai quanh (140,124)
+    21:01:15    (chua lam) ReqFetchAuditionBasicInfo {}
+    21:01:15    (chua lam) ReqSuitSteeledData {}
+    21:01:29 Vao Devil Square 4 (cap 150-199)
+    21:01:29 ReqLoginMap -> 8 goi, toa do (139,125), quai gui sau 1.5s
+    21:01:31 Gui tam nhin: 0 quai quanh (139,125)
+    21:01:40 Devil Square 4 bat dau (90 giay)
+    21:03:10 Devil Square 4 het gio: 0 diem, giet 0
+    21:03:20 Thuong Devil Square 4: {'EXP': 1843429} + 0 EXP theo diem
+    21:03:20 Ra pho ban (het gio) -> map 1001 (140,124)
+    21:03:21 ReqLoginMap -> 8 goi, toa do (140,124), quai gui sau 1.5s
+    21:03:23 Gui tam nhin: 0 quai quanh (140,124)
+    21:03:35 == client ngat. Luu: map 1001 (140,124) cap 152 exp 15432535 hp 7343, tui 32 mon
+
+===== adb devices =====
+adb: [WinError 2] The system cannot find the file specified
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\adb.exe: [WinError 2] The system cannot find the file specified
+C:\LDPlayer\LDPlayer9\adb.exe: [WinError 2] The system cannot find the file specified
+D:\LDPlayer\LDPlayer9\adb.exe: [WinError 2] The system cannot find the file specified
+
+===== Thu muc chia se / state cac tab (20 file moi nhat) =====
+12-07 02:19 | C:\Users\khanhpc\Documents\Default.rdp
+11-14 22:02 | C:\Users\khanhpc\Documents\Doc6.docx
+11-14 10:24 | C:\Users\khanhpc\Documents\Doc5.docx
+10-07 22:27 | C:\Users\khanhpc\Documents\THỜI GIAN BIỂU.docx
+09-02 11:09 | C:\Users\khanhpc\Documents\Doc4.docx
+07-26 09:53 | C:\Users\khanhpc\Documents\SPEAKING ASSESSMENT ENGLISH 6.docx
+06-26 12:22 | C:\Users\khanhpc\Documents\Doc3.docx
+01-16 02:03 | C:\Users\khanhpc\Documents\Book1.xlsx
+01-15 01:44 | C:\Users\khanhpc\Documents\Doc2.docx
+01-07 08:59 | C:\Users\khanhpc\Documents\desktop.ini
+12-13 08:22 | C:\Users\khanhpc\Documents\ANH CÁO VÀ CHỊ THỎ.pptx
+12-11 21:18 | C:\Users\khanhpc\Documents\Nick and Judy.pptx
+10-09 23:10 | C:\Users\khanhpc\Documents\Doc1.docx
+03-17 01:30 | C:\Users\khanhpc\Documents\autogenproject\timkiemmatbang\main.py
+03-17 01:21 | C:\Users\khanhpc\Documents\autogenproject\timkiemmatbang\facebook_groups.txt
+03-17 00:58 | C:\Users\khanhpc\Documents\autogenproject\timkiemmatbang\output.txt
+03-17 00:58 | C:\Users\khanhpc\Documents\autogenproject\timkiemmatbang\input.txt
+10-18 09:23 | C:\Users\khanhpc\Documents\profile_data_old.bak
+10-18 09:23 | C:\Users\khanhpc\Documents\profile_data.db
