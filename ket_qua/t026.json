@@ -1,0 +1,9 @@
+{
+ "task_id": "t026",
+ "trang_thai": "xong",
+ "tom_tat": "XONG t026: server8021=True cach=CREATE_NO_WINDOW upload=co",
+ "output": "Bao cao t026 luc 2026-12-14 16:18:19\r\nCong 8021 truoc: False\r\n\r\n--- Cach 1: Popen CREATE_NO_WINDOW ---\r\npid=15112\r\n\r\nCong 8021 dang nghe: True | cach len: CREATE_NO_WINDOW\r\nCho 45 giay xem client noi vao...\r\nLog server (20 dong cuoi):\r\nTrang quan tri: http://127.0.0.1:9021/\r\nServer offline MU dang nghe cong 8021 (kich ban: 20261114_031804.jsonl, nhan vat 1801906680988635153). Thong so: cau_hinh.json\r\n16:18:44 == client noi vao tu ('127.0.0.1', 64694)\r\n16:18:44 == client noi vao tu ('127.0.0.1', 64726)\r\n16:18:44 == client ngat truoc khi chon nhan vat: khong luu\r\n16:18:44 == client noi vao tu ('127.0.0.1', 64727)\r\n16:18:44 == client ngat truoc khi chon nhan vat: khong luu\r\n16:18:44 == client ngat truoc khi chon nhan vat: khong luu\r\nXONG t026: server8021=True cach=CREATE_NO_WINDOW upload=co\r\n",
+ "stderr": "",
+ "runner": "4.4",
+ "luc": "2026-12-14T16:19:30"
+}
