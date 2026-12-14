@@ -1,0 +1,9 @@
+{
+ "task_id": "t036",
+ "trang_thai": "xong",
+ "tom_tat": "XONG t036: head=1e33b04 upload=co",
+ "output": "Bao cao t036 luc 2026-12-15 01:24:07\r\nNhanh: offline-server\r\nBackup: C:\\Users\\khanhpc\\Downloads\\mini-agent-v4\\mini-agent-v4\\ngoc_backup_20261215_012409\r\nva_logic.py: 0 VA LOGIC NGOC OK: C:\\Users\\khanhpc\\Downloads\\mini-agent-v4\\mini-agent-v4\\lua_inject\\khanh_logic.lua\r\nva_driver.py: 0 VA DRIVER NGOC OK: C:\\Users\\khanhpc\\Downloads\\mini-agent-v4\\mini-agent-v4\\lua_inject\\bot_driver.py\r\nva_ui.py: 0 VA UI NGOC OK: C:\\Users\\khanhpc\\Downloads\\mini-agent-v4\\mini-agent-v4\\lua_inject\\ui.html\r\npy_compile bot_driver: 0\r\nkiem_lua: 0\r\n[1] cu phap: OK\r\n[2] dung-truoc-khai-bao: OK\r\n\r\nDiff:\r\n lua_inject/bot_driver.py   | 32 ++++++++++++++++-\r\n lua_inject/khanh_logic.lua | 89 ++++++++++++++++++++++++++++++++++++++++++++++\r\n lua_inject/ui.html         | 22 ++++++++++++\r\n 3 files changed, 142 insertions(+), 1 deletion(-)\r\n\r\nCommit: 0 [offline-server 1e33b04] Doi Ngoc Cong/Thu tay phai theo mau (15/12): tick + nguong rieng + nhap ten mon\r\n 3 files changed, 142 insertions(+), 1 deletion(-)\r\nPush: 0 To https://github.com/taoduykhanh/mu-vng-bot.git\r\n   2dfbd5f..1e33b04  offline-server -> offline-server\r\nHEAD: 1e33b04\r\nXONG t036: head=1e33b04 upload=co\r\n",
+ "stderr": "",
+ "runner": "4.4",
+ "luc": "2026-12-15T01:24:17"
+}
