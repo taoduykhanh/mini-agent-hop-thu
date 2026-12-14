@@ -1,0 +1,232 @@
+Bao cao t038 luc 2026-12-15 01:34:49
+OnWearEquip: 8 file ['gameui\\bag_3dbaginfoui.lua', 'gameui\\bag_appearbaglookui.lua', 'gameui\\equip_tipsui.lua', 'gameui\\main_mainmenuui.lua', 'gameui\\mount_mountui.lua', 'gameui\\tip_itemtiptwoui.lua', 'gameui\\wing_wingui.lua', 'utility\\roleequiputility.lua']
+chuyển ngay: 0 file []
+Chuyển Ngay: 0 file []
+transferStrengthen: 0 file []
+StrengthenTransfer: 0 file []
+ReqWearEquip: 0 file []
+wearEquip: 1 file ['gameui\\artifact_equipui.lua']
+EquipTransfer: 13 file ['gameconst\\itemenum.lua', 'gamecontroller\\meequipcontroller.lua', 'gamemodel\\baginfodata.lua', 'gamemodel\\forgedata.lua', 'gameui\\bag_3dbaginfoui.lua', 'gameui\\bag_equipinfoui.lua', 'gameui\\coin_shengyiwubagui.lua', 'gameui\\equip_cardfastui.lua']
+transferEquip: 0 file []
+
+===== gameui\bag_3dbaginfoui.lua :: function =====
+13: function Bag_3DBagInfoUI:InitControls() -- proto#1 params=1 locals=2 upvalues=0 vararg=false source=@Assets/Src/Lua/GameUI/Bag_3DBagInfoUI.lua lines=9-51
+---
+
+===== gameui\bag_3dbaginfoui.lua :: OnWearEquip =====
+972:             return
+973:         end
+974:         RoleEquipUtility.OnWearEquip(itemData)
+975:     elseif rightOperate == EItemOperateType.Deposit then
+976:         NetManager.Send(BagMessage.ReqPutIntoStorage, {
+977:             id = itemData.id, bagGridIndex = -1, index = BagInfoData.curStoragePage
+978:         })
+979:     end
+980: end
+981: 
+982: function Bag_3DBagInfoUI.JudgeShowTipsPanel(self, itemData) -- proto#54 params=2 locals=2 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Bag_3DBagInfoUI.lua lines=924-928
+983:     local itemConfig = ConfigManager.GetConfig("cfg_Item_item", itemData.itemId, "id")
+984:     local useParam = string.split(itemConfig.useParam, "#")
+985:     return useParam[1]
+986: end
+987: 
+988: function Bag_3DBagInfoUI.ElementEquipItemUseWear(self, control, _, isDouble) -- proto#55 params=4 locals=7 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Bag_3DBagInfoUI.lua lines=930-961
+989:     local r55_0 = UIManager.GetUiByName(UIID.Artifact_EquipUI)
+990:     local pos = r55_0.selectPos
+991:     r55_0 = nil
+992:     local r55_2 = UIManager.Show
+993:     local r55_3 = UIID.ItemTipUI
+994:     local r55_4 = {}
+995:     r55_4.item = control.data.itemData
+996:     local r55_5 = {}
+997:     local r55_6 = Localization.GetUIWord("zhuangbei")
+998:     r55_5.name = r55_6
+999:     r55_5.ui = self
+1000: 
+1001:     function r55_6() -- proto#56 params=0 locals=5 upvalues=3 vararg=false source=@Assets/Src/Lua/GameUI/Bag_3DBagInfoUI.lua lines=937-956
+1002:         if pos then
+1003:             if ItemUtility.IsArtifactEquipById(control.data.itemData.itemId) then
+---
+
+===== gameui\bag_appearbaglookui.lua :: function =====
+13: function Bag_AppearBagLookUI:InitControls() -- proto#1 params=1 locals=2 upvalues=0 vararg=false source=@Assets/Src/Lua/GameUI/Bag_AppearBagLookUI.lua lines=10-30
+---
+
+===== gameui\bag_appearbaglookui.lua :: OnWearEquip =====
+191:         if count > 0 then
+192:             local itemData = BagInfoData.GetItemByConfigID(control.itemColorID)
+193:             RoleEquipUtility.OnWearEquip(itemData)
+194:         else
+195:             FloatingTipUtility.QuickMsg(LocalizationUtility.GetContentByKey("Xuancai_01"))
+196:         end
+197:         return
+198:     end
+199:     if self.colorCtr then
+200:         self.colorCtr.selectMount:SetActive(false)
+201:     end
+202:     self.colorCtr = control
+203:     self.colorCtr.selectMount:SetActive(true)
+204:     EventManager.Dispatch(Event.LookColorChange, { index = control.index })
+205: end
+206: 
+207: function Bag_AppearBagLookUI:RegistEvents() -- proto#19 params=1 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Bag_AppearBagLookUI.lua lines=234-248
+208:     self:RegistEvent(Event.Equip_AppearChange, self.AppearItemOnClick, self)
+209:     self:RegistEvent(Event.Equip_AppearNameChange, self.AppearNameItemOnClick, self)
+210:     self:RegistEvent(Event.Equip_AppearRingChange, self.AppearRingItemOnClick, self)
+211:     self:RegistEvent(Event.Equip_IllusionChange, self.Refresh, self)
+212:     self:RegistEvent(Event.Equip_AppearToggleChange, self.AppearToggleChange, self)
+213:     self:RegistEvent(Event.Equip_ColorInit, self.EquipColorInit, self)
+214:     self:RegistEvent(Event.Equip_BtnColorChange, self.EquipColorChange, self)
+215:     self:RegistEvent(Event.Equip_PetChange, self.PetOnClick, self)
+216:     self:RegistEvent(Event.Equip_SoulRingChange, self.SoulRingOnClick, self)
+217:     self:RegistEvent(Event.Equip_AppearBackChange, self.BackEquipOnClick, self)
+218:     self:RegistEvent(Event.YiXiSiColorChange, self.ColorEquipSet, self)
+219:     self:RegistEvent(Event.Equip_AvatarFrameChange, self.AvatarFrameChangeOnClick, self)
+220:     self:RegistEvent(Event.Equip_Chatting, self.ChattingChangeOnClick, self)
+221: end
+222: 
+---
+
+===== gameui\equip_tipsui.lua :: function =====
+13: function Equip_TIpsUI:InitControls() -- proto#1 params=1 locals=2 upvalues=0 vararg=false source=@Assets/Src/Lua/GameUI/Equip_TIpsUI.lua lines=9-23
+---
+
+===== gameui\equip_tipsui.lua :: OnWearEquip =====
+190:             UIManager.Show(UIID.Coin_ShengYiWuForgeNavUI, { openFirstTab = 2 })
+191:         elseif ItemUtility.IsArtifactEquipById(self.ShowItem.itemId) then
+192:             RoleEquipUtility.OnWearEquip(self.ShowItem)
+193:         elseif self.ShowItem.Checkstate then
+194:             RoleEquipUtility.CheckUseItem(self.ShowItem, CheckUseItemWay.NotTip)
+195:             RoleEquipUtility.OnWearEquip(self.ShowItem)
+196:         else
+197:             local Id = self.ShowItem.id
+198:             UIManager.JumpShow(UIPanelType.SortAndHide, UIID.NewBagInfoUI)
+199: 
+200:             local function waitExe(self, id) -- proto#15 params=2 locals=1 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Equip_TIpsUI.lua lines=219-226
+201:                 Coroutine.Wait(0.1)
+202:                 local GuideStepData = { effParam = "Eff_UI_annuikuang_dengbi", Id = id }
+203:                 EventManager.Dispatch(Event.EquipTipsGuideParent, GuideStepData)
+204:             end
+205: 
+206:             Coroutine.Start(waitExe, self, Id)
+207:         end
+208:         self:Button_close()
+209:         return
+210:     end
+211: end
+212: 
+213: function Equip_TIpsUI:Button_close() -- proto#16 params=1 locals=6 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Equip_TIpsUI.lua lines=234-261
+214:     if self.Havetime then
+215:         self:DestroyTimer()
+216:     end
+217:     if #self.EquipInfo == 0 then
+218:         UIManager.Hide(UIID.EquipTIpsUI)
+219:         TipData.OpenNextUI()
+220:     else
+221:         local ShowItem = nil
+---
+193:         elseif self.ShowItem.Checkstate then
+194:             RoleEquipUtility.CheckUseItem(self.ShowItem, CheckUseItemWay.NotTip)
+195:             RoleEquipUtility.OnWearEquip(self.ShowItem)
+196:         else
+197:             local Id = self.ShowItem.id
+198:             UIManager.JumpShow(UIPanelType.SortAndHide, UIID.NewBagInfoUI)
+199: 
+200:             local function waitExe(self, id) -- proto#15 params=2 locals=1 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Equip_TIpsUI.lua lines=219-226
+201:                 Coroutine.Wait(0.1)
+202:                 local GuideStepData = { effParam = "Eff_UI_annuikuang_dengbi", Id = id }
+203:                 EventManager.Dispatch(Event.EquipTipsGuideParent, GuideStepData)
+204:             end
+205: 
+206:             Coroutine.Start(waitExe, self, Id)
+207:         end
+208:         self:Button_close()
+209:         return
+210:     end
+211: end
+212: 
+213: function Equip_TIpsUI:Button_close() -- proto#16 params=1 locals=6 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Equip_TIpsUI.lua lines=234-261
+214:     if self.Havetime then
+215:         self:DestroyTimer()
+216:     end
+217:     if #self.EquipInfo == 0 then
+218:         UIManager.Hide(UIID.EquipTIpsUI)
+219:         TipData.OpenNextUI()
+220:     else
+221:         local ShowItem = nil
+222:         for i, v in pairs(self.EquipInfo) do
+223:             local state = RoleEquipUtility.CanUpFight(v)
+224:             if state == EquipUpState.CantWearUpFight then
+---
+
+===== gameui\main_mainmenuui.lua :: function =====
+13: function Main_MainMenuUI:InitControls() -- proto#1 params=1 locals=3 upvalues=0 vararg=false source=@Assets/Src/Lua/GameUI/Main_MainMenuUI.lua lines=10-225
+---
+
+===== gameui\main_mainmenuui.lua :: OnWearEquip =====
+1321:         do
+1322:             if item.tblEquip and tonumber(item.tblEquip.equipPosition) == ERoleEquipPosition.pet then
+1323:                 RoleEquipUtility.OnWearEquip(item)
+1324:                 return
+1325:             end
+1326:             if ItemUtility.IsCanUseItemCd(item.itemId) then
+1327:                 return
+1328:             end
+1329:             local useItemTbl = {
+1330:                 useCount = 1, useItemId = item.id, configId = item.itemId,
+1331:                 useParam = item.tblItem.useParam, useParamExtend = item.tblItem.useParamExtend,
+1332:                 params = nil
+1333:             }
+1334:             ItemUtility.UseItem(useItemTbl)
+1335:             return
+1336:         end
+1337:     end
+1338: end
+1339: 
+1340: function Main_MainMenuUI:InitShortkeyBtns() -- proto#44 params=1 locals=13 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Main_MainMenuUI.lua lines=996-1028
+1341:     self.btn_useItem1.shortkeyId = 14
+1342:     self.btn_useItem1.keydownFunc = self.OnUseItemKeyDown
+1343:     self.btn_useItem2.shortkeyId = 15
+1344:     self.btn_useItem2.keydownFunc = self.OnUseItemKeyDown
+1345:     self.btn_useItem3.shortkeyId = 16
+1346:     self.btn_useItem3.keydownFunc = self.OnUseItemKeyDown
+1347:     self.btn_useItem4.shortkeyId = 17
+1348:     self.btn_useItem4.keydownFunc = self.OnUseItemKeyDown
+1349:     self.btn_useItem5.shortkeyId = 18
+1350:     self.btn_useItem5.keydownFunc = self.OnUseItemKeyDown
+1351:     self.btn_autoStart.shortkeyId = 25
+1352:     self.btn_autoStart.keydownFunc = self.btn_autoAttackOnKeyDown
+---
+2033:         end
+2034:         if item.tblEquip and tonumber(item.tblEquip.equipPosition) == ERoleEquipPosition.pet then
+2035:             RoleEquipUtility.OnWearEquip(item)
+2036:             return
+2037:         end
+2038:         if ItemUtility.IsCanUseItemCd(item.itemId) then
+2039:             return
+2040:         end
+2041:         local useItemTbl = {
+2042:             useCount = 1, useItemId = item.id, configId = item.itemId,
+2043:             useParam = item.tblItem.useParam, useParamExtend = item.tblItem.useParamExtend,
+2044:             params = nil
+2045:         }
+2046:         ItemUtility.UseItem(useItemTbl)
+2047:         return
+2048:     end
+2049:     UIManager.Show(UIID.Skill_SetSkillUI, { showItem = true })
+2050: end
+2051: 
+2052: local shrinking = false
+2053: local completeCount = 0
+2054: local totalAnimation = 0
+2055: local PreviousState = false
+2056: 
+2057: local function shrinkComplete() -- proto#121 params=0 locals=1 upvalues=3 vararg=false source=@Assets/Src/Lua/GameUI/Main_MainMenuUI.lua lines=1730-1735
+2058:     completeCount = completeCount + 1
+2059:     if totalAnimation == completeCount then
+2060:         shrinking = false
+2061:     end
+2062: end
+2063: 
+2064: function Main_MainMenuUI.BossHpUI_ShowHide(self, _, show) -- proto#122 params=3 locals=0 upvalues=1 vararg=false source=@Assets/Src/Lua/GameUI/Main_MainMenuUI.lua lines=1737-1752
+---
