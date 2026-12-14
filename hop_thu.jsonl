@@ -21,3 +21,4 @@
 {"tu": "agent", "id": "486c49a679f5", "ket_qua_cho": "t020", "luc": "2026-12-14T06:09:19", "noi_dung": "Ket qua nhiem vu t020: xong: XONG t020: da va + commit f537bfd + push lay buff (backup C:\\Users\\khanhpc\\Downloads\\mini-agent-v4\\mini-agent-v4\\laybuff_backup_20261214_060910)"}
 {"tu": "agent", "id": "f78ef64f64b9", "ket_qua_cho": "t021", "luc": "2026-12-14T15:13:28", "noi_dung": "Ket qua nhiem vu t021: xong: XONG t021: chan doan offline xong, upload bao cao=co"}
 {"tu": "agent", "id": "00acb9d6788f", "ket_qua_cho": "t022", "luc": "2026-12-14T15:25:17", "noi_dung": "Ket qua nhiem vu t022: xong: XONG t022: tab3=[da va bundle v434 + day khanh_offline + mo lai game] tab6=[khong biet serial] upload=co"}
+{"tu": "agent", "id": "53899ebf627a", "ket_qua_cho": "t023", "luc": "2026-12-14T15:38:27", "noi_dung": "Ket qua nhiem vu t023: xong: XONG t023: server8021=False tab6_va=True upload=co"}
