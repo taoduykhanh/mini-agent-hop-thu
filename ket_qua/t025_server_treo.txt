@@ -1,0 +1,61 @@
+Bao cao t025 luc 2026-12-14 16:07:57
+Da giet server treo pid: 27824
+
+===== File cache / cau hinh / bundle tren PC =====
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v395.patched  27530723 byte  sua 2026-10-19 15:34
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v402  26537610 byte  sua 2026-10-19 21:21
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v402.patched  26606958 byte  sua 2026-10-19 21:22
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v403  26537049 byte  sua 2026-10-21 20:29
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v403.patched  26605397 byte  sua 2026-10-21 20:29
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v407  26542828 byte  sua 2026-10-30 19:17
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v407.patched  26611418 byte  sua 2026-10-30 19:17
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v415  27116897 byte  sua 2026-11-20 14:35
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v415.patched  27187589 byte  sua 2026-11-20 14:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v416  27187730 byte  sua 2026-12-14 15:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v416.patched  27187730 byte  sua 2026-12-14 15:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v426  27119661 byte  sua 2026-12-01 10:01
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v426.patched  27191407 byte  sua 2026-12-01 10:01
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v431  27139689 byte  sua 2026-12-02 11:00
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v431.patched  27211978 byte  sua 2026-12-02 11:00
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434  27139660 byte  sua 2026-12-11 18:48
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434.patched  27212062 byte  sua 2026-12-14 15:23
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\__pycache__  8192 byte  sua 2026-11-26 00:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\cau_hinh.json  2835 byte  sua 2026-11-26 00:36
+C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\du_lieu_cache.json  19949957 byte  sua 2026-11-26 00:28
+
+===== Chay server kem bat vet (toi da 100 giay) =====
+Ma thoat: 1
+--- stdout ---
+Doc cfg tu bundle (mat ~1 phut)...
+Xong: 1965 quai, 1369 quai co bang roi do, 663 mbox, 1000 cap, diem quai 37 map -> du_lieu_cache.json
+Trang quan tri: http://127.0.0.1:9021/
+Server offline MU dang nghe cong 8021 (kich ban: 20261114_031804.jsonl, nhan vat 1801906680988635153). Thong so: cau_hinh.json
+16:08:30 [giu offline] emulator-5560: dat lai luat offline + mo lai game
+16:08:34 [giu offline] emulator-5566: dat lai luat offline + mo lai game
+16:08:49 == client noi vao tu ('127.0.0.1', 59850)
+16:08:49 !! ReqLogin tai khoan=soul: Sai mật khẩu (nhan mat khau 0 ky tu)
+16:08:50 == client ngat truoc khi chon nhan vat: khong luu
+16:08:53 == client noi vao tu ('127.0.0.1', 59893)
+16:08:53 ReqLogin tai khoan=soul -> dung mat khau
+
+--- stderr (stack neu treo) ---
+Timeout (0:01:00)!
+Thread 0x0000659c (most recent call first):
+  File "C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\chuyen_offline.py", line 110 in giu_offline
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 992 in run
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1041 in _bootstrap_inner
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\threading.py", line 1012 in _bootstrap
+
+Thread 0x00001cc0 (most recent call first):
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 775 in _poll
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 446 in select
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2002 in _run_once
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683 in run_forever
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712 in run_until_complete
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118 in run
+  File "C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195 in run
+  File "server.py", line 5241 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 287 in run_path
+  File "<string>", line 4 in <module>
