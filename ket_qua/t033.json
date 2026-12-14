@@ -1,0 +1,9 @@
+{
+ "task_id": "t033",
+ "trang_thai": "xong",
+ "tom_tat": "XONG t033: upload=co",
+ "output": "Bao cao t033 luc 2026-12-15 00:47:38\r\nVat pham khop ten: 7\r\n  2200020 Cánh Ác Quỷ\r\n  2200028 Cánh Ác Quỷ\r\n  2210020 Thần Hộ Mệnh\r\n  2210021 Thần Hộ Mệnh\r\n  2210030 Ác Quỷ\r\n  2210031 Ác Quỷ\r\n  8000160 Mũi Tên Thiên Thần\r\n\r\n===== cfg_item_item: subType / career =====\r\n  2200020 Cánh Ác Quỷ subType=20 type=None career=11#14\r\n  2200028 Cánh Ác Quỷ subType=20 type=None career=11#14\r\n  2210020 Thần Hộ Mệnh subType=21 type=None career=None\r\n  2210021 Thần Hộ Mệnh subType=21 type=None career=None\r\n  2210030 Ác Quỷ subType=21 type=None career=None\r\n  2210031 Ác Quỷ subType=21 type=None career=None\r\n  8000160 Mũi Tên Thiên Thần subType=0 type=6 career=None\r\n\r\n===== cfg_Item_buy: hang ban =====\r\n  good=20104 reward=2210031#1 cost=1000021#8000 ten=Ác Quỷ\r\n  good=20106 reward=2210021#1 cost=1000021#8000 ten=Thần Hộ Mệnh\r\nXONG t033: upload=co\r\n",
+ "stderr": "",
+ "runner": "4.4",
+ "luc": "2026-12-15T00:47:43"
+}
