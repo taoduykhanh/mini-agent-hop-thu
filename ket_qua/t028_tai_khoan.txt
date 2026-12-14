@@ -1,0 +1,10 @@
+Bao cao t028 luc 2026-12-14 16:39:14
+Tong 4 tai khoan:
+- gl | nhan vat (roleId): 1811795507614385000 | mat khau mac dinh: CO (123456) | tao: 2026-11-25
+- mgchien | nhan vat (roleId): 1801906680988635153 | mat khau mac dinh: CO (123456) | tao: 2026-11-25
+- muvng | nhan vat (roleId): 1811794812905099000 | mat khau mac dinh: CO (123456) | tao: 2026-11-25
+- soul | nhan vat (roleId): 1811795256177386000, 1811795620982660000, 1811797240506732000 | mat khau mac dinh: CO (123456) | tao: 2026-11-25
+
+luu_tru.json: cac khoa cap 1: ['mapId', 'line', 'x', 'y', 'hp', 'mp', 'ky_nang', 'exp', 'level', 'chon', 'diem', 'mac', 'thu', 'kho', 'tui', 'nv', 'ngay_vao', 'thap', 'client_data', 'appear']
+  level = 154
+  mapId = 1004
