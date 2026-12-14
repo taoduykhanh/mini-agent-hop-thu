@@ -1,0 +1,94 @@
+Bao cao t023 luc 2026-12-14 15:34:03
+Da khoi dong server offline pid=13264, log C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\server_muse.log
+Cong 8021 dang nghe: False (pid song: True)
+Log server (20 dong cuoi):
+
+
+########## TAB 6 ##########
+May ao 6: {'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 6, 'ten': 'LDPlayer-6', 'hwnd': 1641132, 'chay': True, 'pid': 4984, 'pid_vbox': 24372, 'f': ['6', 'LDPlayer-6', '1641132', '1771018', | serial: emulator-5566
+get-state tab6: device
+bundle + khanh_auto tab6:
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v386
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v389
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v394
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v395
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v395.bak_truoc_khanh
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v402
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v402.goc
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v403
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v403.goc
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v416
+-rw-rw---- 1 u0_a63 sdcard_rw 45211 2026-11-25 14:52 /sdcard/Android/data/vng.games.mu.webzen.online/files/khanh_auto.lua
+
+pull bundle tab6 v416: /sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v416: 1 file pulled, 0 skipped. 53.1 MB/s (27187730 bytes in 0.488s)
+Bundle tab6 khac ban tren PC, da cap nhat ban goc
+va_bundle.py:
+[1] Mo bundle: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v416
+    carrier AcquireGameConst: 2344 byte, header: 1b4c7561530119930d0a1a0a04040808
+[2] Normalize + decompile carrier
+    require list: 33 muc (dau: GameConst/PathConst ... cuoi: GameConst/VirusCircleEnum)
+[3] Bien dich carrier va (lupa lua5.3)
+    patched carrier: 2344 byte
+[4] Round-trip kiem tra
+    OK: bootstrap + du require
+[5] Dong goi bundle
+    -> C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v416.patched 27187730 byte
+[6] Xac minh: carrier trong bundle moi khop: True | tong TextAsset: 1627
+XONG — push file .patched de len may ao (nho backup truoc).
+
+push bundle va tab6: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v416.patched: 1 file pushed, 0 skipped. 19.4 MB/s (27187730 bytes in 1.334s)
+push khanh_offline tab6: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\khanh_offline.lua: 1 file pushed, 0 skipped. 139.1 MB/s (49204 bytes in 0.000s)
+
+--- Mo lai game tab3 (emulator-5560) ---
+Log moc tab3:
+15:32:31 da hien nut an trong Tui (Tach / Ghep Da / Ghep Phien Da)
+15:32:42 dang nhap tai khoan soul
+15:32:42 tu ket noi server Lục Địa 430
+15:32:42 bo qua kiem tra cap nhat VNG (LauncherUI.Open loai 0) -> ket noi luon
+15:36:25 da tat cap nhat VNG
+15:36:25 da bat ghi loi game
+15:36:29 da moc DataToCSharpMgr.Pay
+15:36:29 da moc nut Tu dong (tam xa nhat + chay toi boss)
+15:36:30 da moc dang nhap tai khoan rieng (isSdk = false)
+15:36:30 da hien het bac Ghep Ky Nang (437 dieu kien bo cap)
+15:36:30 da bat do cham (Show / Ghep > 30 ms)
+15:36:35 bo qua kiem tra cap nhat VNG (LauncherUI.Open loai 0) -> ket noi luon
+
+pid game tab3: 4806
+
+--- Mo lai game tab6 (emulator-5566) ---
+Log moc tab6:
+14:28:39 da bat do cham (Show / Ghep > 30 ms)
+14:28:39 da moc dang nhap tai khoan rieng (isSdk = false)
+14:34:58 da moc DataToCSharpMgr.Pay
+14:34:58 da moc nut Tu dong (tam xa nhat + chay toi boss)
+14:35:00 da hien het bac Ghep Ky Nang (437 dieu kien bo cap)
+14:35:00 da bat do cham (Show / Ghep > 30 ms)
+14:35:01 da moc dang nhap tai khoan rieng (isSdk = false)
+14:53:06 da moc DataToCSharpMgr.Pay
+14:53:06 da moc nut Tu dong (tam xa nhat + chay toi boss)
+14:53:07 da hien het bac Ghep Ky Nang (437 dieu kien bo cap)
+14:53:07 da bat do cham (Show / Ghep > 30 ms)
+14:53:08 da moc dang nhap tai khoan rieng (isSdk = false)
+
+pid game tab6: 
+
+===== Log server offline moi nhat =====
+--- server_muse.log
+
+--- server_tab3.log
+13:11:10 ReqLoginMap -> 8 goi, toa do (127,59), quai gui sau 1.5s
+13:11:12 Gui tam nhin: 0 quai quanh (127,59)
+13:12:09 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+13:12:36 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 20 lan
+13:12:41 Mua hang 31 x1: [('Bình MP-Lớn', '99')], tra [(1000010, 34650)]
+13:13:19 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+13:13:34 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 40 lan
+13:13:55 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+13:14:30 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 60 lan
+13:14:51 Buff 13603002 Đá Ánh Sáng (Băng) (4 giay) {'damageBonus': 1400}
+13:15:02 Cho: loc {'sort': 4} trang 1 -> 60 mon
+13:15:04 Cho: loc {'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#13#14#15#16#17#20#42#43#45#46#37', 'itemEquipClass': 18, 'itemType': '2', 'sort': 1, 'itemEquipSuit': 1} trang 1 -> 12 mon
+13:15:05 Cho: loc {'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#42#43#45#46#37', 'itemEquipClass': 18, 'itemType': '2', 'itemCellType': 1, 'sort': 1, 'itemEquipSuit': 1} trang 1 -> 12 mon
+13:15:24 !! Bạo Viêm chua hoi chieu (con 0.36 giay) - da chan 80 lan
+13:15:41 == client ngat. Luu: map 10134 (66,16) cap 1000 exp 238637368017894528 hp 555115, tui 118 mon
