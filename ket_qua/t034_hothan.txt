@@ -1,0 +1,22 @@
+Bao cao t034 luc 2026-12-15 00:58:04
+Nhanh: offline-server
+Backup: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\hothan_backup_20261215_005806
+va_logic.py: 0 VA LOGIC OK: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\khanh_logic.lua
+va_driver.py: 0 VA DRIVER OK: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\bot_driver.py
+va_ui.py: 0 VA UI OK: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\ui.html
+py_compile bot_driver: 0
+kiem_lua: 0
+[1] cu phap: OK
+[2] dung-truoc-khai-bao: OK
+
+Diff:
+ lua_inject/bot_driver.py   |  40 ++++++++---
+ lua_inject/khanh_logic.lua | 166 ++++++++++++++++++++++++++++++---------------
+ lua_inject/ui.html         |  24 +++++--
+ 3 files changed, 160 insertions(+), 70 deletions(-)
+
+Commit: 0 [offline-server 2dfbd5f] Ho than 3 tick (15/12): mua Ac Quy / mua Than Ho Menh / tu dong trang bi theo mau (30%)
+ 3 files changed, 160 insertions(+), 70 deletions(-)
+Push: 0 To https://github.com/taoduykhanh/mu-vng-bot.git
+   f537bfd..2dfbd5f  offline-server -> offline-server
+HEAD: 2dfbd5f
