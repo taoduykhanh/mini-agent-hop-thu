@@ -1,0 +1,69 @@
+Bao cao t024 luc 2026-12-14 15:49:47
+
+===== Server offline =====
+Cong 8021 dang nghe: False
+server_muse.log 0 byte, sua 15:34:05
+Log server (25 dong cuoi):
+
+Tien trinh server.py:
+
+
+ProcessId    : 13264
+CreationDate : 14/12/2026 15:34:05 PM
+CommandLine  : C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\python.exe server.py
+
+
+
+
+Da giet server cu pid: 13264
+Khoi dong lai server pid=27824 (python -u)
+Sau khoi dong lai: cong 8021 nghe=False pid song=True
+Log server sau khoi dong lai (30 dong cuoi):
+
+
+########## TAB 6 (emulator-5566) ##########
+pid game truoc: 
+monkey:  mobile, 0ms wifi, 95ms not connected)
+args: [-p, vng.games.mu.webzen.online, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "vng.games.mu.webzen.online"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="vng.games.mu.webzen.online"
+data="android.intent.category.LAUNCHER"
+pid game sau: 7303
+Log moc tab6:
+14:28:39 da bat do cham (Show / Ghep > 30 ms)
+14:28:39 da moc dang nhap tai khoan rieng (isSdk = false)
+14:34:58 da moc DataToCSharpMgr.Pay
+14:34:58 da moc nut Tu dong (tam xa nhat + chay toi boss)
+14:35:00 da hien het bac Ghep Ky Nang (437 dieu kien bo cap)
+14:35:00 da bat do cham (Show / Ghep > 30 ms)
+14:35:01 da moc dang nhap tai khoan rieng (isSdk = false)
+14:53:06 da moc DataToCSharpMgr.Pay
+14:53:06 da moc nut Tu dong (tam xa nhat + chay toi boss)
+14:53:07 da hien het bac Ghep Ky Nang (437 dieu kien bo cap)
+14:53:07 da bat do cham (Show / Ghep > 30 ms)
+14:53:08 da moc dang nhap tai khoan rieng (isSdk = false)
+
+
+########## TAB 3 (emulator-5560) ##########
+pid game truoc: 4806
+pid game sau: 4806
+Log moc tab3:
+15:42:43 dang nhap tai khoan soul
+15:42:43 tu ket noi server Lục Địa 430
+15:42:43 bo qua kiem tra cap nhat VNG (LauncherUI.Open loai 0) -> ket noi luon
+15:47:01 dang nhap tai khoan soul
+15:47:01 tu ket noi server Lục Địa 430
+15:47:01 bo qua kiem tra cap nhat VNG (LauncherUI.Open loai 0) -> ket noi luon
+15:49:31 dang nhap tai khoan soul
+15:49:31 tu ket noi server Lục Địa 430
+15:49:31 bo qua kiem tra cap nhat VNG (LauncherUI.Open loai 0) -> ket noi luon
+15:55:56 dang nhap tai khoan soul
+15:55:56 tu ket noi server Lục Địa 430
+15:55:56 bo qua kiem tra cap nhat VNG (LauncherUI.Open loai 0) -> ket noi luon
+
+
+===== Log server cuoi cung =====
