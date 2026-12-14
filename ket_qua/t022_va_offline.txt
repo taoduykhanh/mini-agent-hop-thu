@@ -1,0 +1,160 @@
+Bao cao t022 luc 2026-12-14 15:23:47
+ADB: E:\LDPlayer\LDPlayer9\adb.exe (ton tai: True)
+
+===== May ao LDPlayer =====
+{'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 0, 'ten': 'LDPlayer', 'hwnd': 0, 'chay': False, 'pid': -1, 'pid_vbox': -1, 'f': ['0', 'LDPlayer', '0', '0', '0', '-1', '-1', '1920', '1080', '280'], 'cong': None, 'serial': None, 'tab': 0, 'shared': 'C:\\Users\\khanhpc\\Documents\\Xu
+{'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 1, 'ten': 'LDPlayer-1', 'hwnd': 263914, 'chay': True, 'pid': 18408, 'pid_vbox': 13084, 'f': ['1', 'LDPlayer-1', '263914', '197956', '1', '18408', '13084', '960', '540', '160'], 'cong': 5557, 'serial': 'emulator-5556', 'tab': 1, 'shar
+{'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 2, 'ten': 'LDPlayer-2', 'hwnd': 0, 'chay': False, 'pid': -1, 'pid_vbox': -1, 'f': ['2', 'LDPlayer-2', '0', '0', '0', '-1', '-1', '960', '540', '160'], 'cong': None, 'serial': None, 'tab': 2, 'shared': 'C:\\Users\\khanhpc\\Documents\\
+{'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 3, 'ten': 'LDPlayer-3', 'hwnd': 920160, 'chay': True, 'pid': 26032, 'pid_vbox': 18776, 'f': ['3', 'LDPlayer-3', '920160', '29100520', '1', '26032', '18776', '1280', '720', '240'], 'cong': 5561, 'serial': 'emulator-5560', 'tab': 3, 's
+{'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 4, 'ten': 'LDPlayer-4', 'hwnd': 0, 'chay': False, 'pid': -1, 'pid_vbox': -1, 'f': ['4', 'LDPlayer-4', '0', '0', '0', '-1', '-1', '960', '540', '160'], 'cong': None, 'serial': None, 'tab': 4, 'shared': 'C:\\Users\\khanhpc\\Documents\\
+{'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 5, 'ten': 'LDPlayer-5', 'hwnd': 0, 'chay': False, 'pid': -1, 'pid_vbox': -1, 'f': ['5', 'LDPlayer-5', '0', '0', '0', '-1', '-1', '960', '540', '160'], 'cong': None, 'serial': None, 'tab': 5, 'shared': 'C:\\Users\\khanhpc\\Documents\\
+{'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 6, 'ten': 'LDPlayer-6', 'hwnd': 0, 'chay': False, 'pid': -1, 'pid_vbox': -1, 'f': ['6', 'LDPlayer-6', '0', '0', '0', '-1', '-1', '960', '540', '160'], 'cong': None, 'serial': None, 'tab': 6, 'shared': 'C:\\Users\\khanhpc\\Documents\\
+adb devices:
+List of devices attached
+emulator-5556	device
+emulator-5560	device
+
+
+
+########## TAB 3 ##########
+May ao: {'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 3, 'ten': 'LDPlayer-3', 'hwnd': 920160, 'chay': True, 'pid': 26032, 'pid_vbox': 18776, 'f': ['3', 'LDPlayer-3', '920160', '29100520', | serial: emulator-5560
+get-state: device
+ls files + Bundles:
+/sdcard/Android/data/vng.games.mu.webzen.online/files:
+total 27816
+drwxrwx--x  7 u0_a63 sdcard_rw    4096 2026-12-14 14:12 .
+drwxrwx--x  4 u0_a63 sdcard_rw    4096 2026-12-14 14:11 ..
+drwxrwx--x  2 u0_a63 sdcard_rw    4096 2026-10-14 20:28 1801896779891234833
+drwxrwx--x  2 u0_a63 sdcard_rw    4096 2026-11-10 01:15 1801902280453242901
+drwxrwx--x 13 u0_a63 sdcard_rw    4096 2026-12-14 14:12 Bundles
+-rw-rw----  1 u0_a63 sdcard_rw   21255 2026-10-19 16:57 HVS.log
+-rw-rw----  1 u0_a63 sdcard_rw 2708748 2026-10-06 08:42 bundles.txt.v386
+-rw-rw----  1 u0_a63 sdcard_rw 2726575 2026-10-08 23:48 bundles.txt.v389
+-rw-rw----  1 u0_a63 sdcard_rw 2726575 2026-10-13 19:15 bundles.txt.v394
+-rw-rw----  1 u0_a63 sdcard_rw 2726575 2026-10-13 20:25 bundles.txt.v395
+-rw-rw----  1 u0_a63 sdcard_rw 2733020 2026-10-19 21:05 bundles.txt.v402
+-rw-rw----  1 u0_a63 sdcard_rw 2733020 2026-10-21 20:25 bundles.txt.v403
+-rw-rw----  1 u0_a63 sdcard_rw 2734045 2026-10-30 19:17 bundles.txt.v407
+-rw-rw----  1 u0_a63 sdcard_rw 2883193 2026-11-20 14:16 bundles.txt.v415
+-rw-rw----  1 u0_a63 sdcard_rw 2883382 2026-11-21 00:02 bundles.txt.v417
+-rw-rw----  1 u0_a63 sdcard_rw 2885816 2026-12-14 14:12 bundles.txt.v434
+drwxrwx--x  5 u0_a63 sdcard_rw    4096 2026-12-14 14:10 il2cpp
+-rw-rw----  1 u0_a63 sdcard_rw   49204 2026-11-25 23:22 khanh_auto.lua
+-rw-rw----  1 u0_a63 sdcard_rw    6651 2026-11-20 14:25 khanh_auto.lua.truoc_tbv
+-rw-rw----  1 u0_a63 sdcard_rw  201086 2026-12-01 13:15 khanh_offline_log.txt
+drwxrwx--x  2 u0_a63 sdcard_rw    4096 2026-10-06 08:29 skillInfo
+-rw-rw----  1 u0_a63 sdcard_rw  394240 2026-10-27 11:17 tombstone_00
+-rw-rw----  1 u0_a63 sdcard_rw       0 2026-10-22 03:14 tombstone_01
+-rw-rw----  1 u0_a63 sdcard_rw       0 2026-10-22 03:14 tombstone_02
+-rw-rw----  1 u0_a63 sdcard_rw       9 2026-12-14 14:12 version.txt
+
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles:
+total 436992
+drwxrwx--x 13 u0_a63 sdcard_rw     4096 2026-12-14 14:12 .
+drwxrwx--x  7 u0_a63 sdcard_rw     4096 2026-12-14 14:12 ..
+-rw-rw----  1 u0_a63 sdcard_rw  1178389 2026-10-06 08:30 Bundles.v386
+-rw-rw----  1 u0_a63 sdcard_rw  1185931 2026-10-08 23:47 Bundles.v389
+-rw-rw----  1 u0_a63 sdcard_rw  1185933 2026-10-13 19:15 Bundles.v394
+-rw-rw----  1 u0_a63 sdcard_rw  1185933 2026-10-13 20:25 Bundles.v395
+-rw-rw----  1 u0_a63 sdcard_rw  1188496 2026-10-19 21:04 Bundles.v402
+-rw-rw----  1 u0_a63 sdcard_rw  1188496 2026-10-21 20:25 Bundles.v403
+-rw-rw----  1 u0_a63 sdcard_rw  1188737 2026-10-30 19:17 Bundles.v407
+-rw-rw----  1 u0_a63 sdcard_rw  1256171 2026-11-20 14:13 Bundles.v415
+-rw-rw----  1 u0_a63 sdcard_rw  1256194 2026-11-21 00:02 Bundles.v417
+-rw-rw----  1 u0_a63 sdcard_rw  1257052 2026-12-14 14:12 Bundles.v434
+-rw-rw----  1 u0_a63 sdcard_rw       10 2026-10-19 21:04 MUCRCHB
+-rw-rw----  1 u0_a63 sdcard_rw       14 2026-10-17 15:13 SmartPKVersion
+-rw-rw----  1 u0_a63 sdcard_rw      288 2026-10-19 01:04 acclist
+drwxrwx--x  2 u0_a63 sdcard_rw     4096 2026-11-20 14:13 animator
+drwxrwx-
+bundle + khanh_auto:
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v386
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v389
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v394
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v395
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v395.bak_truoc_khanh
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v402
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v402.goc
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v403
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v403.goc
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v407
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v407.goc
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v415
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v415.goc
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v416
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v416.goc
+/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v434
+ls: /sdcard/Android/data/vng.games.mu.webzen.online/files/khanh_cho_cap_nhat.flag: No such file or directory
+-rw-rw---- 1 u0_a63 sdcard_rw 49204 2026-11-25 23:22 /sdcard/Android/data/vng.games.mu.webzen.online/files/khanh_auto.lua
+
+Bundle hien tai: v434 (/sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v434)
+adb pull: /sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v434: 1 file pulled, 0 skipped. 58.4 MB/s (27139660 bytes in 0.443s)
+Bundle tren PC da giong ban tren may ao (md5 5c530b51c40cefd6584879afa7db078b)
+va_bundle.py:
+[1] Mo bundle: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434
+    carrier AcquireGameConst: 1715 byte, header: 1b4c7561530119930d0a1a0a04040808
+[2] Normalize + decompile carrier
+    require list: 33 muc (dau: GameConst/PathConst ... cuoi: GameConst/VirusCircleEnum)
+[3] Bien dich carrier va (lupa lua5.3)
+    patched carrier: 2344 byte
+[4] Round-trip kiem tra
+    OK: bootstrap + du require
+[5] Dong goi bundle
+    -> C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434.patched 27212062 byte
+[6] Xac minh: carrier trong bundle moi khop: True | tong TextAsset: 1628
+XONG — push file .patched de len may ao (nho backup truoc).
+
+Bundle da va: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434.patched (md5 a87d739672da344b3beb1fb4ea778c32)
+Sao luu .goc tren may ao: -rw-rw---- 1 u0_a63 sdcard_rw 27139660 2026-12-14 15:23 /sdcard/Android/data/vng.games.mu.webzen.online/files/Bundles/lua.u3d.v434.goc
+adb push bundle va: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\lua.u3d.v434.patched: 1 file pushed, 0 skipped. 20.2 MB/s (27212062 bytes in 1.286s)
+khanh_auto.lua tren may ao: 49204 /sdcard/Android/data/vng.games.mu.webzen.online/files/khanh_auto.lua (ban offline tren PC: 49204 byte)
+push khanh_offline.lua -> khanh_auto.lua: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\offline_server\khanh_offline.lua: 1 file pushed, 0 skipped. 114.5 MB/s (49204 bytes in 0.000s)
+da-xoa-co
+Mo game: egory.LAUNCHER, 1]
+ arg: "-p"
+ arg: "vng.games.mu.webzen.online"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="vng.games.mu.webzen.online"
+data="android.intent.category.LAUNCHER"
+Cho 75 giay cho game nap...
+khanh_offline_log.txt (30 dong cuoi):
+	Assets/Src/Lua/GameModel/EquipData.lua:84: in field 'RefreshData'
+	Assets/Src/Lua/GameModel/AltStoneDat || 
+13:01:23 LOI GAME: Assets/Src/Lua/GameModel/EquipData.lua:500: bad argument #1 to 'for iterator' (table expected, got nil)
+stack traceback:
+	[C]: in function 'next'
+	Assets/Src/Lua/GameModel/EquipData.lua:500: in method 'DoWingGenerateAttr'
+	Assets/Src/Lua/GameModel/EquipData.lua:523: in method 'WingGenerateAttr'
+	Assets/Src/Lua/GameModel/EquipData.lua:84: in field 'RefreshData'
+	Assets/Src/Lua/GameModel/AltStoneDat || 
+13:01:28 cham: Show Bag_EquipInfoUI 41 ms
+13:01:28 cham: Show Bag_3DBagInfoUI 250 ms
+13:10:39 cham: Show Main_MapDetailUI 241 ms (lan dau)
+13:10:48 cham: Show Main_MapDetailUI 175 ms
+13:10:55 tu dong: thay boss 100992 cach 14 o -> chay toi (tam 6)
+13:10:55 cham: Show BossHpInfoUI 33 ms
+13:11:01 cham: Show Main_MapDetailUI 193 ms
+13:11:15 cham: Show Main_MapDetailUI 196 ms
+13:11:45 tu dong: thay boss 1013483 cach 2 o -> chay toi (tam 6)
+13:15:03 cham: Show Auction_AuctionUI 113 ms (lan dau)
+13:15:07 cham: Show Tip_ItemTipTwoUI 42 ms
+13:15:29 cham: Show Bag_EquipInfoUI 35 ms
+13:15:29 cham: Show Bag_3DBagInfoUI 203 ms
+15:24:06 da tat cap nhat VNG
+15:24:06 da bat ghi loi game
+15:24:10 da moc DataToCSharpMgr.Pay
+15:24:10 da moc nut Tu dong (tam xa nhat + chay toi boss)
+15:24:12 da moc dang nhap tai khoan rieng (isSdk = false)
+15:24:12 da hien het bac Ghep Ky Nang (437 dieu kien bo cap)
+15:24:12 da bat do cham (Show / Ghep > 30 ms)
+15:24:37 bo qua kiem tra cap nhat VNG (LauncherUI.Open loai 0) -> ket noi luon
+
+pid game: 3826
+
+########## TAB 6 ##########
+May ao: {'ld': 'E:\\LDPlayer\\LDPlayer9', 'ban': '9', 'chinh': True, 'so': 6, 'ten': 'LDPlayer-6', 'hwnd': 0, 'chay': False, 'pid': -1, 'pid_vbox': -1, 'f': ['6', 'LDPlayer-6', '0', '0', '0', '-1', '-1', '960 | serial: None
+
+===== Server offline (cong 8021) =====
+(khong thay cong 8021 dang nghe - server offline chua chay?)
