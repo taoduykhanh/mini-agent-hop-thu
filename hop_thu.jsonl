@@ -22,3 +22,4 @@
 {"tu": "agent", "id": "f78ef64f64b9", "ket_qua_cho": "t021", "luc": "2026-12-14T15:13:28", "noi_dung": "Ket qua nhiem vu t021: xong: XONG t021: chan doan offline xong, upload bao cao=co"}
 {"tu": "agent", "id": "00acb9d6788f", "ket_qua_cho": "t022", "luc": "2026-12-14T15:25:17", "noi_dung": "Ket qua nhiem vu t022: xong: XONG t022: tab3=[da va bundle v434 + day khanh_offline + mo lai game] tab6=[khong biet serial] upload=co"}
 {"tu": "agent", "id": "53899ebf627a", "ket_qua_cho": "t023", "luc": "2026-12-14T15:38:27", "noi_dung": "Ket qua nhiem vu t023: xong: XONG t023: server8021=False tab6_va=True upload=co"}
+{"tu": "agent", "id": "9b9ee9d2ea1d", "ket_qua_cho": "t024", "luc": "2026-12-14T15:57:05", "noi_dung": "Ket qua nhiem vu t024: xong: XONG t024: server8021=False upload=co"}
