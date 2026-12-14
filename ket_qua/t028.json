@@ -1,0 +1,9 @@
+{
+ "task_id": "t028",
+ "trang_thai": "xong",
+ "tom_tat": "XONG t028: upload=co",
+ "output": "Bao cao t028 luc 2026-12-14 16:39:14\r\nTong 4 tai khoan:\r\n- gl | nhan vat (roleId): 1811795507614385000 | mat khau mac dinh: CO (123456) | tao: 2026-11-25\r\n- mgchien | nhan vat (roleId): 1801906680988635153 | mat khau mac dinh: CO (123456) | tao: 2026-11-25\r\n- muvng | nhan vat (roleId): 1811794812905099000 | mat khau mac dinh: CO (123456) | tao: 2026-11-25\r\n- soul | nhan vat (roleId): 1811795256177386000, 1811795620982660000, 1811797240506732000 | mat khau mac dinh: CO (123456) | tao: 2026-11-25\r\n\r\nluu_tru.json: cac khoa cap 1: ['mapId', 'line', 'x', 'y', 'hp', 'mp', 'ky_nang', 'exp', 'level', 'chon', 'diem', 'mac', 'thu', 'kho', 'tui', 'nv', 'ngay_vao', 'thap', 'client_data', 'appear']\r\n  level = 154\r\n  mapId = 1004\r\nXONG t028: upload=co\r\n",
+ "stderr": "",
+ "runner": "4.4",
+ "luc": "2026-12-14T16:39:17"
+}
