@@ -1,0 +1,65 @@
+Bao cao t037 luc 2026-12-15 01:29:30
+Backup: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\boss_backup_20261215_012930
+$ C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\python.exe C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\_t037_tmp\va_boss.py C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\bot_driver.py C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\khanh_nao.lua
+VA BOSS OK: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\bot_driver.py
+VA BOSS OK: C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\khanh_nao.lua
+$ C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\python.exe -m py_compile C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\bot_driver.py
+$ C:\Users\khanhpc\AppData\Local\Programs\Python\Python313\python.exe C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\kiem_lua.py C:\Users\khanhpc\Downloads\mini-agent-v4\mini-agent-v4\lua_inject\khanh_nao.lua
+[1] cu phap: OK
+[2] dung-truoc-khai-bao: OK
+Kiem tra OK het.
+$ git status --porcelain
+M lua_inject/bot_driver.py
+ M lua_inject/khanh_nao.lua
+ M runner_log.txt
+ M trang_thai.json
+?? _t037_tmp/
+?? _task_t016.py
+?? _task_t017.py
+?? _task_t018.py
+?? _task_t019.py
+?? _task_t020.py
+?? _task_t021.py
+?? _task_t022.py
+?? _task_t023.py
+?? _task_t024.py
+?? _task_t025.py
+?? _task_t026.py
+?? _task_t027.py
+?? _task_t028.py
+?? _task_t029.py
+?? _task_t030.py
+?? _task_t031.py
+?? _task_t032.py
+?? _task_t033.py
+?? _task_t034.py
+?? _task_t035.py
+?? _task_t036.py
+?? _task_t037.py
+?? boss_backup_20261215_012930/
+?? hothan_backup_20261215_005806/
+?? laybuff_backup_20261214_060910/
+?? lua_inject/khanh_do_dequy.lua
+?? lua_inject/khanh_nhanqua_debug.lua
+?? lua_inject/luoi/
+?? lua_inject/offline_server/server_muse.log
+?? lua_inject/offline_server/server_tab3.err.log
+?? lua_inject/warp_bin/
+?? "lua_inject/\304\220\341\273\213a"
+?? ngoc_backup_20261215_012409/
+$ git diff --stat
+lua_inject/bot_driver.py |  4 ++++
+ lua_inject/khanh_nao.lua |  2 ++
+ runner_log.txt           | 38 ++++++++++++++++++++++++++++++++++++++
+ trang_thai.json          | 21 ++++++++++++++++++++-
+ 4 files changed, 64 insertions(+), 1 deletion(-)
+$ git add lua_inject/bot_driver.py lua_inject/khanh_nao.lua
+$ git commit -m Fix San Boss Do: level_max xet level boss, khong lot qua level map (15/12)
+[offline-server dedfee8] Fix San Boss Do: level_max xet level boss, khong lot qua level map (15/12)
+ 2 files changed, 6 insertions(+)
+$ git push origin offline-server
+STDERR: To https://github.com/taoduykhanh/mu-vng-bot.git
+   1e33b04..dedfee8  offline-server -> offline-server
+$ git rev-parse --short HEAD
+dedfee8
+HEAD sau push: dedfee8 (push rc=0)
