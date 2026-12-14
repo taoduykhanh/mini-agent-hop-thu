@@ -1,0 +1,22 @@
+Bao cao t033 luc 2026-12-15 00:47:38
+Vat pham khop ten: 7
+  2200020 Cánh Ác Quỷ
+  2200028 Cánh Ác Quỷ
+  2210020 Thần Hộ Mệnh
+  2210021 Thần Hộ Mệnh
+  2210030 Ác Quỷ
+  2210031 Ác Quỷ
+  8000160 Mũi Tên Thiên Thần
+
+===== cfg_item_item: subType / career =====
+  2200020 Cánh Ác Quỷ subType=20 type=None career=11#14
+  2200028 Cánh Ác Quỷ subType=20 type=None career=11#14
+  2210020 Thần Hộ Mệnh subType=21 type=None career=None
+  2210021 Thần Hộ Mệnh subType=21 type=None career=None
+  2210030 Ác Quỷ subType=21 type=None career=None
+  2210031 Ác Quỷ subType=21 type=None career=None
+  8000160 Mũi Tên Thiên Thần subType=0 type=6 career=None
+
+===== cfg_Item_buy: hang ban =====
+  good=20104 reward=2210031#1 cost=1000021#8000 ten=Ác Quỷ
+  good=20106 reward=2210021#1 cost=1000021#8000 ten=Thần Hộ Mệnh
