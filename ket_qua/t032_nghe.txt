@@ -1,0 +1,93 @@
+Bao cao t032 luc 2026-12-14 19:13:47
+kich_ban: nguon=20261114_031804.jsonl role_id=1801906680988635153
+  career tai /dot/1007[2]/noi_dung/basicInfo/basic/info = 24
+  career tai /dot/100301[0]/noi_dung/info = 24
+  career tai /dot/100301[4]/noi_dung/info = 24
+  career tai /res_mau/1004/noi_dung/roleList[0]/info = 24
+  career tai /res_mau/2002/noi_dung/basicInfo/basic/info = 24
+  career tai /res_mau/14006/noi_dung/info[0] = 24
+  career tai /res_mau/14006/noi_dung/info[1] = 34
+  career tai /res_mau/14006/noi_dung/info[2] = 22
+  career tai /res_mau/14006/noi_dung/info[3] = 23
+  career tai /res_mau/14006/noi_dung/info[4] = 13
+  career tai /res_mau/100100/noi_dung/info = 24
+  career tai /res_mau/100001/noi_dung/addPlayers[0]/info = 24
+  career tai /res_mau/100001/noi_dung/addPlayers[1]/info = 13
+  career tai /res_mau/100001/noi_dung/addPlayers[2]/info = 15
+  career tai /res_mau/100001/noi_dung/addPlayers[3]/info = 15
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[0]/roleInfo[0] = 47
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[0]/roleInfo[1] = 45
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[0]/roleInfo[2] = 46
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[0]/roleInfo[3] = 41
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[0]/roleInfo[4] = 42
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[1]/roleInfo[0] = 47
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[1]/roleInfo[1] = 41
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[1]/roleInfo[2] = 46
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[1]/roleInfo[3] = 46
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[1]/roleInfo[4] = 45
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[2]/roleInfo[0] = 46
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[2]/roleInfo[1] = 41
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[2]/roleInfo[2] = 46
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[2]/roleInfo[3] = 45
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[2]/roleInfo[4] = 47
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[3]/roleInfo[0] = 46
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[3]/roleInfo[1] = 45
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[3]/roleInfo[2] = 41
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[3]/roleInfo[3] = 44
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[3]/roleInfo[4] = 47
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[4]/roleInfo[0] = 46
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[4]/roleInfo[1] = 42
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[4]/roleInfo[2] = 45
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[4]/roleInfo[3] = 44
+  career tai /res_mau/404008/noi_dung/GroupBattleInfo[4]/roleInfo[4] = 44
+  career tai /res_mau/100003/noi_dung/info = 25
+  career tai /res_mau/204003/noi_dung/from = 15
+
+===== File luu (mtime hom nay truoc) =====
+luu_1811797240506732000.json sua 12-14 19:13: ten=M2210 nghe=26 level=112 map=1004
+luu_1811795256177386000.json sua 12-01 13:15: ten=SOUL nghe=42 level=1000 map=10134
+luu_1811795620982660000.json sua 12-01 12:58: ten=MinhHiệ nghe=23 level=116 map=1004
+luu_1811795507614385000.json sua 11-26 14:56: ten=GL nghe=17 level=79 map=1003
+luu_1811794812905099000.json sua 11-25 03:22: ten=MUVNG nghe=44 level=1000 map=1001
+luu_tru.json sua 11-25 03:16: ten=None nghe=None level=154 map=1004
+
+===== Log server: chon nhan vat / nghe / vao map =====
+Server offline MU dang nghe cong 8021 (kich ban: 20261114_031804.jsonl, nhan vat 1801906680988635153). Thong so: cau_hinh.json
+16:18:44 == client ngat truoc khi chon nhan vat: khong luu
+16:18:44 == client ngat truoc khi chon nhan vat: khong luu
+16:18:44 == client ngat truoc khi chon nhan vat: khong luu
+16:19:30 == client ngat truoc khi chon nhan vat: khong luu
+16:23:40 == client ngat truoc khi chon nhan vat: khong luu
+16:24:48 == client ngat truoc khi chon nhan vat: khong luu
+16:26:57 ReqLogin tai khoan=soul -> dung mat khau
+16:27:57 !! ReqLogin tai khoan=ELF: Tài khoản mới: mật khẩu phải từ 3 ký tự (nhan mat khau 1 ky tu, toan so)
+16:27:58 == client ngat truoc khi chon nhan vat: khong luu
+16:27:59 !! ReqLogin tai khoan=ELF: Tài khoản mới: mật khẩu phải từ 3 ký tự (nhan mat khau 1 ky tu, toan so)
+16:28:00 == client ngat truoc khi chon nhan vat: khong luu
+16:28:03 !! ReqLogin tai khoan=ELF: Tài khoản mới: mật khẩu phải từ 3 ký tự (nhan mat khau 1 ky tu, toan so)
+16:28:04 == client ngat truoc khi chon nhan vat: khong luu
+16:28:26 Tao nhan vat 1811797240506732000 'M2210' nghe 16 (Summoner)
+16:28:28 Chon nhan vat 1811797240506732000 'M2210' (nghe 16, cap 1)
+16:28:30 ReqLoginMap -> 8 goi, toa do (51,224), quai gui sau 1.5s
+16:30:32 !! ReqLogin tai khoan=soul: Sai mật khẩu (nhan mat khau 0 ky tu)
+16:30:33 == client ngat truoc khi chon nhan vat: khong luu
+16:30:35 ReqLogin tai khoan=soul -> dung mat khau
+16:30:40 Chon nhan vat 1811797240506732000 'M2210' (nghe 16, cap 1)
+16:30:49 ReqLoginMap -> 8 goi, toa do (51,224), quai gui sau 1.5s
+16:34:14 ReqLoginMap -> 8 goi, toa do (211,40), quai gui sau 1.5s
+16:41:56 ReqLoginMap -> 8 goi, toa do (109,247), quai gui sau 1.5s
+16:42:49 ReqLoginMap -> 8 goi, toa do (31,222), quai gui sau 1.5s
+16:43:58 ReqLoginMap -> 8 goi, toa do (87,192), quai gui sau 1.5s
+16:46:10 ReqLoginMap -> 8 goi, toa do (175,115), quai gui sau 1.5s
+16:46:23 ReqLoginMap -> 8 goi, toa do (211,40), quai gui sau 1.5s
+16:46:36 ReqLoginMap -> 8 goi, toa do (14,11), quai gui sau 1.5s
+16:50:55 Cho: loc {'career': '0#6', 'itemCellType': 1, 'itemEquipSuit': 2, 'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#42#43#45#46#37', 'sort': 1, 'itemType': '2'} trang 1 -> 12 mon
+16:50:57 Cho: loc {'career': '0#6', 'itemCellType': 1, 'itemEquipSuit': 1, 'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#42#43#45#46#37', 'sort': 1, 'itemEquipClass': 4, 'itemType': '2'} trang 1 -> 12 mon
+16:51:06 Cho: loc {'career': '0#6', 'itemCellType': 1, 'itemEquipSuit': 1, 'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#42#43#45#46#37', 'sort': 1, 'itemEquipClass': 4, 'itemType': '2'} trang 2 -> 12 mon
+16:51:07 Cho: loc {'career': '0#6', 'itemCellType': 1, 'itemEquipSuit': 1, 'itemSubType': '1#2#3#4#5#6#7#8#9#10#11#12#24#25#81#42#43#45#46#37', 'sort': 1, 'itemEquipClass': 4, 'itemType': '2'} trang 1 -> 12 mon
+16:53:04 ReqLoginMap -> 8 goi, toa do (210,30), quai gui sau 1.5s
+16:53:13 ReqLoginMap -> 8 goi, toa do (211,77), quai gui sau 1.5s
+18:24:37 ReqLoginMap -> 8 goi, toa do (25,15), quai gui sau 1.5s
+18:24:42 ReqLoginMap -> 8 goi, toa do (175,115), quai gui sau 1.5s
+18:25:02 ReqLoginMap -> 8 goi, toa do (127,157), quai gui sau 1.5s
+18:35:33 ReqLoginMap -> 8 goi, toa do (172,105), quai gui sau 1.5s
