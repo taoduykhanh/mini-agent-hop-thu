@@ -1,0 +1,544 @@
+Bao cao t045 luc 2026-12-31 21:31:16
+Nhiem vu: SSH tu PC sang VPS kiem tra o dia + RAM (chi doc, khong sua gi).
+Co file .ssh/config: co
+File trong thu muc .ssh (chi ten file): config, htkt_vps, htkt_vps.pub, known_hosts, known_hosts.old, senkeypair.pem
+So Host alias trong config: 1
+[vps-senmart] KET NOI DUOC. Chay tung phan kiem tra (chi doc)...
+--- SITE / APP POOL / RECYCLE ---
+Site: Default Web Site | Trang thai: Stopped | AppPool: DefaultAppPool
+Site: khotaphoaapi | Trang thai: Started | AppPool: khotaphoaapi
+Site: khotaphoaclientad | Trang thai: Started | AppPool: khotaphoaclientad
+Site: quoctenetvn | Trang thai: Started | AppPool: quoctenetvn
+Site: senapi | Trang thai: Started | AppPool: senapi
+Site: senclient | Trang thai: Started | AppPool: senclient
+Site: qlbhapi | Trang thai: Started | AppPool: qlbhapi
+Site: qlbhban | Trang thai: Started | AppPool: qlbhban
+Site: qlbhad | Trang thai: Started | AppPool: qlbhad
+Site: agendagym | Trang thai: Started | AppPool: agendagym
+Site: tamqlabhapi | Trang thai: Started | AppPool: tamqlbhapi
+Site: tamadmin | Trang thai: Started | AppPool: tamqlbhad
+Site: tamban | Trang thai: Started | AppPool: tamqlbhban
+Site: hlqlbhapi | Trang thai: Started | AppPool: hlqlbhapi
+Site: hlqlbhad | Trang thai: Started | AppPool: hlqlbhad
+Site: hlqlbhban | Trang thai: Started | AppPool: hlqlbhban
+Site: thuqlbhad | Trang thai: Started | AppPool: thuqlbhad
+Site: thuqlbhban | Trang thai: Started | AppPool: thuqlbhban
+Site: thuqlbhapi | Trang thai: Started | AppPool: thuqlbhapi
+Site: cmartapi | Trang thai: Started | AppPool: cmartapi
+Site: cmartso | Trang thai: Started | AppPool: cmartso
+Site: cmartsale | Trang thai: Started | AppPool: cmartsale
+Site: cmartadmin | Trang thai: Started | AppPool: cmartadmin
+Site: senmartapi | Trang thai: Started | AppPool: senmartapi
+Site: senmartso | Trang thai: Started | AppPool: senmartso
+Site: senmartsale | Trang thai: Started | AppPool: senmartsale
+Site: senmartchat | Trang thai: Started | AppPool: senmartchat
+Site: zalobot | Trang thai: Started | AppPool: zalobot
+Site: senmart_aapi | Trang thai: Started | AppPool: senmart_aapi
+Site: senmart_aso | Trang thai: Started | AppPool: senmart_aso
+Site: senmart_asale | Trang thai: Started | AppPool: senmart_asale
+Site: senmart_achat | Trang thai: Started | AppPool: senmart_achat
+Pool: .NET v4.5 | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: .NET v4.5 Classic | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: agendagym | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: cmartadmin | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: cmartapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: cmartsale | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: cmartso | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: DefaultAppPool | Stopped | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: hlqlbhad | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: hlqlbhapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: hlqlbhban | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: khotaphoaapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: khotaphoaclientad | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: nhimmartapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: nhimmartclient | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: qlbhad | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: qlbhapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: qlbhban | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: quoctenetvn | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senclient | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmart_aapi | Started | IdleTimeout(phut): 0 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmart_achat | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmart_asale | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmart_aso | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmartapi | Started | IdleTimeout(phut): 0 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmartchat | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmartsale | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: senmartso | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: tamqlbhad | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: tamqlbhapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: tamqlbhban | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: thuapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: thuclient | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: thuqlbhad | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: thuqlbhapi | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: thuqlbhban | Started | IdleTimeout(phut): 20 | Recycle dinh ky: 1.05:00:00 | Gio recycle: 
+Pool: zalobot | Started | IdleTimeout(phut): 0 | Recycle dinh ky: 00:00:00 | Gio recycle:
+--- PHAN TICH LOG IIS 3 NGAY GAN NHAT (request ghi du lieu) ---
+Site khotaphoaapi: 4 file log 3 ngay, 0.2 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site khotaphoaclientad: 4 file log 3 ngay, 0.2 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 1
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 06: 1 lan, TB 538 ms, max 538 ms
+-- 15 request ghi cham nhat --
+2026-12-28 06:32:41 UTC | / | status 405 | 538 ms
+Site quoctenetvn: 4 file log 3 ngay, 0.6 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 27
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+/xmlrpc.php | 17 lan | TB 206 ms | p95 417 ms | max 421 ms
+-- Theo gio (UTC trong log) --
+Gio 00: 1 lan, TB 417 ms, max 417 ms
+Gio 01: 1 lan, TB 292 ms, max 292 ms
+Gio 03: 1 lan, TB 99 ms, max 99 ms
+Gio 05: 1 lan, TB 53 ms, max 53 ms
+Gio 07: 3 lan, TB 196 ms, max 365 ms
+Gio 08: 1 lan, TB 241 ms, max 241 ms
+Gio 09: 1 lan, TB 119 ms, max 119 ms
+Gio 10: 4 lan, TB 215 ms, max 421 ms
+Gio 11: 2 lan, TB 116 ms, max 121 ms
+Gio 12: 9 lan, TB 55 ms, max 241 ms
+Gio 13: 1 lan, TB 144 ms, max 144 ms
+Gio 14: 1 lan, TB 322 ms, max 322 ms
+Gio 22: 1 lan, TB 370 ms, max 370 ms
+-- 15 request ghi cham nhat --
+2026-12-31 10:18:40 UTC | /xmlrpc.php | status 404 | 421 ms
+2026-12-30 00:58:54 UTC | /xmlrpc.php | status 404 | 417 ms
+2026-12-29 22:49:43 UTC | /xmlrpc.php | status 404 | 370 ms
+2026-12-29 07:38:36 UTC | /xmlrpc.php | status 404 | 365 ms
+2026-12-29 14:08:58 UTC | /xmlrpc.php | status 404 | 322 ms
+2026-12-31 01:37:02 UTC | /xmlrpc.php | status 404 | 292 ms
+2026-12-28 08:17:33 UTC | /register.aspx/getSponsorID | status 404 | 241 ms
+2026-12-31 12:33:06 UTC | /EWS/813c00",1)?#If+P=0?eNd+suB?ShARed+SuB+nEW?HttpContext.Current.resPoNse.WRITE(sTrrEvErSE("50ab988411d36d7a695e0485acfadead"))?eNd+suB?Public+Class+ASP?Public+Class+global_asax?Inherits+HttpApplication?End+Class?End+Class?Sub+R(__ctrl)?#Const+P=1?#EndIf?'/...+/...+/...+/Owa/popout.aspx/wssecurity/x509cert | status 404 | 241 ms
+2026-12-28 10:47:44 UTC | /xmlrpc.php | status 404 | 206 ms
+2026-12-28 13:20:25 UTC | /xmlrpc.php | status 404 | 144 ms
+2026-12-28 07:56:38 UTC | /xmlrpc.php | status 404 | 124 ms
+2026-12-29 11:21:15 UTC | /xmlrpc.php | status 404 | 121 ms
+2026-12-29 09:56:10 UTC | /xmlrpc.php | status 404 | 119 ms
+2026-12-31 10:57:47 UTC | /xmlrpc.php | status 404 | 117 ms
+2026-12-28 10:50:29 UTC | /xmlrpc.php | status 404 | 115 ms
+Site senapi: 4 file log 3 ngay, 0.2 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site senclient: 3 file log 3 ngay, 0.2 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 8
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 02: 8 lan, TB 230 ms, max 264 ms
+-- 15 request ghi cham nhat --
+2026-12-31 02:57:14 UTC | /php-cgi/php-cgi.exe | status 405 | 264 ms
+2026-12-31 02:56:13 UTC | /_layouts/15/ToolPane.aspx | status 405 | 264 ms
+2026-12-31 02:56:34 UTC | /api/gql | status 405 | 249 ms
+2026-12-31 02:56:31 UTC | /api | status 405 | 222 ms
+2026-12-31 02:56:31 UTC | /graphql | status 405 | 217 ms
+2026-12-31 02:56:33 UTC | /graphql/api | status 405 | 208 ms
+2026-12-31 02:56:33 UTC | /api/graphql | status 405 | 208 ms
+2026-12-31 02:56:15 UTC | /_layouts/15/toolpane.aspx/lkx | status 405 | 205 ms
+Site qlbhapi: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 2
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 09: 2 lan, TB 9013 ms, max 14902 ms
+-- 15 request ghi cham nhat --
+2026-12-31 09:31:19 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 14902 ms
+2026-12-31 09:31:07 UTC | /api/v1/mod/hdnhaptam | status 200 | 3124 ms
+Site qlbhban: 3 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site qlbhad: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 10
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 00: 8 lan, TB 254 ms, max 267 ms
+Gio 06: 1 lan, TB 212 ms, max 212 ms
+Gio 17: 1 lan, TB 466 ms, max 466 ms
+-- 15 request ghi cham nhat --
+2026-12-28 17:36:12 UTC | / | status 405 | 466 ms
+2026-12-31 00:57:20 UTC | /api | status 405 | 267 ms
+2026-12-31 00:56:52 UTC | /_layouts/15/toolpane.aspx/lkx | status 405 | 264 ms
+2026-12-31 00:57:22 UTC | /api/graphql | status 405 | 261 ms
+2026-12-31 00:56:51 UTC | /_layouts/15/ToolPane.aspx | status 405 | 257 ms
+2026-12-31 00:58:20 UTC | /php-cgi/php-cgi.exe | status 405 | 254 ms
+2026-12-31 00:57:25 UTC | /api/gql | status 405 | 246 ms
+2026-12-31 00:57:23 UTC | /graphql/api | status 405 | 243 ms
+2026-12-31 00:57:18 UTC | /graphql | status 405 | 242 ms
+2026-12-31 06:13:17 UTC | /wp-json/rankmath/v1/updateMeta | status 405 | 212 ms
+Site agendagym: 4 file log 3 ngay, 0.3 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 12
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 08: 4 lan, TB 240 ms, max 251 ms
+Gio 22: 8 lan, TB 294 ms, max 308 ms
+-- 15 request ghi cham nhat --
+2026-12-30 22:20:55 UTC | /api/graphql | status 405 | 308 ms
+2026-12-30 22:20:56 UTC | /graphql/api | status 405 | 302 ms
+2026-12-30 22:21:49 UTC | /php-cgi/php-cgi.exe | status 405 | 297 ms
+2026-12-30 22:20:58 UTC | /api/gql | status 405 | 292 ms
+2026-12-30 22:20:23 UTC | /_layouts/15/ToolPane.aspx | status 405 | 291 ms
+2026-12-30 22:20:51 UTC | /graphql | status 405 | 289 ms
+2026-12-30 22:20:53 UTC | /api | status 405 | 285 ms
+2026-12-30 22:20:25 UTC | /_layouts/15/toolpane.aspx/lkx | status 405 | 284 ms
+2026-12-31 08:17:55 UTC | / | status 405 | 251 ms
+2026-12-31 08:17:56 UTC | / | status 405 | 240 ms
+2026-12-31 08:17:56 UTC | / | status 405 | 237 ms
+2026-12-31 08:17:56 UTC | / | status 405 | 233 ms
+Site tamqlabhapi: 4 file log 3 ngay, 2.3 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 3535
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+/api/v1/mod/hanghoa/allnhaphangchinhanh | 35 lan | TB 8939 ms | p95 13440 ms | max 19306 ms
+/api/v1/mod/hdban/getall | 44 lan | TB 4522 ms | p95 8055 ms | max 8891 ms
+/api/v1/mod/hdnhap/addchinhanh | 10 lan | TB 394 ms | p95 687 ms | max 1091 ms
+/api/v1/mod/hdnhaptam | 42 lan | TB 296 ms | p95 619 ms | max 1267 ms
+/api/v1/mod/giaoca/addthuchi | 30 lan | TB 327 ms | p95 511 ms | max 5646 ms
+/api/v1/mod/giaoca/getall | 111 lan | TB 161 ms | p95 486 ms | max 1702 ms
+/api/v1/mod/hdnhaptam/addchinhanh | 11 lan | TB 232 ms | p95 434 ms | max 565 ms
+/api/v1/mod/giaoca | 9 lan | TB 304 ms | p95 431 ms | max 957 ms
+/api/v1/mod/hdban/addforchinhanh | 629 lan | TB 276 ms | p95 412 ms | max 36028 ms
+/api/v1/mod/hdbantam/save | 2577 lan | TB 102 ms | p95 187 ms | max 9747 ms
+/api/v1/mod/giaoca/update | 12 lan | TB 94 ms | p95 182 ms | max 197 ms
+/api/v1/mod/hdnhaptam/changetrangthai | 10 lan | TB 85 ms | p95 118 ms | max 164 ms
+-- Theo gio (UTC trong log) --
+Gio 00: 180 lan, TB 77 ms, max 2222 ms
+Gio 01: 105 lan, TB 564 ms, max 10214 ms
+Gio 02: 108 lan, TB 484 ms, max 8731 ms
+Gio 03: 177 lan, TB 784 ms, max 11271 ms
+Gio 04: 254 lan, TB 324 ms, max 11328 ms
+Gio 05: 205 lan, TB 694 ms, max 36028 ms
+Gio 06: 181 lan, TB 94 ms, max 791 ms
+Gio 07: 114 lan, TB 233 ms, max 8218 ms
+Gio 08: 149 lan, TB 468 ms, max 13440 ms
+Gio 09: 206 lan, TB 186 ms, max 4841 ms
+Gio 10: 427 lan, TB 70 ms, max 4729 ms
+Gio 11: 359 lan, TB 63 ms, max 565 ms
+Gio 12: 313 lan, TB 67 ms, max 512 ms
+Gio 13: 255 lan, TB 89 ms, max 4448 ms
+Gio 14: 275 lan, TB 121 ms, max 4868 ms
+Gio 15: 157 lan, TB 964 ms, max 19306 ms
+Gio 16: 30 lan, TB 933 ms, max 5067 ms
+Gio 17: 11 lan, TB 119 ms, max 399 ms
+Gio 23: 29 lan, TB 1715 ms, max 7341 ms
+-- 15 request ghi cham nhat --
+2026-12-28 05:08:51 UTC | /api/v1/mod/hdban/addforchinhanh | status 400 | 36028 ms
+2026-12-28 05:09:34 UTC | /api/v1/mod/hdban/addforchinhanh | status 400 | 19742 ms
+2026-12-28 15:43:20 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 19306 ms
+2026-12-28 15:57:09 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 18137 ms
+2026-12-29 08:18:53 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 13440 ms
+2026-12-28 05:09:34 UTC | /api/v1/mod/hdban/addforchinhanh | status 200 | 13121 ms
+2026-12-29 15:46:36 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 11678 ms
+2026-12-29 15:38:43 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 11407 ms
+2026-12-28 04:49:11 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 11328 ms
+2026-12-30 03:35:09 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 11271 ms
+2026-12-28 04:51:10 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 10865 ms
+2026-12-29 08:20:27 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 10850 ms
+2026-12-30 08:24:28 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 10684 ms
+2026-12-29 03:36:28 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 10625 ms
+2026-12-29 03:43:58 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 10517 ms
+Site tamadmin: 4 file log 3 ngay, 0.3 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 8
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 00: 8 lan, TB 269 ms, max 300 ms
+-- 15 request ghi cham nhat --
+2026-12-31 00:48:57 UTC | /graphql | status 405 | 300 ms
+2026-12-31 00:49:53 UTC | /php-cgi/php-cgi.exe | status 405 | 292 ms
+2026-12-31 00:48:23 UTC | /_layouts/15/toolpane.aspx/lkx | status 405 | 290 ms
+2026-12-31 00:49:00 UTC | /api/graphql | status 405 | 263 ms
+2026-12-31 00:49:03 UTC | /graphql/api | status 405 | 258 ms
+2026-12-31 00:49:06 UTC | /api/gql | status 405 | 257 ms
+2026-12-31 00:48:21 UTC | /_layouts/15/ToolPane.aspx | status 405 | 255 ms
+2026-12-31 00:48:59 UTC | /api | status 405 | 240 ms
+Site tamban: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 9
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 14: 1 lan, TB 555 ms, max 555 ms
+Gio 23: 8 lan, TB 43 ms, max 72 ms
+-- 15 request ghi cham nhat --
+2026-12-28 14:46:45 UTC | / | status 405 | 555 ms
+2026-12-30 23:18:19 UTC | /api/graphql | status 405 | 72 ms
+2026-12-30 23:18:58 UTC | /php-cgi/php-cgi.exe | status 405 | 53 ms
+2026-12-30 23:18:06 UTC | /_layouts/15/toolpane.aspx/lkx | status 405 | 50 ms
+2026-12-30 23:18:19 UTC | /graphql/api | status 405 | 42 ms
+2026-12-30 23:18:18 UTC | /api | status 405 | 33 ms
+2026-12-30 23:18:19 UTC | /api/gql | status 405 | 31 ms
+2026-12-30 23:18:06 UTC | /_layouts/15/ToolPane.aspx | status 405 | 31 ms
+2026-12-30 23:18:18 UTC | /graphql | status 405 | 30 ms
+Site hlqlbhapi: 4 file log 3 ngay, 2.6 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 3530
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+/api/v1/mod/hanghoa/allnhaphangchinhanh | 8 lan | TB 11383 ms | p95 23657 ms | max 25433 ms
+/api/v1/mod/hdban/getall | 228 lan | TB 1174 ms | p95 2354 ms | max 14966 ms
+/api/v1/auth/login | 9 lan | TB 604 ms | p95 1126 ms | max 1340 ms
+/api/v1/mod/giaoca/addthuchi | 30 lan | TB 244 ms | p95 592 ms | max 848 ms
+/api/v1/mod/hdban/addforchinhanh | 597 lan | TB 235 ms | p95 571 ms | max 5379 ms
+/api/v1/mod/hdnhaptam/changetrangthai | 6 lan | TB 309 ms | p95 511 ms | max 662 ms
+/api/v1/mod/hdnhaptam | 14 lan | TB 241 ms | p95 508 ms | max 615 ms
+/api/v1/mod/giaoca | 10 lan | TB 278 ms | p95 413 ms | max 645 ms
+/api/v1/mod/hdnhaptam/addchinhanh | 10 lan | TB 183 ms | p95 393 ms | max 595 ms
+/api/v1/mod/hdbantam/save | 2551 lan | TB 136 ms | p95 391 ms | max 23695 ms
+/api/v1/mod/hdnhap/addchinhanh | 6 lan | TB 207 ms | p95 258 ms | max 299 ms
+/api/v1/mod/chamcong/update | 7 lan | TB 157 ms | p95 222 ms | max 350 ms
+-- Theo gio (UTC trong log) --
+Gio 00: 10 lan, TB 141 ms, max 446 ms
+Gio 01: 85 lan, TB 202 ms, max 1213 ms
+Gio 02: 104 lan, TB 219 ms, max 2442 ms
+Gio 03: 158 lan, TB 547 ms, max 23657 ms
+Gio 04: 214 lan, TB 372 ms, max 15634 ms
+Gio 05: 218 lan, TB 395 ms, max 13680 ms
+Gio 06: 161 lan, TB 338 ms, max 5146 ms
+Gio 07: 80 lan, TB 328 ms, max 5053 ms
+Gio 08: 128 lan, TB 394 ms, max 5850 ms
+Gio 09: 230 lan, TB 122 ms, max 1200 ms
+Gio 10: 351 lan, TB 113 ms, max 2985 ms
+Gio 11: 357 lan, TB 154 ms, max 25433 ms
+Gio 12: 285 lan, TB 124 ms, max 4836 ms
+Gio 13: 299 lan, TB 72 ms, max 647 ms
+Gio 14: 243 lan, TB 138 ms, max 5658 ms
+Gio 15: 267 lan, TB 516 ms, max 23695 ms
+Gio 16: 252 lan, TB 287 ms, max 2919 ms
+Gio 17: 88 lan, TB 321 ms, max 3964 ms
+-- 15 request ghi cham nhat --
+2026-12-30 11:35:04 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 25433 ms
+2026-12-29 15:39:54 UTC | /api/v1/mod/hdbantam/save | status 500 | 23695 ms
+2026-12-30 03:55:05 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 23657 ms
+2026-12-29 15:39:54 UTC | /api/v1/mod/hdbantam/save | status 500 | 23550 ms
+2026-12-29 15:39:54 UTC | /api/v1/mod/hdbantam/save | status 500 | 21262 ms
+2026-12-30 04:23:51 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 15634 ms
+2026-12-30 04:22:49 UTC | /api/v1/mod/hdban/getall | status 200 | 14966 ms
+2026-12-30 03:55:08 UTC | /api/v1/mod/hdban/getall | status 200 | 13858 ms
+2026-12-28 05:54:00 UTC | /api/v1/mod/hdban/getall | status 200 | 13680 ms
+2026-12-28 05:54:00 UTC | /api/v1/mod/hdban/getall | status 200 | 13653 ms
+2026-12-28 15:39:50 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 10163 ms
+2026-12-29 15:39:54 UTC | /api/v1/mod/hdbantam/save | status 200 | 8420 ms
+2026-12-28 15:34:06 UTC | /api/v1/mod/hanghoa/allnhaphangchinhanh | status 200 | 6432 ms
+2026-12-30 08:23:47 UTC | /api/v1/mod/hdbantam/save | status 200 | 5850 ms
+2026-12-30 08:23:47 UTC | /api/v1/mod/hdbantam/save | status 200 | 5778 ms
+Site hlqlbhad: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site hlqlbhban: 4 file log 3 ngay, 0.3 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 16
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+/ | 8 lan | TB 232 ms | p95 241 ms | max 276 ms
+-- Theo gio (UTC trong log) --
+Gio 00: 4 lan, TB 224 ms, max 228 ms
+Gio 10: 4 lan, TB 240 ms, max 276 ms
+Gio 19: 8 lan, TB 271 ms, max 334 ms
+-- 15 request ghi cham nhat --
+2026-12-29 19:52:11 UTC | /_layouts/15/ToolPane.aspx | status 405 | 334 ms
+2026-12-31 10:56:48 UTC | / | status 405 | 276 ms
+2026-12-29 19:52:46 UTC | /api/graphql | status 405 | 271 ms
+2026-12-29 19:52:49 UTC | /api/gql | status 405 | 270 ms
+2026-12-29 19:52:44 UTC | /api | status 405 | 263 ms
+2026-12-29 19:52:13 UTC | /_layouts/15/toolpane.aspx/lkx | status 405 | 263 ms
+2026-12-29 19:53:36 UTC | /php-cgi/php-cgi.exe | status 405 | 262 ms
+2026-12-29 19:52:43 UTC | /graphql | status 405 | 262 ms
+2026-12-31 10:56:49 UTC | / | status 405 | 241 ms
+2026-12-29 19:52:48 UTC | /graphql/api | status 405 | 240 ms
+2026-12-31 00:35:42 UTC | / | status 405 | 228 ms
+2026-12-31 10:56:48 UTC | / | status 405 | 228 ms
+2026-12-31 00:35:42 UTC | / | status 405 | 223 ms
+2026-12-31 00:35:42 UTC | / | status 405 | 223 ms
+2026-12-31 00:35:42 UTC | / | status 405 | 223 ms
+Site thuqlbhad: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site thuqlbhban: 4 file log 3 ngay, 0.2 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site thuqlbhapi: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 1
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 18: 1 lan, TB 4485 ms, max 4485 ms
+-- 15 request ghi cham nhat --
+2026-12-28 18:40:35 UTC | / | status 404 | 4485 ms
+Site cmartapi: 4 file log 3 ngay, 0 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site cmartso: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site cmartsale: 4 file log 3 ngay, 0.2 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site cmartadmin: 4 file log 3 ngay, 0.1 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 1
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 12: 1 lan, TB 583 ms, max 583 ms
+-- 15 request ghi cham nhat --
+2026-12-28 12:40:47 UTC | / | status 405 | 583 ms
+Site senmartapi: 4 file log 3 ngay, 68.6 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 83617
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+/mod/anhnhanhang/dt | 161 lan | TB 1108 ms | p95 3502 ms | max 30246 ms
+/mod/giaoca/chotca | 41 lan | TB 1223 ms | p95 2466 ms | max 3616 ms
+/mod/chungtubanhang/taobanhangpos | 5339 lan | TB 1357 ms | p95 2446 ms | max 46735 ms
+/hubs/catalog/negotiate | 106 lan | TB 414 ms | p95 2056 ms | max 2558 ms
+/mod/phieutrahang | 11 lan | TB 1212 ms | p95 1749 ms | max 2659 ms
+/mod/donhang | 65 lan | TB 597 ms | p95 1112 ms | max 2009 ms
+/mod/phieutrahang/goi-y-don | 20 lan | TB 477 ms | p95 1045 ms | max 1163 ms
+/mod/hanghoa/gia-von-bq-batch | 1221 lan | TB 317 ms | p95 855 ms | max 12344 ms
+/mod/chat/rooms/ed9d35f1-60ae-47c2-b5ed-6c0ab5d029a6/upload-image | 88 lan | TB 374 ms | p95 738 ms | max 1242 ms
+/mod/chat/rooms/1acfc330-a759-4658-ad4c-8f9a97570431/upload-image | 119 lan | TB 344 ms | p95 671 ms | max 1776 ms
+/mod/chat/rooms/269f5e37-f9c0-494b-bbe2-d0b68503c6ed/upload-image | 41 lan | TB 340 ms | p95 640 ms | max 957 ms
+/mod/chat/rooms/b82f0dd0-c3b1-48a9-bdf9-79bdf9087be3/upload-image | 81 lan | TB 371 ms | p95 637 ms | max 1230 ms
+-- Theo gio (UTC trong log) --
+Gio 00: 3020 lan, TB 136 ms, max 2272 ms
+Gio 01: 3117 lan, TB 173 ms, max 4929 ms
+Gio 02: 3247 lan, TB 213 ms, max 30246 ms
+Gio 03: 3399 lan, TB 237 ms, max 13518 ms
+Gio 04: 3672 lan, TB 233 ms, max 22284 ms
+Gio 05: 4311 lan, TB 352 ms, max 46735 ms
+Gio 06: 3196 lan, TB 202 ms, max 3417 ms
+Gio 07: 2971 lan, TB 228 ms, max 22988 ms
+Gio 08: 3419 lan, TB 181 ms, max 3559 ms
+Gio 09: 4504 lan, TB 183 ms, max 26465 ms
+Gio 10: 5362 lan, TB 197 ms, max 26624 ms
+Gio 11: 5407 lan, TB 194 ms, max 6976 ms
+Gio 12: 5232 lan, TB 206 ms, max 16739 ms
+Gio 13: 4736 lan, TB 185 ms, max 2740 ms
+Gio 14: 5370 lan, TB 204 ms, max 2937 ms
+Gio 15: 4534 lan, TB 232 ms, max 35920 ms
+Gio 16: 4238 lan, TB 240 ms, max 23728 ms
+Gio 17: 3201 lan, TB 161 ms, max 9324 ms
+Gio 18: 1892 lan, TB 169 ms, max 4632 ms
+Gio 19: 1906 lan, TB 139 ms, max 3703 ms
+Gio 20: 1688 lan, TB 129 ms, max 2823 ms
+Gio 21: 1511 lan, TB 100 ms, max 2635 ms
+Gio 22: 1507 lan, TB 77 ms, max 1307 ms
+Gio 23: 2177 lan, TB 135 ms, max 3003 ms
+-- 15 request ghi cham nhat --
+2026-12-28 05:08:52 UTC | /mod/chungtubanhang/taobanhangpos | status 200 | 46735 ms
+2026-12-28 05:08:51 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 45963 ms
+2026-12-28 05:08:51 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 43494 ms
+2026-12-28 05:08:51 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 41012 ms
+2026-12-28 05:08:51 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 40202 ms
+2026-12-29 15:50:49 UTC | /mod/chungtubanhang/taobanhangpos | status 200 | 35920 ms
+2026-12-28 05:08:51 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 31539 ms
+2026-12-28 02:50:32 UTC | /mod/anhnhanhang/dt | status 200 | 30246 ms
+2026-12-28 05:09:42 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 27892 ms
+2026-12-28 05:08:54 UTC | /mod/chungtubanhang/taobanhangpos | status 200 | 26970 ms
+2026-12-30 10:41:39 UTC | /mod/chungtubanhang/taobanhangpos | status 200 | 26624 ms
+2026-12-28 09:52:30 UTC | /mod/hoadonbantam/open | status 200 | 26465 ms
+2026-12-30 10:41:36 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 25385 ms
+2026-12-28 05:08:51 UTC | /mod/hoadonbantam/open | status 200 | 24825 ms
+2026-12-30 10:41:36 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 24667 ms
+Site senmartso: 4 file log 3 ngay, 0.4 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site senmartsale: 4 file log 3 ngay, 3.5 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 1
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 05: 1 lan, TB 301 ms, max 301 ms
+-- 15 request ghi cham nhat --
+2026-12-28 05:07:10 UTC | / | status 405 | 301 ms
+Site senmartchat: 4 file log 3 ngay, 0.7 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site zalobot: 4 file log 3 ngay, 0 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 0
+Site senmart_aapi: 4 file log 3 ngay, 19.7 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 27098
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+/mod/giaoca/chotca | 18 lan | TB 1201 ms | p95 2527 ms | max 3650 ms
+/hubs/catalog/negotiate | 25 lan | TB 392 ms | p95 1669 ms | max 1712 ms
+/mod/chungtubanhang/taobanhangpos | 1550 lan | TB 709 ms | p95 1352 ms | max 11943 ms
+/auth/login | 20 lan | TB 410 ms | p95 1033 ms | max 1716 ms
+/mod/anhnhanhang/dt | 52 lan | TB 416 ms | p95 953 ms | max 1267 ms
+/mod/chat/rooms/a8ede83f-1814-42b8-99fe-3ccd1fa0f7ae/upload-image | 58 lan | TB 372 ms | p95 716 ms | max 1615 ms
+/mod/phieunhanhang | 31 lan | TB 415 ms | p95 621 ms | max 1258 ms
+/mod/chat/rooms/3ebcffd4-fb2f-4725-bc3c-65a011972549/upload-image | 27 lan | TB 364 ms | p95 621 ms | max 768 ms
+/mod/hanghoa/gia-von-bq-batch | 253 lan | TB 292 ms | p95 613 ms | max 2003 ms
+/auth/refresh | 55 lan | TB 200 ms | p95 480 ms | max 1259 ms
+/mod/chat/rooms/8cb00fa3-8877-48ac-8b73-1c91c766a359/messages | 92 lan | TB 200 ms | p95 434 ms | max 655 ms
+/log/client | 190 lan | TB 171 ms | p95 431 ms | max 1904 ms
+-- Theo gio (UTC trong log) --
+Gio 00: 891 lan, TB 91 ms, max 795 ms
+Gio 01: 911 lan, TB 126 ms, max 1534 ms
+Gio 02: 1019 lan, TB 179 ms, max 14366 ms
+Gio 03: 896 lan, TB 147 ms, max 1731 ms
+Gio 04: 1312 lan, TB 153 ms, max 1643 ms
+Gio 05: 1216 lan, TB 171 ms, max 7134 ms
+Gio 06: 1176 lan, TB 148 ms, max 1630 ms
+Gio 07: 946 lan, TB 154 ms, max 4208 ms
+Gio 08: 1089 lan, TB 145 ms, max 3650 ms
+Gio 09: 1254 lan, TB 128 ms, max 4874 ms
+Gio 10: 1524 lan, TB 129 ms, max 1304 ms
+Gio 11: 1487 lan, TB 127 ms, max 1510 ms
+Gio 12: 1476 lan, TB 137 ms, max 3506 ms
+Gio 13: 1321 lan, TB 138 ms, max 1755 ms
+Gio 14: 1382 lan, TB 135 ms, max 1557 ms
+Gio 15: 1891 lan, TB 171 ms, max 11943 ms
+Gio 16: 1410 lan, TB 170 ms, max 9341 ms
+Gio 17: 1349 lan, TB 125 ms, max 5354 ms
+Gio 18: 1008 lan, TB 129 ms, max 2707 ms
+Gio 19: 738 lan, TB 119 ms, max 1802 ms
+Gio 20: 701 lan, TB 89 ms, max 1519 ms
+Gio 21: 699 lan, TB 84 ms, max 1380 ms
+Gio 22: 674 lan, TB 69 ms, max 625 ms
+Gio 23: 728 lan, TB 89 ms, max 1322 ms
+-- 15 request ghi cham nhat --
+2026-12-28 02:50:43 UTC | /mod/giaodichnganhang/tinh-trang | status 200 | 14366 ms
+2026-12-29 15:51:11 UTC | /mod/chungtubanhang/taobanhangpos | status 200 | 11943 ms
+2026-12-29 15:50:36 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 10101 ms
+2026-12-29 16:25:10 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 9341 ms
+2026-12-29 16:40:04 UTC | /mod/chungtubanhang/taobanhangpos | status 200 | 8510 ms
+2026-12-29 15:50:37 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 8192 ms
+2026-12-29 05:08:45 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 7134 ms
+2026-12-29 15:50:49 UTC | /mod/giaoca/thuchi | status 400 | 6854 ms
+2026-12-29 15:50:44 UTC | /mod/giaoca/thuchi | status 200 | 6232 ms
+2026-12-29 16:21:51 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 6209 ms
+2026-12-29 15:50:36 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 5698 ms
+2026-12-29 17:18:48 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 5354 ms
+2026-12-28 05:53:58 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 5209 ms
+2026-12-28 05:53:57 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 4914 ms
+2026-12-29 09:40:13 UTC | /mod/hoadonbantam/log-dong-batch | status 200 | 4874 ms
+Site senmart_aso: 4 file log 3 ngay, 0.2 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 8
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+/ | 8 lan | TB 235 ms | p95 233 ms | max 275 ms
+-- Theo gio (UTC trong log) --
+Gio 00: 4 lan, TB 230 ms, max 233 ms
+Gio 21: 4 lan, TB 240 ms, max 275 ms
+-- 15 request ghi cham nhat --
+2026-12-30 21:06:16 UTC | / | status 405 | 275 ms
+2026-12-31 00:28:45 UTC | / | status 405 | 233 ms
+2026-12-31 00:28:46 UTC | / | status 405 | 229 ms
+2026-12-31 00:28:45 UTC | / | status 405 | 229 ms
+2026-12-31 00:28:46 UTC | / | status 405 | 229 ms
+2026-12-30 21:06:16 UTC | / | status 405 | 229 ms
+2026-12-30 21:06:16 UTC | / | status 405 | 229 ms
+2026-12-30 21:06:17 UTC | / | status 405 | 229 ms
+Site senmart_asale: 4 file log 3 ngay, 1.3 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 4
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 23: 4 lan, TB 230 ms, max 231 ms
+-- 15 request ghi cham nhat --
+2026-12-30 23:10:58 UTC | / | status 405 | 231 ms
+2026-12-30 23:10:59 UTC | / | status 405 | 229 ms
+2026-12-30 23:10:58 UTC | / | status 405 | 229 ms
+2026-12-30 23:10:58 UTC | / | status 405 | 229 ms
+Site senmart_achat: 4 file log 3 ngay, 0.3 MB
+Tong request ghi (POST/PUT/PATCH/DELETE): 4
+-- Duong dan ghi cham nhat (theo p95, chi lay >=5 lan) --
+-- Theo gio (UTC trong log) --
+Gio 03: 4 lan, TB 233 ms, max 236 ms
+-- 15 request ghi cham nhat --
+2026-12-31 03:30:45 UTC | / | status 405 | 236 ms
+2026-12-31 03:30:46 UTC | / | status 405 | 232 ms
+2026-12-31 03:30:45 UTC | / | status 405 | 232 ms
+2026-12-31 03:30:45 UTC | / | status 405 | 232 ms
+--- SU KIEN RECYCLE / LOI APP 7 NGAY ---
+WAS event 5186: 2139 lan
+WAS event 5074: 22 lan
+WAS event 5013: 10 lan
+WAS event 5138: 1 lan
+Loi Application tu Microsoft-Windows-Security-SPP: 3 lan/3 ngay
+Loi Application tu VSS: 2 lan/3 ngay
+Loi Application tu Microsoft-Windows-Defrag: 1 lan/3 ngay
+--- MAU HIEU NANG 60 GIAY ---
+memory\available mbytes: TB 873.42, max 887.00
+memory\pages/sec: TB 80.28, max 392.56
+memory\page faults/sec: TB 14,384.08, max 37,643.36
+processor(_total)\% processor time: TB 14.19, max 26.66
+physicaldisk(_total)\avg. disk sec/read: TB 0.00, max 0.00
+physicaldisk(_total)\avg. disk sec/write: TB 0.00, max 0.00
+physicaldisk(_total)\current disk queue length: TB 0.00, max 0.00
+physicaldisk(_total)\disk bytes/sec: TB 602,594.41, max 1,977,791.41
+KET LUAN: da kiem tra 1 may qua SSH, chi doc, khong thay doi gi tren VPS.
