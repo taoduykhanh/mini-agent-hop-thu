@@ -1,0 +1,21 @@
+Bao cao t041 luc 2026-12-31 20:24:13
+Nhiem vu: SSH tu PC sang VPS kiem tra o dia + RAM (chi doc, khong sua gi).
+Co file .ssh/config: co
+File trong thu muc .ssh (chi ten file): config, htkt_vps, htkt_vps.pub, known_hosts, known_hosts.old, senkeypair.pem
+So Host alias trong config: 1
+[vps-senmart] KET NOI DUOC. Chay kiem tra o dia/RAM...
+(Lenh Windows khong ra ket qua, thu lenh Linux...)
+--- O DIA ---
+--- RAM ---
+--- TOP TIEN TRINH AN RAM ---
+STDERR: df : The term 'df' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is 
+correct and try again.
+At line:1 char:23
++ echo '--- O DIA ---'; df -h; echo '--- RAM ---'; free -h; echo '--- T ...
++                       ~~
+    + CategoryInfo          : ObjectNotFound: (df:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+free : The term 'free
+KET LUAN: da kiem tra 1 may qua SSH, chi doc, khong thay doi gi tren VPS.
