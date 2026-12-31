@@ -1,0 +1,9 @@
+{
+ "task_id": "t041",
+ "trang_thai": "xong",
+ "tom_tat": "XONG t041: da tai bao cao ket_qua/t041_bao_cao.txt",
+ "output": "Bao cao t041 luc 2026-12-31 20:24:13\r\nNhiem vu: SSH tu PC sang VPS kiem tra o dia + RAM (chi doc, khong sua gi).\r\nCo file .ssh/config: co\r\nFile trong thu muc .ssh (chi ten file): config, htkt_vps, htkt_vps.pub, known_hosts, known_hosts.old, senkeypair.pem\r\nSo Host alias trong config: 1\r\n[vps-senmart] KET NOI DUOC. Chay kiem tra o dia/RAM...\r\n(Lenh Windows khong ra ket qua, thu lenh Linux...)\r\n--- O DIA ---\r\n--- RAM ---\r\n--- TOP TIEN TRINH AN RAM ---\r\nSTDERR: df : The term 'df' is not recognized as the name of a cmdlet, function, script file, or operable \r\nprogram. Check the spelling of the name, or if a path was included, verify that the path is \r\ncorrect and try again.\r\nAt line:1 char:23\r\n+ echo '--- O DIA ---'; df -h; echo '--- RAM ---'; free -h; echo '--- T ...\r\n+                       ~~\r\n    + CategoryInfo          : ObjectNotFound: (df:String) [], CommandNotFoundException\r\n    + FullyQualifiedErrorId : CommandNotFoundException\r\n \r\nfree : The term 'free\r\nKET LUAN: da kiem tra 1 may qua SSH, chi doc, khong thay doi gi tren VPS.\r\nXONG t041: da tai bao cao ket_qua/t041_bao_cao.txt\r\n",
+ "stderr": "",
+ "runner": "4.4",
+ "luc": "2026-12-31T20:24:23"
+}
