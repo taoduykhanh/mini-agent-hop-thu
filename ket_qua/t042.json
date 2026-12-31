@@ -1,0 +1,9 @@
+{
+ "task_id": "t042",
+ "trang_thai": "xong",
+ "tom_tat": "XONG t042: da tai bao cao ket_qua/t042_bao_cao.txt",
+ "output": "Bao cao t042 luc 2026-12-31 20:39:49\r\nNhiem vu: SSH tu PC sang VPS kiem tra o dia + RAM (chi doc, khong sua gi).\r\nCo file .ssh/config: co\r\nFile trong thu muc .ssh (chi ten file): config, htkt_vps, htkt_vps.pub, known_hosts, known_hosts.old, senkeypair.pem\r\nSo Host alias trong config: 1\r\n[vps-senmart] KET NOI DUOC. Chay kiem tra o dia/RAM...\r\n--- O DIA ---\r\nC: tong 79.9 GB, trong 13.8 GB\r\n--- RAM ---\r\nRAM tong: 12 GB, RAM trong: 1 GB\r\nUptime: 43.1 ngay\r\n--- CPU ---\r\nCPU load: 24%\r\nCPU load: 7%\r\n--- TOP TIEN TRINH AN RAM ---\r\nw3wp (PID 13856): 516 MB\r\nw3wp (PID 17244): 447 MB\r\nMsMpEng (PID 14072): 405 MB\r\nsqlservr (PID 5064): 400 MB\r\nw3wp (PID 17792): 264 MB\r\nw3wp (PID 17288): 225 MB\r\npostgres (PID 11332): 151 MB\r\npostgres (PID 12928): 151 MB\r\npostgres (PID 4564): 149 MB\r\npostgres (PID 4172): 149 MB\r\npostgres (PID 16344): 146 MB\r\npostgres (PID 7652): 144 MB\r\nSTDERR: #< CLIXML\r\n<Objs Version=\"<IP-da-che>\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>Preparing modules\r\nKET LUAN: da kiem tra 1 may qua SSH, chi doc, khong thay doi gi tren VPS.\r\nXONG t042: da tai bao cao ket_qua/t042_bao_cao.txt\r\n",
+ "stderr": "",
+ "runner": "4.4",
+ "luc": "2026-12-31T20:40:00"
+}
