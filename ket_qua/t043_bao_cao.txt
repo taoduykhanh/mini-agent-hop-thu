@@ -1,0 +1,46 @@
+Bao cao t043 luc 2026-12-31 20:55:26
+Nhiem vu: SSH tu PC sang VPS kiem tra o dia + RAM (chi doc, khong sua gi).
+Co file .ssh/config: co
+File trong thu muc .ssh (chi ten file): config, htkt_vps, htkt_vps.pub, known_hosts, known_hosts.old, senkeypair.pem
+So Host alias trong config: 1
+[vps-senmart] KET NOI DUOC. Chay kiem tra o dia/RAM...
+(EncodedCommand khong ra ket qua rc=1, thu lenh PowerShell don gian...)
+STDERR EncodedCommand: #< CLIXML
+<Objs Version="<IP-da-che>" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>
+Path         : \\servername\memory\available mbytes
+InstanceName : 
+CookedValue  : 983
+
+
+
+
+
+Name                      Length    
+----                      ------    
+$Recycle.Bin                        
+$WinREAgent                         
+acme                                
+cach_ly_20261210                    
+Documents and Settings              
+htkt-deploy                         
+htkt-deploy-b                       
+htkt-dich-vu                        
+htkt-saoluu                         
+inetpub                             
+Microsoft                           
+PerfLogs                            
+Program Files                       
+Program Files (x86)                 
+ProgramData                         
+Recovery                            
+setup                               
+System Volume Information           
+Users                               
+Windows                             
+zalo-bot                            
+acme.zip                  34019181  
+DumpStack.log             12288     
+DumpStack.log.tmp         12288     
+New Text Document.txt     1129      
+pagefile.sys              1073741824
+KET LUAN: da kiem tra 1 may qua SSH, chi doc, khong thay doi gi tren VPS.
