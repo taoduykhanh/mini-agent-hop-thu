@@ -1,0 +1,108 @@
+Bao cao t046 luc 2026-12-31 21:56:53
+Nhiem vu: SSH tu PC sang VPS kiem tra o dia + RAM (chi doc, khong sua gi).
+Co file .ssh/config: co
+File trong thu muc .ssh (chi ten file): config, htkt_vps, htkt_vps.pub, known_hosts, known_hosts.old, senkeypair.pem
+So Host alias trong config: 1
+[vps-senmart] KET NOI DUOC. Chay tung phan kiem tra (chi doc)...
+--- DICH VU / TIEN TRINH / CONG DB ---
+Service: MSSQL$SQL2022EX | Running | StartType: Automatic
+Service: postgresql-x64-18 | Running | StartType: Automatic
+Service: SQLAgent$SQL2022EX | Stopped | StartType: Disabled
+Service: SQLBrowser | Stopped | StartType: Disabled
+Service: SQLTELEMETRY$SQL2022EX | Running | StartType: Automatic
+Service: SQLWriter | Running | StartType: Automatic
+postgres.exe PID 4532: "C:\Program Files\PostgreSQL\18\bin\postgres.exe" -D "C:\Program Files\PostgreSQL\18\data" 
+postgres.exe PID 4452: "C:/Program Files/PostgreSQL/18/bin/postgres.exe" --forkchild="syslogger" 5860
+sqlservr.exe PID 5064: "C:\Program Files\Microsoft SQL Server\MSSQL16.SQL2022EX\MSSQL\Binn\sqlservr.exe" -sSQL2022EX
+postgres.exe PID 17368: "C:/Program Files/PostgreSQL/18/bin/postgres.exe" --forkchild="io_worker" 8348
+postgres.exe PID 15956: "C:/Program Files/PostgreSQL/18/bin/postgres.exe" --forkchild="io_worker" 8384
+postgres.exe PID 16944: "C:/Program Files/PostgreSQL/18/bin/postgres.exe" --forkchild="io_worker" 8448
+Nghe cong 5432 boi postgres (PID 4532)
+Nghe cong 1433 boi sqlservr (PID 5064)
+Nghe cong 5432 boi postgres (PID 4532)
+Nghe cong 1433 boi sqlservr (PID 5064)
+--- POSTGRES: KET NOI THU + SLOW QUERY / KHOA ---
+psql: C:\Program Files\PostgreSQL\18\bin\psql.exe
+Data dir: C:\Program Files\PostgreSQL\18\data
+Khong ket noi duoc bang user postgres khong mat khau (rc=2):
+
+-- pg_hba.conf (dong hieu luc) --
+local   all             all                                     scram-sha-256
+host    all             all             <IP-da-che>/32            scram-sha-256
+host    all             all             ::1/128                 scram-sha-256
+local   replication     all                                     scram-sha-256
+host    replication     all             <IP-da-che>/32            scram-sha-256
+host    replication     all             ::1/128                 scram-sha-256
+host    htkt    htkt_user    <IP-da-che>/32    scram-sha-256
+host    htkt    htkt_user    <IP-da-che>/32    scram-sha-256
+host    htkt    htkt_user    <IP-da-che>/32    scram-sha-256
+host    htkt    htkt_user    <IP-da-che>/32    scram-sha-256 
+host    all    htkt_user    <IP-da-che>/32    scram-sha-256 
+-- Log Postgres gan nhat --
+postgresql-2026-12-31_000000.log: 0 MB, sua 12/31/2026 12:00:01 AM
+postgresql-2026-12-30_000000.log: 0.1 MB, sua 12/30/2026 11:57:35 PM
+postgresql-2026-12-29_000000.log: 0.1 MB, sua 12/29/2026 11:57:04 PM
+postgresql-2026-12-28_000000.log: 0.1 MB, sua 12/28/2026 11:57:23 PM
+postgresql-2026-12-27_000000.log: 0.1 MB, sua 12/27/2026 11:57:03 PM
+So dong duration trong log 3 ngay: 0; tren 1 giay: 0; dong cho khoa/deadlock: 0
+(Log khong ghi duration: log_min_duration_statement dang tat hoac chua co query cham nao duoc ghi)
+--- SQL SERVER: KET NOI THU + WAIT / KHOA / QUERY CHAM ---
+sqlcmd: SQLCMD.EXE
+Microsoft SQL Server 2022 (RTM) - 16.0.1000.6 (X64) 
+	Oct  8 2022 05:58:25 
+	Copyright (C) 2022 Microsoft Corporation
+	Express Edition (64-bit) on Windows Server 2022 Datacenter 10.0 <X64> (Build 2034
+-- Database theo dung luong --
+qlbhnhimmart 6449 MB
+qlbhtestkt 5521 MB
+qlbhduongtam 1778 MB
+qlbhhl 1293 MB
+devchat 781 MB
+phanphoithuylinhtinhluong 750 MB
+phanphoithuylinh 750 MB
+qlbhvc 199 MB
+qlbh 126 MB
+msdb 21 MB
+tempdb 16 MB
+model 16 MB
+master 5 MB
+-- Wait stats cao nhat (tu luc khoi dong) --
+SOS_WORK_DISPATCHER <so> <so> <so>
+QDS_PERSIST_TASK_MAIN_LOOP_SLEEP 62091 <so> 3665
+BROKER_TO_FLUSH <so> <so> 33373
+PREEMPTIVE_OS_AUTHENTICATIONOPS <so> <so> 0
+WRITELOG <so> <so> 126694
+PAGEIOLATCH_SH <so> <so> 282475
+PREEMPTIVE_XE_GETTARGETSTATE 99267 <so> 0
+PREEMPTIVE_OS_NETVALIDATEPASSWORDPOLICY <so> <so> 0
+PREEMPTIVE_OS_QUERYREGISTRY <so> <so> 0
+MEMORY_ALLOCATION_EXT <so> <so> 0
+MSQL_XP 146 982542 0
+SOS_SCHEDULER_YIELD <so> 920319 912426
+PREEMPTIVE_OS_REPORTEVENT <so> 808482 0
+ASYNC_NETWORK_IO <so> 786714 82093
+PREEMPTIVE_OS_CRYPTACQUIRECONTEXT <so> 705948 0
+-- Khoa cho nhau hien tai --
+(khong co khoa cho nhau luc do)
+-- Query cham nhat theo thoi gian trung binh (plan cache) --
+
+-- Query Store bat o database nao --
+master 0
+tempdb 0
+model 1
+msdb 0
+qlbh 0
+qlbhnhimmart 0
+qlbhvc 0
+phanphoithuylinh 0
+qlbhtestkt 0
+qlbhduongtam 0
+qlbhhl 0
+devchat 0
+phanphoithuylinhtinhluong 0
+--- DUNG LUONG THU MUC DB ---
+C:\Program Files\PostgreSQL: 1.61 GB
+C:\Program Files\Microsoft SQL Server: 27.18 GB
+C:\Program Files (x86)\Microsoft SQL Server: 0.02 GB
+C:\Program Files\Microsoft SQL Server\MSSQL16.SQL2022EX\MSSQL\DATA: 21.63 GB
+KET LUAN: da kiem tra 1 may qua SSH, chi doc, khong thay doi gi tren VPS.
