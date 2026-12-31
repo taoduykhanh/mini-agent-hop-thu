@@ -1,0 +1,62 @@
+Bao cao t044 luc 2026-12-31 21:00:27
+Nhiem vu: SSH tu PC sang VPS kiem tra o dia + RAM (chi doc, khong sua gi).
+Co file .ssh/config: co
+File trong thu muc .ssh (chi ten file): config, htkt_vps, htkt_vps.pub, known_hosts, known_hosts.old, senkeypair.pem
+So Host alias trong config: 1
+[vps-senmart] KET NOI DUOC. Chay tung phan kiem tra (chi doc)...
+--- RAM KHA DUNG / COMMIT / PAGEFILE ---
+memory\available mbytes: 1,059
+memory\committed bytes: 13,062,250,496
+memory\commit limit: 13,958,082,560
+memory\cache bytes: 305,852,416
+paging file(_total)\% usage: 100
+Pagefile: cap 1024 MB, dang dung 1023 MB, cao nhat 1023 MB
+--- RAM THEO NHOM TIEN TRINH (tong) ---
+w3wp x13: 1600 MB
+postgres x14: 1377 MB
+svchost x70: 945 MB
+chrome x63: 748 MB
+MsMpEng x1: 425 MB
+sqlservr x1: 396 MB
+node x4: 246 MB
+tailscaled x2: 187 MB
+powershell x3: 154 MB
+explorer x1: 125 MB
+RuntimeBroker x4: 124 MB
+WmiPrvSE x3: 103 MB
+conhost x10: 91 MB
+Registry x1: 86 MB
+dwm x2: 86 MB
+Tong so tien trinh: 241
+--- THU MUC CAP 1 O C: (GB) ---
+Program Files: 30.44 GB
+inetpub: 17.48 GB
+Windows: 16.88 GB
+Program Files (x86): 3.89 GB
+htkt-saoluu: 3.81 GB
+ProgramData: 1.58 GB
+htkt-deploy: 1.35 GB
+Documents and Settings: 1.01 GB
+Users: 1.01 GB
+htkt-dich-vu: 0.66 GB
+zalo-bot: 0.11 GB
+acme: 0.07 GB
+cach_ly_20261210: 0.03 GB
+htkt-deploy-b: 0.02 GB
+System Volume Information: 0 GB
+$Recycle.Bin: 0 GB
+setup: 0 GB
+Microsoft: 0 GB
+$WinREAgent: 0 GB
+Recovery: 0 GB
+PerfLogs: 0 GB
+--- DIEM NGHI NGO + SHADOW COPY ---
+C:\inetpub\logs: 7.3 GB
+C:\Windows\Temp: 0 GB
+C:\Windows\Logs: 0.03 GB
+C:\Windows\SoftwareDistribution\Download: khong co / khong do duoc
+C:\ProgramData\Microsoft\Windows\WER: 0 GB
+C:\htkt-saoluu: 3.81 GB
+C:\cach_ly_20261210: 0.03 GB
+--- SHADOW COPY ---
+KET LUAN: da kiem tra 1 may qua SSH, chi doc, khong thay doi gi tren VPS.
